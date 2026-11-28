@@ -36,11 +36,18 @@ const icons:Record<string,typeof Mail>={email:Mail,github:Github,linkedin:Linked
     <div class="rv-role-meta"><div><span class="rv-label">{hero.role}</span><p>{currentEmployment.role}</p></div><div><span class="rv-label">{hero.company}</span><p>{currentEmployment.company}<br />{experiencePeriod(currentEmployment)}</p></div></div>
   </section>
   <section id="about">
-    <div class="rv-label">{aboutCopy.sectionLabel}</div><h2>{aboutCopy.headline}</h2><p>{aboutCopy.thesis}</p>
-    <div class="rv-grid"><div>{Object.values(aboutCopy.biography).map(paragraph=><p>{paragraph}</p>)}</div><div>
-      {about.pillars.map(pillar=><div class="rv-card"><p class="rv-serif">{pillar.title}</p><p>{pillar.desc}</p></div>)}
-      <div class="rv-card"><p class="rv-label">{aboutCopy.principlesHeading}</p>{about.principles.map(principle=><p>- {principle}</p>)}</div>
-    </div></div>
+    <div class="rv-label">{aboutCopy.sectionLabel}</div><h2>{aboutCopy.headline}</h2>
+    <p><strong>{aboutCopy.thesis}</strong></p>
+    <div class="rv-grid">
+      <div class="about-biography">
+        {Object.values(aboutCopy.biography).map(paragraph => <p set:html={inlineCopy(paragraph)} />)}
+      </div>
+      <div class="about-pillars">
+        <p class="rv-label">{aboutCopy.pillarsHeading}</p>
+        {about.pillars.map(pillar => <div class="rv-card"><h3 class="rv-serif">{pillar.title}</h3><p set:html={inlineCopy(pillar.desc)} /></div>)}
+      </div>
+    </div>
+    <div class="rv-card about-principles"><p class="rv-label">{aboutCopy.principlesHeading}</p>{about.principles.map(principle => <p>- {principle}</p>)}</div>
     <div class="native-awards-title">{aboutCopy.achievementsHeading}</div>
     <div class="rv-highlights">{getAchievements().map(achievement=><div data-achievement={achievement.id}>
       <img class="rv-logo" src={staticAsset(achievement.icon)} alt="" width="28" height="28" loading="lazy" />
@@ -81,9 +88,26 @@ const icons:Record<string,typeof Mail>={email:Mail,github:Github,linkedin:Linked
   </section>
   <section id="stack">
     <span class="rv-label">{skillCopy.sectionLabel}</span><h2>{skillCopy.heading}</h2><p>{skillCopy.description}</p>
-    {skills.map(category=><div class="native-skill-category"><h3>{category.label}</h3><div class="rv-tech-list">{category.technologies.map(technology=><div>
-      <div>{technology.icons.map(icon=><img class="rv-logo" src={staticAsset('/logos/'+icon)} width="24" height="24" alt="" loading="lazy" />)}</div><span>{technology.name}</span>{technology.detail&&<span>{technology.detail}</span>}
-    </div>)}</div></div>)}
+    {skills.map(category => (
+      <div class="native-skill-category">
+        <h3>{category.label}</h3>
+        <ul class="rv-tech-list" role="list">
+          {category.technologies.map(technology => (
+            <li>
+              <div class="rv-tech-marks" aria-hidden="true">
+                {technology.icons.map(icon => (
+                  <img class="rv-logo" src={staticAsset('/logos/' + icon)} width="30" height="30" alt="" loading="lazy" />
+                ))}
+              </div>
+              <div class="rv-tech-copy">
+                <span>{technology.name}</span>
+                {technology.detail && <span class="rv-tech-detail">{technology.detail}</span>}
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
   </section>
   <section id="contact">
     <span class="rv-label">{contactCopy.contact}</span><h2>{contactCopy.hard_problems_welcome}</h2><p>{contactCopy.heads_down_building_right_now_not_looking}</p>

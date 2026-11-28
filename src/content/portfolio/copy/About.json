@@ -1,13 +1,14 @@
 {
   "sectionLabel": "About",
-  "headline": "Inference is easy. Everything around it isn't.",
-  "thesis": "Honest where it matters. Available when it's hard.",
+  "headline": "I take AI systems from design to on-call.",
+  "thesis": "I’m an AI Systems Engineer in {{profile.location.city}} who builds production AI infrastructure for hard latency, concurrency, and cost constraints.",
   "biography": {
-    "background": "Mechanical engineering by training - which meant learning to ask why a system fails before asking how to build it. AI hit in second year like a realisation, not a subject: software that understood language was a new class of thing, and I knew it would matter before anyone around me thought it would. The IISc ML lead role confirmed the direction - physics-constrained optimisation on eVTOL design under Dr. Harursampath, five projects in eight months, at the edge of what was understood.",
-    "production": "Production changed the picture fast. At Gida and then Coforge, the same pattern emerged: the GenAI core - prompts, basic RAG, API calls - is learnable in three months. Everyone builds it. The real gap is what surrounds the model: the routing logic, the concurrency architecture, the observability that tells you what actually broke and when. That's the part nobody wants to own. That's where I went.",
-    "delivery": "At Coforge on the HSBC Conversational Analytics project, I was the youngest on the team and three months in when I became the de facto integration lead - having solved in one week a problem another technology partner hadn't resolved in eight months at the same client. GIL'd threading replaced with CPU-pinned parallel instances, asyncio + uvloop across the full pipeline, cross-stack observability built before the second incident happened. 7× session capacity. $1.3M annualised savings. MTTR from ~1hr to ~10mins."
+    "positioning": "Most AI engineering breaks down at the seams between the model and the machine. Application developers often treat the runtime, network I/O, and hardware as black boxes, while traditional ML engineers rarely own low-level concurrency or Day-2 production operations. My work sits directly in that gap—taking AI systems from zero-to-one architecture through OS-level optimization and observability.",
+    "background": "My approach comes from an unconventional starting point: **mechanical engineering (BMSCE) and physics-informed machine learning at IISc’s NMCAD Lab**, where I built physics-constrained surrogate models for eVTOL aerodynamics and structural optimization. Physical simulation trains you to think in boundary conditions, conservation laws, and hard ceilings before writing code. In production software, that translates directly to deterministic grounding, strict unit economics, and designing around failure modes from day one.",
+    "production": "At {{experience.skan.company}}, I apply the same approach to LLMs and agents for process intelligence. I build reusable tooling for the workflows engineers repeat and diagnostics for the failures they investigate. Those choices shape how quickly the team can ship the next feature and how much work it takes to support."
   },
-  "principlesHeading": "What I don't do",
+  "pillarsHeading": "What this looks like in practice",
+  "principlesHeading": "When to bring me in",
   "achievementsHeading": "• The Gold and the Glory •",
   "kaggleMetricsTemplate": "{downloads} Downloads • {views} Views"
 }

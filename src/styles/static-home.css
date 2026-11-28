@@ -26,7 +26,6 @@
 .rv-native #contact .rv-contact-link > span { grid-row:auto; }
 .rv-native #contact .rv-contact-link > div .rv-label { margin:0; }
 .rv-native #contact .rv-contact-link .rv-copy-feedback { border-radius:0; }
-.rv-native #stack .native-skill-category h3 { font-family:'DM Sans',sans-serif; font-size:16px; }
 .rv-native .rv-grid .recommendation-card:last-child:nth-child(odd) { grid-column:1 / -1; width:calc((100% - 24px)/2); justify-self:center; }
 @media(max-width:800px) {
   .review-edition .rv-frame { padding-left:44px; }
@@ -37,5 +36,4 @@
   .rv-native .rv-grid .recommendation-card:last-child:nth-child(odd) { width:100%; }
   .rv-native #hero .rv-role-meta { flex-wrap:wrap; gap:18px; }
   .rv-native .rv-highlights { grid-template-columns:1fr !important; }
-  .rv-native #stack .rv-tech-list { grid-template-columns:repeat(3,minmax(0,1fr)); }
 }

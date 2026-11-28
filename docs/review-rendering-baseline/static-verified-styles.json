@@ -1,10 +1,10 @@
 {
   "files": {
-    "src/styles/review.css": "14e09f1077b79131db97eb2f98316d5add66e7a630c9016e70c07784b14305f3",
+    "src/styles/review.css": "75da0f5f026c134c23ea6a88dd0cd648a8d30a92768b4b75fabd60ea07aee60a",
     "src/styles/index.css": "cc4f375f803355f32b34316afec9b960e75d4526e26ba1bc008b589d8fcc268f",
     "src/styles/tailwind.css": "bbd2568e24c6cf317129280fa5f770715057c435c6cbd939e48b28dd6806d4a3",
     "src/styles/theme.css": "bbebb4cd280d5c3a3e808233670b18e7ce72c08da66823522d2b5ca3166acde7",
-    "src/styles/static-home.css": "58e006c861565ec33ec53449dfd2b95b95a1a1216d52c32ab0f6bf7998c22f42",
+    "src/styles/static-home.css": "a42236b0a241958339bb664760816d09a485bdec2af6b3341b7dbde2252a4d8d",
     "src/styles/text-alignment.css": "b0276e4b71476604bd32b0c0476b75b09fd3e06a34a22ae1bfc2956a56ea369e",
     "src/layouts/ReviewLayout.astro": "0f05f484eea63020f4a221eccee84e8b878b4c755a91baf07505d1869452eba0",
     "src/lib/review-document.mjs": "80834576396174e159d8cdfee305fc91b78bbf4008759b7074ab230470e159cc",

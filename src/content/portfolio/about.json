@@ -1,21 +1,25 @@
 {
   "pillars": [
     {
-      "title": "Inference as a System",
-      "desc": "Most teams ship inference as a function call. The real questions - p95 latency, 10× load, what happens when a backend goes down - are architecture questions. I answer them before the first model goes live."
+      "title": "Systems & Concurrency Over Brute-Force Scaling",
+      "desc": "At {{experience.coforge.company}}, I replaced GIL-bound threading in HSBC’s SIP voice pipeline with CPU-pinned workers and asyncio/uvloop. Capacity rose from **20 to 140–160 sessions per VM** and monthly compute fell from **{{projects.hsbc-voice.metrics.monthlyComputeCostBefore}} to {{projects.hsbc-voice.metrics.monthlyComputeCost}}**."
     },
     {
-      "title": "Execution Under Constraints",
-      "desc": "Systems that perform in demos often don't survive production. Real constraints - latency budgets, VRAM ceilings, cost per token - are known at design time, not discovered at launch. I build the constraint model first."
+      "title": "End-to-End Inference Ownership",
+      "desc": "I’ve shipped **{{projects.skill-recommendation-engine.metrics.inferenceLatency}} GPU inference** at {{experience.gida.shortCompany}}, **{{projects.here-app.metrics.languagesSupported}}-language RAG** for HDFC ERGO, and {{experience.skan.company}}’s {{projects.process-dashboard.displayName}}, which cut study kickoff from **3–4 hours to {{projects.process-dashboard.metrics.kickoffTime}}**."
     },
     {
-      "title": "Physics-Informed Scientific ML",
-      "desc": "Data-driven physics models aren't data problems - they're structure problems. Ignoring governing equations forces the model to rediscover physics from data it may never have enough of. Embedding PDEs into the objective is what makes sparse data sufficient."
+      "title": "Deterministic Grounding & Guardrails",
+      "desc": "I validate model outputs against authoritative data, from structured vehicle specs to live Azure Resource Graph inventory. Deterministic checks reject unsupported claims before they reach users."
+    },
+    {
+      "title": "Day-2 Reliability & Observability",
+      "desc": "I built automated log correlation across HSBC’s production services, cutting mean time to resolve incidents from **{{projects.hsbc-voice.metrics.incidentMttrBefore}} to {{projects.hsbc-voice.metrics.incidentMttr}}**."
     }
   ],
   "principles": [
-    "I don't ship AI wrappers dressed as products. Core API calls with a nice UI aren't systems.",
-    "I don't build for its own sake. The system has to earn what it costs to run.",
-    "I don't take off-the-shelf work. If the implementation is a Google search away, I'm not the right person."
+    "Real-time voice or streaming AI with a response deadline at peak load.",
+    "Inference-heavy products where compute cost per request determines whether the service is viable.",
+    "A small team shipping its first production AI system, especially where outputs or agent actions need an audit trail."
   ]
 }

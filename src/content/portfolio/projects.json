@@ -43,7 +43,9 @@
         "sessionCapacityMultiplier": "7×",
         "concurrentSessions": "1,600+",
         "annualizedComputeSavings": "$1.3M",
+        "incidentMttrBefore": "1–2 hours",
         "incidentMttr": "~10 min",
+        "monthlyComputeCostBefore": "$118K",
         "monthlyComputeCost": "$8K",
         "peakLatencySlo": "<300ms"
       }
