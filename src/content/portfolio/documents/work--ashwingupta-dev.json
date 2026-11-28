@@ -3,14 +3,14 @@
     "canonical": "{{origin}}{{projects.ashwingupta-dev.href}}",
     "githuburl": "{{projects.ashwingupta-dev.github}}",
     "baselayout_title": "{{projects.ashwingupta-dev.displayName}} | {{profile.name}}",
-    "baselayout_description": "Three-layer spatial portfolio rebuilt for performance. {{projects.ashwingupta-dev.metrics.imageReduction}} image reduction, {{projects.ashwingupta-dev.metrics.javascriptReduction}} JS cut, {{projects.ashwingupta-dev.metrics.animatedNodesEliminated}} animated DOM nodes eliminated, stable 60fps under CPU throttle.",
+    "baselayout_description": "Performance case study of the original animated portfolio. {{projects.ashwingupta-dev.metrics.imageReduction}} smaller images, {{projects.ashwingupta-dev.metrics.javascriptReduction}} less JavaScript, and stable 60 FPS under CPU throttling.",
     "schema_name": "{{projects.ashwingupta-dev.displayName}}"
   },
   "blocks": {
     "intro_back_link": "← Back to projects",
-    "intro_th_badge": "Shipped • Personal • Live",
+    "intro_th_badge": "Shipped • Personal • Original animated edition",
     "ashwingupta_dev_th_title": "{{projects.ashwingupta-dev.shortName}}",
-    "ashwingupta_dev_th_subtitle": "A portfolio site is its own proof unit. The original claimed performance engineering while shipping every symptom of the opposite. Rebuilt end-to-end, then extended with an ambient interface system that treats the chrome as part of the argument.",
+    "ashwingupta_dev_th_subtitle": "This case study covers the original animated portfolio, which preceded the Technical Review. I rebuilt it for performance and then added an ambient interface.",
     "the_problem_with_self_defeating_baselines_th_section_title": "The Problem With Self-Defeating Baselines",
     "the_problem_with_self_defeating_baselines_th_body": "The designer baseline shipped 400 CSS-animated DOM particles, a 2 MB JPEG hero, Google Fonts loaded per-component, and 72 unvetted dependencies. Every technical visitor's first data point was a performance failure on the site claiming performance engineering. The standard response - clean it up, swap some images - doesn't address the structural problem. The site needed to signal systems thinking, and it was doing the opposite at the source.",
     "the_architecture_th_section_title": "The Architecture",
@@ -26,7 +26,7 @@
     "performance_outcomes_th_body_3": ". DOM nodes:",
     "performance_outcomes_strong_3": "{{projects.ashwingupta-dev.metrics.animatedNodesEliminated}} CSS-animated nodes eliminated",
     "performance_outcomes_th_body_4": ". Font requests: 3 → 0. Canvas frame time:",
-    "performance_outcomes_strong_4": "18–25 ms → 4–6 ms",
+    "performance_outcomes_strong_4": "18–25 ms → {{projects.ashwingupta-dev.metrics.canvasFrameTime}}",
     "performance_outcomes_th_body_5": ". Stable 60 FPS under CPU throttle.",
     "the_ambient_interface_system_th_section_title": "The Ambient Interface System",
     "the_ambient_interface_system_th_body": "After the performance baseline was locked in, the portfolio grew an ambient HUD layer - persistent fixed widgets that add spatial context without intruding on content.",
@@ -52,7 +52,7 @@
     "the_exploration_tracker_th_section_title": "The Exploration Tracker",
     "the_exploration_tracker_th_body": "A progress widget embedded in the right HUD that measures how much of the site a visitor has actually read - not binary page visits, but",
     "the_exploration_tracker_strong": "scroll-depth weighted contribution",
-    "the_exploration_tracker_th_body_2": "per page. Of the 17 distinct content pages tracked, each contributes proportionally based on the maximum scroll depth reached during the visit. Arriving at a page and leaving immediately contributes near zero. Scrolling to the bottom gives full credit for that page's 1/18 share of the total.",
+    "the_exploration_tracker_th_body_2": "per page. Each tracked page contributes according to the maximum scroll depth reached during the visit. Arriving at a page and leaving immediately contributes near zero. Scrolling to the bottom gives that page full credit.",
     "the_exploration_tracker_th_body_3": "The progress arc color-stages smoothly:",
     "the_exploration_tracker_strong_2": "red (0–20%)",
     "the_exploration_tracker_th_body_4": ", yellow (20–60%), blue (60–90%),",
@@ -83,7 +83,7 @@
       },
       {
         "value": "{{projects.ashwingupta-dev.metrics.canvasFrameTime}}",
-        "label": "Canvas frame time (was 18–25ms)"
+        "label": "Canvas frame time (was 18–25 ms)"
       }
     ]
   }

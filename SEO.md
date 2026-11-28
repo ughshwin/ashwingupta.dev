@@ -97,9 +97,9 @@ existing GitHub control keeps its design and is labeled access-restricted for
 assistive technology. No repository permissions were changed.
 
 The owner confirmed SkanAI began on 2026-06-15 and Coforge ended on 2026-06-05.
-The homepage timeline, hero, Featured HSBC date, llms.txt and dated EmployeeRole
-metadata now agree. The resume is explicitly excluded from this update and may
-still appear in search with older employment information.
+The Experience timeline is the site's source for the date range of each role.
+The hero, project cards, reading guide, and EmployeeRole metadata identify the
+relevant roles and employers.
 
 The existing NCISCT-2022 paper link now has a profile citation: Generating MCQs
 using Graphs and Language Models, Ashwin Gupta and Gururaja H S, IJISET volume 9,

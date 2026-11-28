@@ -31,7 +31,7 @@ const articleFacts=buildContentFacts({profile:load('profile'),experience:edited,
 assert.equal(articleFacts.articles[articleId].date,'January 2026','Article display month derives from evidenced date');
 assert.equal(articleFacts.articles[articleId].pageTitle,'Edited article title - '+load('profile').name,'Article SEO title derives from title and profile');
 const stored=experience.find(entry=>entry.id==='coforge');
-assert.equal(sharedFacts.experience.coforge.period,experiencePeriod(stored),'Featured dates use the same period projection as experience');
+assert.equal(sharedFacts.experience.coforge.period,experiencePeriod(stored),'Experience dates retain the authored period');
 // Mutate an isolated fixture to prove validation rejects broken content.
 const fixture=fs.mkdtempSync(path.join(os.tmpdir(),'portfolio-data-test-'));
 try{

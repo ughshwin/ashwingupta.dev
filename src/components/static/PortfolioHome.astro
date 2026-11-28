@@ -19,7 +19,7 @@ import experienceCopySource from '../../content/portfolio/copy/ExperienceTimelin
 import projectCopySource from '../../content/portfolio/copy/Projects.json';
 import recommendationCopySource from '../../content/portfolio/copy/Recommendations.json';
 import skillCopySource from '../../content/portfolio/copy/Skills.json';
-import { staticAsset, inlineCopy } from '../../lib/static-assets';
+import { inlineCopy, staticAsset } from '../../lib/static-assets';
 import ImpactReadingPane from './ImpactReadingPane.astro';
 import NarrativeCard from './NarrativeCard.astro';
 
@@ -33,7 +33,7 @@ const icons:Record<string,typeof Mail>={email:Mail,github:Github,linkedin:Linked
   <section id="hero">
     <p class="rv-label">{hero.not_what_a_model_outputs_how}</p>
     <h1>{profile.name}</h1>
-    <div class="rv-role-meta"><div><span class="rv-label">{hero.role}</span><p>{currentEmployment.role}</p></div><div><span class="rv-label">{hero.company}</span><p>{currentEmployment.company}<br />{experiencePeriod(currentEmployment)}</p></div></div>
+    <div class="rv-role-meta"><div><span class="rv-label">{hero.role}</span><p>{currentEmployment.role}</p></div><div><span class="rv-label">{hero.company}</span><p>{currentEmployment.company}</p></div></div>
   </section>
   <section id="about">
     <div class="rv-label">{aboutCopy.sectionLabel}</div><h2>{aboutCopy.headline}</h2>
@@ -65,18 +65,24 @@ const icons:Record<string,typeof Mail>={email:Mail,github:Github,linkedin:Linked
   <ImpactReadingPane />
   <section id="featured">
     <span class="rv-label">{featuredCopy.featured}</span><h2>{featuredCopy.what_the_arc_produced}</h2>
-    <div class="rv-grid">{featuredItems.map(item=><NarrativeCard href={item.link} name={item.name} title={item.title} subtitle={item.subtitle} badge={featuredCopy.typeLabels[item.type]} secondaryBadge={item.secondaryBadge} bullets={item.bullets} labels={featuredCopy.stageLabels} />)}</div>
+    <div class="rv-project-list">{featuredItems.map(item=><NarrativeCard href={item.link} name={item.name} title={item.title} subtitle={item.subtitle} badge={featuredCopy.typeLabels[item.type]} secondaryBadge={item.secondaryBadge} bullets={item.bullets} labels={featuredCopy.stageLabels} />)}</div>
   </section>
   <section id="projects">
     <span class="rv-label">{projectCopy.research_systems}</span><h2>{projectCopy.systems_that_had_to_hold}</h2>
-    <div class="rv-grid">
+    <div class="rv-project-list">
       {researchItems.map(item=><NarrativeCard href={item.link} name={item.name} title={item.title} subtitle={item.subtitle} badge={researchCopy.typeLabels[item.type]} bullets={item.bullets} labels={researchCopy.stageLabels} />)}
-      {secondaryProjectCards.map(project=><a class="rv-card" href={project.href} data-project-id={project.slug}>
-        <div class="rv-card-meta"><div><img class="rv-logo" src={staticAsset(project.logo)} width="28" height="28" alt="" loading="lazy" /><span class="rv-label">{project.company}</span></div><span class="rv-label">{project.status}</span></div>
-        <span class="rv-serif">{project.title}</span><div class="native-tags">{project.tags.map(tag=><span class="rv-label">{tag}</span>)}</div>
-        {project.summary.map((bullet,index)=><div class="rv-pair"><span class="rv-label">{projectCopy.summaryLabels[index]}</span><p set:html={inlineCopy(bullet)} /></div>)}
-        <div class="native-card-arrow" aria-hidden="true">↗</div>
-      </a>)}
+      {secondaryProjectCards.map(project => (
+        <NarrativeCard
+          href={project.href}
+          name={project.title}
+          badge={project.company}
+          secondaryBadge={project.status}
+          tags={project.tags}
+          projectId={project.slug}
+          bullets={project.summary}
+          labels={projectCopy.summaryLabels}
+        />
+      ))}
     </div>
   </section>
   <section id="recommendations">
@@ -118,8 +124,6 @@ const icons:Record<string,typeof Mail>={email:Mail,github:Github,linkedin:Linked
 </div>
 
 <style is:global>
-  body.review-edition[data-review-home] { --rv-paper: #f4f0e7; }
-
   @media screen and (width > 800px) {
     .review-edition[data-review-home] .rv-frame {
       margin-left: max(0px, calc((100% - 1344px) / 2));

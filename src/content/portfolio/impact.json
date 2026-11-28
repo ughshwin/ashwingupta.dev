@@ -33,12 +33,11 @@
   ],
   "entries": [
     {
-      "label": "VM capacity",
+      "label": "session capacity per VM",
       "category": "scale",
       "magnitude": 5,
       "projectId": "hsbc-voice",
-      "value": "{{projects.hsbc-voice.metrics.sessionCapacityMultiplier}}",
-      "result": "{{projects.hsbc-voice.metrics.sessionCapacityMultiplier}}’d"
+      "value": "{{projects.hsbc-voice.metrics.sessionCapacityMultiplier}}"
     },
     {
       "label": "concurrent voice sessions at peak",
@@ -48,7 +47,7 @@
       "value": "{{projects.hsbc-voice.metrics.concurrentSessions}}"
     },
     {
-      "label": "users validated in SIPp load tests",
+      "label": "concurrent users simulated in SIPp load tests",
       "category": "scale",
       "magnitude": 3,
       "projectId": "hsbc-voice",
@@ -59,11 +58,10 @@
       "category": "scale",
       "magnitude": 4,
       "projectId": "hsbc-voice",
-      "value": "{{projects.hsbc-voice.metrics.peakLatencySlo}}",
-      "result": "<300 ms"
+      "value": "{{projects.hsbc-voice.metrics.peakLatencySlo}}"
     },
     {
-      "label": "packet loss at 1,600+ sessions",
+      "label": "packet loss at {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent sessions",
       "category": "scale",
       "magnitude": 2,
       "projectId": "hsbc-voice",
@@ -86,27 +84,25 @@
       "result": "One T4"
     },
     {
-      "label": "canvas frame time, down from 18–25 ms",
+      "label": "canvas frame time in the original animated portfolio, down from 18–25 ms",
       "category": "scale",
       "magnitude": 3,
       "projectId": "ashwingupta-dev",
-      "value": "18→4ms",
-      "result": "4–6 ms"
+      "value": "{{projects.ashwingupta-dev.metrics.canvasFrameTime}}"
     },
     {
-      "label": "held under CPU throttling",
+      "label": "held under CPU throttling in the original animated portfolio",
       "category": "scale",
       "magnitude": 2,
       "projectId": "ashwingupta-dev",
       "value": "60 FPS"
     },
     {
-      "value": "hrs→min",
-      "label": "lower kickoff time",
+      "value": "{{projects.process-dashboard.metrics.kickoffTime}}",
+      "label": "for study and artefact kickoff, down from 3–4 hours",
       "category": "cost",
       "magnitude": 4,
-      "projectId": "process-dashboard",
-      "result": "~94%"
+      "projectId": "process-dashboard"
     },
     {
       "value": "{{projects.process-dashboard.metrics.onboardingCommand}}",
@@ -116,28 +112,25 @@
       "projectId": "process-dashboard"
     },
     {
-      "label": "saved in annual projected infra costs",
+      "label": "in annualized compute savings",
       "category": "cost",
       "magnitude": 5,
       "projectId": "hsbc-voice",
-      "value": "~$1.3M",
-      "result": "$1.3M+"
+      "value": "{{projects.hsbc-voice.metrics.annualizedComputeSavings}}"
     },
     {
       "label": "monthly compute cost",
       "category": "cost",
       "magnitude": 5,
       "projectId": "hsbc-voice",
-      "value": "$118K→$8K",
-      "result": "$118K → $8K"
+      "value": "{{projects.hsbc-voice.metrics.monthlyComputeCostBefore}} → {{projects.hsbc-voice.metrics.monthlyComputeCost}}"
     },
     {
       "label": "production VMs, from 32 to 8 vCPU each",
       "category": "cost",
       "magnitude": 3,
       "projectId": "hsbc-voice",
-      "value": "80→15",
-      "result": "80 → 15"
+      "value": "80+ → ~15"
     },
     {
       "label": "for infrastructure docs, down from 2–3 days",
@@ -172,27 +165,25 @@
       "result": "400"
     },
     {
-      "label": "mean time to resolve incidents",
+      "label": "mean time to resolve incidents, down from {{projects.hsbc-voice.metrics.incidentMttrBefore}}",
       "category": "reliability",
       "magnitude": 4,
       "projectId": "hsbc-voice",
-      "value": "2hr→10m",
-      "result": "2 hrs → 10 min"
+      "value": "{{projects.hsbc-voice.metrics.incidentMttr}}"
     },
     {
       "label": "for post-call documentation",
       "category": "reliability",
       "magnitude": 3,
       "projectId": "hsbc-voice",
-      "value": "15→3m",
-      "result": "15 → 3 min"
+      "value": "10–15 min → 2–3 min"
     },
     {
-      "label": "log lines correlated in 5–6 minutes",
+      "label": "log lines correlated and dashboard generated in {{projects.hsbc-voice.metrics.logCorrelationTime}}",
       "category": "reliability",
       "magnitude": 3,
       "projectId": "hsbc-voice",
-      "value": "250K+"
+      "value": "{{projects.hsbc-voice.metrics.correlatedLogLines}}"
     },
     {
       "label": "in infrastructure docs",
@@ -252,7 +243,7 @@
       "magnitude": 5,
       "projectId": "here-app",
       "value": "{{projects.here-app.metrics.languagesSupported}}",
-      "result": "163+ languages"
+      "result": "{{projects.here-app.metrics.languagesSupported}} languages"
     },
     {
       "label": "for content generation",
@@ -332,12 +323,12 @@
       "result": "6 scoring dimensions"
     },
     {
-      "label": "and 9 deterministic services",
+      "label": "supported by {{projects.scholaros.metrics.deterministicServices}} deterministic services",
       "category": "systems",
       "magnitude": 3,
       "projectId": "scholaros",
-      "value": "5 · 9",
-      "result": "5 capabilities"
+      "value": "{{projects.scholaros.metrics.capabilities}}",
+      "result": "{{projects.scholaros.metrics.capabilities}} research capabilities"
     },
     {
       "label": "chunks processed in March 2026 validation",
@@ -352,7 +343,7 @@
       "magnitude": 2,
       "projectId": "scholaros",
       "value": "{{projects.scholaros.metrics.validationContradictions}}",
-      "result": "76 contradictions"
+      "result": "{{projects.scholaros.metrics.validationContradictions}} contradictions"
     },
     {
       "label": "for peer-reviewed research on MCQ generation",
@@ -363,7 +354,7 @@
       "result": "Published in IJISET"
     },
     {
-      "label": "in December 2025",
+      "label": "for the enterprise framework in December 2025",
       "category": "research",
       "magnitude": 4,
       "projectId": "pinns",

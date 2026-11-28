@@ -11,6 +11,7 @@
     "the_space_between_stars_th_title": "{{articles.the-space-between-stars.title}}",
     "the_space_between_stars_th_subtitle": "{{articles.the-space-between-stars.subtitle}}",
     "the_space_between_stars_th_byline": "by {{profile.name}}",
+    "edition_note": "This essay was written about the original animated portfolio before the Technical Review became the homepage.",
     "the_space_between_stars_th_body": "There's a moment, right before you open someone's portfolio, where you already have a mental model\n          of what you're about to see. A clean white canvas. A hero section with a name in large type. A grid\n          of projects below it. Maybe a dark mode toggle in the top right corner. You've seen it a hundred times\n          - not because designers lack imagination, but because the genre has converged on a template so\n          thoroughly that the template has become invisible.",
     "the_space_between_stars_th_body_2": "I didn't want that.",
     "the_space_between_stars_th_body_3": "Not out of contrarianism, but out of a genuine belief about how attention works, and what it means\n          to ask a stranger to spend their time understanding who you are.",

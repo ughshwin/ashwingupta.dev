@@ -18,7 +18,7 @@
     "profileLink": "Profile",
     "overviewLink": "Overview",
     "footerName": "{{profile.name}} / {{chrome.review.name}}",
-    "backToTop": "Back to top ↑"
+    "backToTop": "Back to top"
   },
   "links": {
     "a_href": "{{chrome.routes.home}}",

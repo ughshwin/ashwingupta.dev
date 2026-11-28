@@ -8,7 +8,7 @@
   },
   {
     "id": "savings",
-    "title": "$1.3M+ Annualised Savings",
+    "title": "{{projects.hsbc-voice.metrics.annualizedComputeSavings}} Annualised Compute Savings",
     "sub": "HSBC • Coforge",
     "icon": "hsbc",
     "time": "Jan 2026"

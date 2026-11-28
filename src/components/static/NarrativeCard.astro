@@ -1,16 +1,31 @@
 ---
 import { inlineCopy } from '../../lib/static-assets';
 interface Props {
-  href: string; name: string; title: string; subtitle?: string;
-  badge: string; secondaryBadge?: string; bullets: string[]; labels: string[];
+  href: string;
+  name: string;
+  title?: string;
+  subtitle?: string;
+  badge: string;
+  secondaryBadge?: string;
+  tags?: string[];
+  projectId?: string;
+  bullets: string[];
+  labels: string[];
 }
-const { href,name,title,subtitle,badge,secondaryBadge,bullets,labels } = Astro.props;
+const { href, name, title, subtitle, badge, secondaryBadge, bullets, labels, tags, projectId } = Astro.props;
 ---
-<a class="rv-card" href={href} target={href.startsWith('https:') ? '_blank' : undefined} rel={href.startsWith('https:') ? 'noopener noreferrer' : undefined}>
-  <div class="rv-label">{badge}{secondaryBadge && <> · {secondaryBadge}</>}</div>
-  <span class="rv-serif">{name}</span>
-  <p class="native-project-title">{title}</p>
+<a class="rv-card rv-project-card" href={href} data-project-id={projectId} target={href.startsWith('https:') ? '_blank' : undefined} rel={href.startsWith('https:') ? 'noopener noreferrer' : undefined}>
+  <div class="project-card-kicker">
+    <span class="rv-label">{badge}{secondaryBadge && <> · {secondaryBadge}</>}</span>
+    <span class="native-card-arrow" aria-hidden="true">↗</span>
+  </div>
+  <h3 class="rv-serif">{name}</h3>
+  {title && <p class="native-project-title">{title}</p>}
+  {tags && tags.length > 0 && <div class="native-tags">{tags.map(tag => <span class="rv-label">{tag}</span>)}</div>}
   {subtitle && <p class="native-project-subtitle">{subtitle}</p>}
-  {bullets.map((bullet,index)=><div class="rv-pair"><span class="rv-label">{labels[index]}</span><p set:html={inlineCopy(bullet)} /></div>)}
-  <div class="native-card-arrow" aria-hidden="true">↗</div>
+  <div class="project-card-stages">
+    {bullets.map((bullet, index) => (
+      <div class="rv-pair"><span class="rv-label">{labels[index]}</span><p set:html={inlineCopy(bullet)} /></div>
+    ))}
+  </div>
 </a>

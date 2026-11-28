@@ -3,12 +3,12 @@
     "projectId": "hsbc-voice",
     "type": "production",
     "title": "Real-Time Conversational AI - SIP Voice Infrastructure at Production Scale",
-    "subtitle": "{{experience.coforge.company}} - HSBC • {{experience.coforge.period}}",
+    "subtitle": "{{experience.coforge.company}} / HSBC",
     "bullets": [
       "GIL-bound threading serialised all audio onto one core on a **32-core VM** - **20 concurrent calls**, 31 cores idle, CPU utilisation capped below **20%**.",
       "**CPU-pinned** parallel processes via Linux **taskset** escaped the GIL; **asyncio + uvloop** replaced threading - each SIP session became a coroutine across SBC, STT, and LLM stages.",
-      "Packer automated GCE image builds; **SIPp** validated **2,000** concurrent users; n2-standard-32 → c4-standard-8 gave **30–40%** longer transcripts; GCP log correlator scanned **250K+** lines in <5s, cutting MTTR to ~10 min.",
-      "**20 → 140–160** sessions/VM (**7×**); **1,600+** peak at <**300ms** E2E, <**5%** packet loss; compute **$118K → $8K/month** (~**$1.3M/yr** saved); **Best Team Award** - HSBC Account."
+      "Packer automated GCE image builds, and **SIPp** simulated **2,000** concurrent users in load tests. Moving from n2-standard-32 to c4-standard-8 yielded **30–40%** longer transcripts. The GCP log correlator processed **{{projects.hsbc-voice.metrics.correlatedLogLines}}** lines and built the dashboard in **{{projects.hsbc-voice.metrics.logCorrelationTime}}**.",
+      "**20 → 140–160** sessions per VM (**{{projects.hsbc-voice.metrics.sessionCapacityMultiplier}}**). Peak load reached **{{projects.hsbc-voice.metrics.concurrentSessions}}** concurrent sessions at **{{projects.hsbc-voice.metrics.peakLatencySlo}}** end-to-end latency and **<5%** packet loss. Monthly compute cost fell from **{{projects.hsbc-voice.metrics.monthlyComputeCostBefore}}** to **{{projects.hsbc-voice.metrics.monthlyComputeCost}}** (**{{projects.hsbc-voice.metrics.annualizedComputeSavings}}** in annualized savings). MTTR fell to **{{projects.hsbc-voice.metrics.incidentMttr}}**. The HSBC account received the **Best Team Award**."
     ]
   },
   {
@@ -38,13 +38,13 @@
   {
     "projectId": "here-app",
     "type": "production",
-    "title": "163-Language Vehicle Intelligence - Multilingual RAG at Enterprise Scale",
-    "subtitle": "{{experience.gida.company}} / HDFC ERGO • 2023–2024",
+    "title": "{{projects.here-app.metrics.languagesSupported}}-Language Vehicle Intelligence - Multilingual RAG at Enterprise Scale",
+    "subtitle": "{{experience.gida.company}} / HDFC ERGO",
     "bullets": [
       "Standard chatbots failed on structured vehicle spec data - inconsistent answers drove manual escalation at **HDFC ERGO**, one of India's largest general insurers.",
-      "Multilingual **RAG** pipeline with structured retrieval, language-aware chunking, and per-language factual validation - **163 languages** as first-class targets, not as post-processing.",
-      "**QA-gated retrieval** validates lookup quality before generation; structured vehicle database with image-linked attributes as single source of truth across **163 languages**.",
-      "**~97% factual accuracy** on vehicle spec queries; autonomous sales-support resolution at **HDFC ERGO** scale; reduced manual escalation across full product catalogue."
+      "The multilingual **RAG** pipeline treats **{{projects.here-app.metrics.languagesSupported}} languages** as first-class targets through structured retrieval, language-aware chunking, and per-language factual validation.",
+      "**QA-gated retrieval** validates lookup quality before generation. A structured vehicle database with image-linked attributes serves as the single source of truth.",
+      "**{{projects.here-app.metrics.factualAccuracy}} factual accuracy** on vehicle specification queries, with fewer manual escalations across the HDFC ERGO catalogue."
     ]
   },
   {
@@ -52,7 +52,7 @@
     "type": "thesis",
     "title": "Physics-Informed Neural Networks - Dual-Loss Framework for Multi-Domain Simulation",
     "subtitle": "{{experience.bmsce.company}} • Final Year Thesis • 2022–23",
-    "secondaryBadge": "Published • {{experience.cellstrat.company}}",
+    "secondaryBadge": "Enterprise framework published • {{experience.cellstrat.company}} 2025",
     "bullets": [
       "Purely data-driven physics simulation demanded large labeled datasets - sparse data let models ignore governing equations, producing physically implausible solutions.",
       "Dual-loss **PINN** framework embedding **PDE/ODE** constraints directly into the optimization objective beside data loss - physics constraints act as the regularizer.",

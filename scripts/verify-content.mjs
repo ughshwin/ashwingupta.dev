@@ -67,9 +67,8 @@ export function verifyContent(root = 'dist') {
     const currentRole=person.memberOf?.find(role=>role.memberOf?.name===employment.company);
     const previousRole=person.memberOf?.find(role=>role.memberOf?.name===previousEmployment.company);
     assert.equal(currentRole?.roleName,employment.role,`${p}: confirmed SkanAI title`);
-    assert.equal(currentRole?.startDate,employment.start,`${p}: confirmed SkanAI start date`);
-    assert.equal(currentRole?.endDate,undefined,`${p}: SkanAI role remains current`);
-    assert.equal(previousRole?.endDate,previousEmployment.end,`${p}: confirmed Coforge end date`);
+    assert.equal(previousRole?.roleName,previousEmployment.role,`${p}: confirmed Coforge title`);
+    assert.ok(person.memberOf.every(role => !Object.hasOwn(role, 'startDate') && !Object.hasOwn(role, 'endDate')), `${p}: employment dates belong in the Experience timeline`);
     assert.ok(!person.alumniOf.some(s=>s.name==='IIIT Bangalore'),`${p}: ongoing diploma must not be represented as completed`);
     const page=metadata.find(s=>['WebPage','ProfilePage','CollectionPage'].includes(s['@type']));
     assert.ok(page?.image,`${p}: page image metadata`);
@@ -88,8 +87,10 @@ export function verifyContent(root = 'dist') {
       assert.equal(work.codeRepository,undefined,'Private repository is not advertised as public source evidence');
     }
     if(p==='/'){
-      assert.ok(content.includes(formatContentDate(employment.start))&&content.includes(formatContentDate(previousEmployment.end)),'Confirmed dates must appear in visible homepage content');
-      assert.ok(!content.includes('Jun 2024 – Present'),'Coforge must not be shown as current');
+      const timeline = nodes.find(node => attr(node, 'id') === 'experience');
+      assert.ok(timeline, 'Experience timeline');
+      const experienceText = normalized(timeline);
+      assert.ok(experienceText.includes(formatContentDate(employment.start)) && experienceText.includes(formatContentDate(previousEmployment.end)), 'Confirmed dates appear in the Experience timeline');
       const publication=metadata.find(s=>s['@type']==='ScholarlyArticle'&&s.url?.includes('IJISET-NCISCT-220520.pdf'));
       assert.equal(publication?.name,'Generating MCQs using Graphs and Language Models');
       assert.equal(publication.datePublished,'2022-05','Publisher gives a month, not an invented day');

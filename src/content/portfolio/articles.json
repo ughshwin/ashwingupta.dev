@@ -38,10 +38,10 @@
       "AI Systems",
       "Portfolio"
     ],
-    "excerpt": "On visual captivity, the cosmos as a metaphor for complex systems, and why a portfolio is always an argument - written by someone who was a designer before they were an engineer.",
+    "excerpt": "On visual captivity, the cosmos as a metaphor for complex systems, and the design of the original animated portfolio.",
     "datePublished": "2026-05-24",
     "source": "First commit adding the article; accepted by the site owner as the publication-date proxy.",
     "commit": "73b421d68f122b62e312db86235933c5c7de39aa",
-    "descriptionTemplate": "On visual captivity, the cosmos as a metaphor for complex AI systems, and why a portfolio is always an argument - by {{profile.name}}."
+    "descriptionTemplate": "On visual captivity and why {{profile.name}} chose the cosmos as a metaphor for complex AI systems in the original animated portfolio."
   }
 }

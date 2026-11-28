@@ -17,9 +17,12 @@
   "runtime": {
     "caseTabsLabel": "Before and after",
     "researchTabsLabel": "Research editions",
-    "exploredTemplate": "{percent}% explored",
+    "readingProgressTemplate": "{read}% through this page, {left}% left",
     "coordinatesTemplate": "X {x} · Y {y}",
-    "unknownAirport": "···"
+    "localClockLabel": "Local",
+    "airportLocationAction": "Use location",
+    "airportLocationLabel": "Use location to show the nearest airport code",
+    "airportLocationPending": "Locating…"
   },
   "schema": {
     "personFragment": "#ashwin-gupta",

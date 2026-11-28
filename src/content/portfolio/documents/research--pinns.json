@@ -11,10 +11,10 @@
   "blocks": {
     "intro_back_link": "← Back to featured",
     "intro_th_badge_th_badge_award": "Best Outgoing Project '23 • {{experience.bmsce.company}}",
-    "intro_th_badge_th_badge_pub": "Published • {{experience.cellstrat.company}} 2025",
+    "intro_th_badge_th_badge_pub": "Enterprise framework published • {{experience.cellstrat.company}} 2025",
     "header_title": "Physics-Informed Neural Networks - Dual-Loss Framework for Multi-Domain Simulation",
     "header_subtitle": "Physics constraints as regularizers. Sparse data made sufficient through governing equations.",
-    "research_arc_bridge": "From a final-year thesis that proved the method to an enterprise deployment framework written three years later. Same core idea - physics as a constraint - matured from validation into a production doctrine.",
+    "research_arc_bridge": "The 2023 final-year thesis validated the method on six benchmarks. The enterprise deployment framework, published in 2025, applied the same idea to operational monitoring.",
     "foundation_tab_label": "Foundation · 2023",
     "enterprise_tab_label": "Enterprise Framework · 2025",
     "the_problem_with_data_driven_physics_th_section_title": "The Problem With Data-Driven Physics",

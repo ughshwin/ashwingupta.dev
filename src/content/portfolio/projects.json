@@ -22,7 +22,7 @@
         "imageReduction": "90%",
         "javascriptReduction": "72%",
         "animatedNodesEliminated": "400",
-        "canvasFrameTime": "4–6ms"
+        "canvasFrameTime": "4–6 ms"
       }
     },
     "pageindexollama": {
@@ -34,7 +34,7 @@
       "redirect": true
     },
     "hsbc-voice": {
-      "title": "Conversational Analytics - HSBC",
+      "title": "{{projects.hsbc-voice.displayName}} - HSBC",
       "displayName": "Conversational Analytics",
       "href": "/work/hsbc",
       "redirect": true,
@@ -42,12 +42,14 @@
       "metrics": {
         "sessionCapacityMultiplier": "7×",
         "concurrentSessions": "1,600+",
-        "annualizedComputeSavings": "$1.3M",
+        "annualizedComputeSavings": "~$1.3M",
         "incidentMttrBefore": "1–2 hours",
         "incidentMttr": "~10 min",
+        "correlatedLogLines": "250K+",
+        "logCorrelationTime": "5–6 min",
         "monthlyComputeCostBefore": "$118K",
         "monthlyComputeCost": "$8K",
-        "peakLatencySlo": "<300ms"
+        "peakLatencySlo": "<300 ms"
       }
     },
     "azure-infra-docs": {
@@ -102,6 +104,8 @@
       "github": "https://github.com/ughshwin/ScholarOS",
       "redirect": true,
       "metrics": {
+        "capabilities": "5",
+        "deterministicServices": "9",
         "validationChunks": "5,479",
         "validationClaims": "180",
         "validationContradictions": "76",
@@ -111,7 +115,6 @@
     "controla": {
       "title": "controla",
       "displayName": "controla",
-      "currentLabel": "Controla",
       "href": "/research/controla"
     },
     "agent-control": {
@@ -130,7 +133,7 @@
       "href": "/research/physclip"
     },
     "ncisct-2022": {
-      "title": "Automated Assessment Generation - Graphs & Language Models",
+      "title": "{{publications.ncisct2022.title}}",
       "displayName": "NCISCT 2022",
       "href": "https://ijiset.com/conference/NCISCT-2022/IJISET-NCISCT-220520.pdf"
     },

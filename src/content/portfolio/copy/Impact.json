@@ -3,13 +3,6 @@
   "results_by_area": "Results by area",
   "result_areas": "Result areas",
   "result_area": "Result area",
-  "sourceLabels": {
-    "hsbc-voice": "HSBC voice analytics",
-    "ashwingupta-dev": "Portfolio engineering",
-    "pageindexollama": "PageIndexOllama",
-    "skill-recommendation-engine": "Skill recommendation engine",
-    "azure-infra-docs": "Azure infrastructure documentation"
-  },
   "freshness": {
     "live": "Live",
     "recorded": "Recorded",

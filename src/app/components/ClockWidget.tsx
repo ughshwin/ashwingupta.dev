@@ -1,21 +1,38 @@
 import { chromeCopy } from '../../content/portfolio/chrome';
 import { profile } from '../../content/portfolio/profile';
-import airports from '../../content/portfolio/airports.json';
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { MapPin } from "lucide-react";
 
-const BLR_TZ = profile.homeTimeZone;
+type Airport = { code: string; lat: number; lng: number };
+type LocationStatus = "unavailable" | "available" | "locating";
 
-type Airport = { code: string; tz: string };
+function nearestAirport(airports: Airport[], latitude: number, longitude: number) {
+  const radians = Math.PI / 180;
+  const latitudeRadians = latitude * radians;
+  let nearestCode: string | undefined;
+  let nearestDistance = Infinity;
 
-const AIRPORTS: Airport[] = airports;
+  for (const airport of airports) {
+    const airportLatitude = airport.lat * radians;
+    const halfLongitudeDelta = (airport.lng - longitude) * radians / 2;
+    // The Haversine term is sufficient to rank great-circle distances.
+    const distance = Math.sin((airportLatitude - latitudeRadians) / 2) ** 2
+      + Math.cos(latitudeRadians) * Math.cos(airportLatitude) * Math.sin(halfLongitudeDelta) ** 2;
+    if (distance < nearestDistance) {
+      nearestDistance = distance;
+      nearestCode = airport.code;
+    }
+  }
 
-function useClockTime(tz: string) {
+  return nearestCode;
+}
+
+function useClockTime(timeZone?: string) {
   const [time, setTime] = useState("--:--:--");
 
   useEffect(() => {
     const fmt = new Intl.DateTimeFormat("en-GB", {
-      timeZone: tz,
+      timeZone,
       hour: "2-digit",
       minute: "2-digit",
       second: "2-digit",
@@ -25,13 +42,24 @@ function useClockTime(tz: string) {
     tick();
     const id = setInterval(tick, 1000);
     return () => clearInterval(id);
-  }, [tz]);
+  }, [timeZone]);
 
   return time;
 }
 
-function ClockRow({ code, tz }: { code: string; tz: string }) {
-  const time = useClockTime(tz);
+function ClockRow({ label, timeZone, locate, locating }: {
+  label: string;
+  timeZone?: string;
+  locate?: () => void;
+  locating?: boolean;
+}) {
+  const time = useClockTime(timeZone);
+  const locationLabel = (
+    <>
+      <MapPin aria-hidden="true" size={12} strokeWidth={1.8} style={{ flexShrink: 0, opacity: 0.7 }} />
+      <span style={{ letterSpacing: "0.04em", opacity: 0.75, fontSize: "0.65rem" }}>{label}</span>
+    </>
+  );
   return (
     <div
       style={{
@@ -41,16 +69,31 @@ function ClockRow({ code, tz }: { code: string; tz: string }) {
         lineHeight: 1,
       }}
     >
-      <MapPin
-        size={12}
-        strokeWidth={1.8}
-        style={{ flexShrink: 0, opacity: 0.7 }}
-      />
-      <span
-        style={{ letterSpacing: "0.04em", opacity: 0.75, fontSize: "0.65rem" }}
-      >
-        {code}
-      </span>
+      {locate ? (
+        <button
+          type="button"
+          onClick={locate}
+          disabled={locating}
+          aria-label={locating ? label : chromeCopy.runtime.airportLocationLabel}
+          title={chromeCopy.runtime.airportLocationLabel}
+          style={{
+            display: "inline-flex",
+            alignItems: "center",
+            gap: "0.45rem",
+            minHeight: 24,
+            background: "none",
+            border: 0,
+            padding: 0,
+            color: "inherit",
+            font: "inherit",
+            cursor: locating ? "wait" : "pointer",
+            textDecoration: "underline",
+            textUnderlineOffset: "0.2em",
+          }}
+        >
+          {locationLabel}
+        </button>
+      ) : locationLabel}
       <span
         style={{ fontVariantNumeric: "tabular-nums", letterSpacing: "0.03em" }}
       >
@@ -61,17 +104,54 @@ function ClockRow({ code, tz }: { code: string; tz: string }) {
 }
 
 export function ClockWidget() {
-  const [userAirport, setUserAirport] = useState<Airport | null>(null);
+  const [airportCode, setAirportCode] = useState<string>();
+  const [status, setStatus] = useState<LocationStatus>("unavailable");
+  const pending = useRef(false);
+  const locate = useCallback(() => {
+    const geolocation = navigator.geolocation;
+    if (!geolocation || pending.current) return;
 
-  useEffect(() => {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
-    setUserAirport(AIRPORTS.find((airport) => airport.tz === tz) ?? null);
+    pending.current = true;
+    setStatus("locating");
+    const finish = (nextStatus: LocationStatus) => {
+      pending.current = false;
+      setStatus(nextStatus);
+    };
+
+    geolocation.getCurrentPosition(
+      async ({ coords }) => {
+        try {
+          const { default: airports } = await import('../../content/portfolio/airports.json');
+          setAirportCode(nearestAirport(airports, coords.latitude, coords.longitude));
+        } catch {
+          // Keep browser-local time available if the airport data cannot load.
+        } finally {
+          finish("available");
+        }
+      },
+      error => finish(error.code === error.PERMISSION_DENIED ? "unavailable" : "available"),
+      { timeout: 6000, maximumAge: 300_000 },
+    );
   }, []);
 
-  const userTz =
-    userAirport?.tz ?? Intl.DateTimeFormat().resolvedOptions().timeZone;
-  const userCode = userAirport?.code ?? chromeCopy.runtime.unknownAirport;
-  const sameAsBLR = userAirport?.code === profile.homeAirport;
+  useEffect(() => {
+    if (!navigator.geolocation) return;
+    setStatus("available");
+    let active = true;
+    navigator.permissions?.query({ name: "geolocation" }).then(permission => {
+      if (!active) return;
+      if (permission.state === "granted") locate();
+      if (permission.state === "denied") setStatus("unavailable");
+    }).catch(() => {
+      // The button still works when the browser cannot query permission state.
+    });
+    return () => { active = false; };
+  }, [locate]);
+
+  const locationButton = !airportCode && status !== "unavailable";
+  const visitorLabel = airportCode ?? (status === "locating"
+    ? chromeCopy.runtime.airportLocationPending
+    : locationButton ? chromeCopy.runtime.airportLocationAction : chromeCopy.runtime.localClockLabel);
 
   return (
     <div
@@ -90,8 +170,8 @@ export function ClockWidget() {
         userSelect: "none",
       }}
     >
-      <ClockRow code={profile.homeAirport} tz={BLR_TZ} />
-      {!sameAsBLR && <ClockRow code={userCode} tz={userTz} />}
+      <ClockRow label={profile.homeAirport} timeZone={profile.homeTimeZone} />
+      <ClockRow label={visitorLabel} locate={locationButton ? locate : undefined} locating={status === "locating"} />
     </div>
   );
 }

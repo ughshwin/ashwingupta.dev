@@ -27,8 +27,11 @@ This folder is the source for the static Technical Review at `/`, its case studi
 | Navigation and section titles | `navigation-*.json`, `section-titles.json` |
 | Shared routes, resources, accessibility labels and runtime wording | `chrome.json` |
 | Awwwards ribbon destination and accessible label | `recognition.json` |
-| Clock locations | `airports.json` |
+| Home clock location and time zone | `profile.json` |
+| Visitor airport codes and coordinates | `airports.json` |
 | Crawler reading guide | `discovery/llms.template.md` |
+
+The visitor clock uses the browser's time zone. With location permission, it loads the airport catalogue and finds the closest airport by great-circle distance in the browser. The catalogue is a 28 November 2026 snapshot of [OurAirports open data](https://github.com/davidmegginson/ourairports-data). It includes open airfields and seaplane bases with three-letter IATA codes and valid coordinates.
 
 The `.ts` and `.mjs` files derive views and resolve references. They contain no separate career/project catalogue. Components retain markup, CSS, icons, layout choices, animation, event handlers and runtime fetch logic. Binary assets remain in `src/assets` and `public`; `src/lib/portfolio/assets.ts` maps stable content keys to bundled asset URLs.
 
@@ -45,11 +48,11 @@ Document and interface text can reference shared facts:
 }
 ```
 
-Available reference roots are `profile`, `projects`, `articles`, `experience`, `currentEmployment`, `previousEmployment`, `kaggle`, `publications`, `chrome`, `editorial`, and `origin`. Unknown or circular references fail validation. Nested references resolve consistently in renderers and Node build tools. The discovery template additionally has `currentStart` and `previousPeriod`.
+Available reference roots are `profile`, `projects`, `articles`, `experience`, `currentEmployment`, `previousEmployment`, `kaggle`, `publications`, `chrome`, `editorial`, and `origin`. Unknown or circular references fail validation. Nested references resolve consistently in renderers and Node build tools.
 
 `experience` is keyed by record ID. For historical copy, prefer `{{experience.skan.role}}` to `{{currentEmployment.role}}`; changing employer must not rewrite an earlier role. Each experience reference also exposes derived `period`, `startYear` and `endYear`. Profile name parts and initials derive from `profile.name`.
 
-The current role is derived from the one professional experience record with `end: null`. The hero, timeline, profile metadata, layout studies and reading guide share it. Dates retain their authored precision: `2024-06` means a month; `2026-06-15` means an exact day. Education also records `status`; an ongoing course can have an expected end date and must not be included in `alumniIds`.
+The current role is derived from the one professional experience record with `end: null`. The hero, timeline, profile metadata, layout studies and reading guide share it. The site publishes employment periods in the Experience timeline. Dates retain their authored precision, with `2024-06` giving a month and `2026-06-15` giving an exact day. Education also records `status`. An ongoing course can have an expected end date and must be excluded from `alumniIds`.
 
 `schemaEmploymentIds`, `previousEmploymentId` and `alumniIds` in the profile explicitly select which experience records appear in those metadata contexts. If the current employer changes, update those references along with the employment records.
 

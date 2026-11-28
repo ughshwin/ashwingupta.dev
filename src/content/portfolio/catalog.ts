@@ -2,7 +2,7 @@ import data from './projects.json';
 import { resolveCopy } from './copy';
 
 export type ProjectIdentity = {
-  title: string; displayName: string; shortName?: string; currentLabel?: string;
+  title: string; displayName: string; shortName?: string;
   href: string; github?: string | null; redirect?: boolean;
   whitepaperUrl?: string; publicationUrl?: string; metrics?: Record<string, string>;
 };

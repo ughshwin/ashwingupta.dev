@@ -18,7 +18,7 @@ import { editionHref, originalPath } from '../lib/edition-routes';
 import { personSchema, websiteSchema } from '../lib/structured-data';
 import { portfolioAsset } from '../lib/portfolio/assets';
 import SiteAnalytics from '../app/SiteAnalytics';
-import { Mail } from 'lucide-react';
+import { ChevronUp, Mail } from 'lucide-react';
 import { Github, Linkedin } from '../lib/social-icons';
 import { ClockWidget } from '../app/components/ClockWidget';
 import { contactCopy } from '../content/portfolio/contact';
@@ -38,7 +38,7 @@ const article = jsonLd.find(s => ['Article','ScholarlyArticle'].includes(s['@typ
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f7f8fa" />
+    <meta name="theme-color" content="#f5f2ed" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="author" content={profile.name} />
@@ -67,7 +67,7 @@ const article = jsonLd.find(s => ['Article','ScholarlyArticle'].includes(s['@typ
     <link rel="stylesheet" href={reviewStyles} />
     <slot name="head" />
   </head>
-  <body class="review-edition" data-review-home={home || undefined} data-logical-path={logical}>
+  <body class="review-edition" data-review-home={home || undefined}>
     <AwwwardsRibbon />
     <a class="rv-skip" href="#main">{documentContent.blocks.intro_rv_skip}</a>
     <div class="rv-frame">
@@ -84,8 +84,8 @@ const article = jsonLd.find(s => ['Article','ScholarlyArticle'].includes(s['@typ
             <p class="rv-identity">{profile.headline}<br />{profile.location.city}, {profile.location.country}</p>
             <nav aria-label={documentContent.metadata.contentsLabel}>
               {!home && <a href={documentContent.links.a_href}><span>←</span> <span>{documentContent.blocks.profileLink}</span></a>}
-              {home && <a href={`${documentContent.links.a_href}#hero`}><span>00</span> <span>{documentContent.blocks.overviewLink}</span></a>}
-              {contents.map((item,index) => <a href={`#${item.id}`}><span>{String(index + 1).padStart(2,'0')}</span> <span>{item.title}</span></a>)}
+              {home && <a href="#hero" data-review-section><span>00</span> <span>{documentContent.blocks.overviewLink}</span></a>}
+              {contents.map((item,index) => <a href={`#${item.id}`} data-review-section><span>{String(index + 1).padStart(2,'0')}</span> <span>{item.title}</span></a>)}
               <a href={documentContent.links.a_href_2}><span>↗</span> <span>{documentContent.blocks.intro_span_2}</span></a>
             </nav>
             <div class="rv-rail-actions">
@@ -100,12 +100,28 @@ const article = jsonLd.find(s => ['Article','ScholarlyArticle'].includes(s['@typ
         </aside>
         <main id="main" class="rv-main" data-logical-document={logical}>
           <div set:html={html} />
+          <button type="button" class="rv-back-to-top" data-back-to-top
+            aria-label={documentContent.blocks.backToTop} title={documentContent.blocks.backToTop}
+            aria-describedby="rv-reading-description">
+            <svg class="rv-reading-ring" viewBox="0 0 40 40" aria-hidden="true">
+              <circle class="rv-reading-track" cx="20" cy="20" r="17" />
+              <circle class="rv-reading-fill" cx="20" cy="20" r="17" pathLength="100"
+                stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 20 20)" data-reading-fill />
+            </svg>
+            <ChevronUp size={17} strokeWidth={1.8} aria-hidden="true" />
+          </button>
+          <span id="rv-reading-description" hidden></span>
         </main>
       </div>
-      <div class="rv-utilities"><ClockWidget client:idle /></div>
-      {!home && <footer class="rv-footer" data-review-chrome><a href={documentContent.links.a_href}>{documentContent.blocks.footerName}</a><div><a href="#main">{documentContent.blocks.backToTop}</a></div></footer>}
+      {!home && <footer class="rv-footer" data-review-chrome><a href={documentContent.links.a_href}>{documentContent.blocks.footerName}</a></footer>}
     </div>
     {home && <footer class="rv-footer rv-footer-credits" data-review-chrome>{nativeHome ? <div>{contactCopy.vision_design_by_ashwin_gupta}</div> : <Fragment set:html={footerHtml} />}</footer>}
+    <div class="rv-utility-bar" data-review-chrome>
+      <div class="rv-frame rv-utilities">
+        <ClockWidget client:idle />
+        <div class="rv-readouts"><span data-session></span><span data-coords></span></div>
+      </div>
+    </div>
     <SiteAnalytics client:idle />
     <script src="../lib/review-client.ts"></script>
   </body>

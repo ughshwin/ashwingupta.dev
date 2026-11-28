@@ -1,6 +1,6 @@
 # Ashwin Gupta
 
-> AI Systems Engineer based in Bangalore, India. Current employment: Software Engineer 1 at SkanAI since 15 June 2026. Previous employment: AI Engineer at Coforge, June 2024–5 June 2026.
+> AI Systems Engineer based in Bangalore, India. Currently Software Engineer 1 at SkanAI. Previously AI Engineer at Coforge.
 
 This portfolio describes production AI systems, inference routing, concurrency architecture, retrieval-augmented generation, and physics-informed machine learning. Case studies distinguish delivered work from systems in development.
 
@@ -8,19 +8,19 @@ This portfolio describes production AI systems, inference routing, concurrency a
 - [Ashwin Gupta](https://www.ashwingupta.dev/): Authoritative profile, experience, impact, and contact information. Section URLs such as /about and /projects are entry points into this same document.
 
 ## Work
-- [Process Dashboard](https://www.ashwingupta.dev/work/process-dashboard): Team-standard process workspace, single-command onboarding, and all eight artefact phases live.
-- [HSBC conversational analytics](https://www.ashwingupta.dev/work/hsbc): Voice infrastructure, concurrency, observability, and cost engineering.
+- [Process Dashboard](https://www.ashwingupta.dev/work/process-dashboard): Team-standard process workspace with single-command onboarding and all eight artefact phases.
+- [Conversational Analytics - HSBC](https://www.ashwingupta.dev/work/hsbc): Voice infrastructure, concurrency, observability, and cost engineering.
 - [PageIndexOllama](https://www.ashwingupta.dev/work/pageindexollama): Local-first tree-based retrieval and provider abstraction.
-- [Portfolio engineering](https://www.ashwingupta.dev/work/ashwingupta-dev): Interface architecture and performance engineering.
-- [Azure infrastructure documentation](https://www.ashwingupta.dev/work/azure-infra-docs): Documentation grounded in live infrastructure inventory.
+- [ashwingupta.dev](https://www.ashwingupta.dev/work/ashwingupta-dev): Interface architecture and performance engineering for the original animated portfolio.
+- [Azure Infrastructure Documentation Engine](https://www.ashwingupta.dev/work/azure-infra-docs): Documentation grounded in live infrastructure inventory.
 - [Here.app](https://www.ashwingupta.dev/work/here-app): Multilingual vehicle intelligence and grounded retrieval.
-- [Skill recommendation engine](https://www.ashwingupta.dev/work/skill-recommendation-engine): Graph-based recommendations and low-latency inference.
+- [Graph-Based Skill Recommendation Engine](https://www.ashwingupta.dev/work/skill-recommendation-engine): Graph-based recommendations and low-latency inference.
 
 ## Research and experimental systems
-- [Controla](https://www.ashwingupta.dev/research/controla): Local inference routing with contextual weight learning; in development.
+- [controla](https://www.ashwingupta.dev/research/controla): Local inference routing with contextual weight learning. In development.
 - [Agent Control](https://www.ashwingupta.dev/work/agent-control): Local Go supervisor for task-scoped agent actions, exact approvals, and audited execution on Linux. In development.
-- [ScholarOS](https://www.ashwingupta.dev/research/scholaros): Evidence-bound research execution; in development. This case study is public; the source repository is private.
-- [Physics-informed neural networks](https://www.ashwingupta.dev/research/pinns): Dual-loss framework, benchmarks, and publication references.
+- [ScholarOS](https://www.ashwingupta.dev/research/scholaros): Evidence-bound research execution. In development. The source repository is private.
+- [Physics-Informed Neural Networks (PINNs)](https://www.ashwingupta.dev/research/pinns): Dual-loss framework, benchmarks, and publication references.
 - [PHYSCLIP](https://www.ashwingupta.dev/research/physclip): Contrastive physics regime classification.
 
 ## Writing
@@ -35,4 +35,4 @@ This portfolio describes production AI systems, inference routing, concurrency a
 - [Kaggle](https://www.kaggle.com/ashwingupta3012)
 
 ## Published paper
-- [Generating MCQs using Graphs and Language Models](https://ijiset.com/conference/NCISCT-2022/IJISET-NCISCT-220520.pdf): Ashwin Gupta and Gururaja H S; IJISET, volume 9, special issue, May 2022 (NCISCT-2022). The publisher may present a browser verification page to automated requests.
+- [Generating MCQs using Graphs and Language Models](https://ijiset.com/conference/NCISCT-2022/IJISET-NCISCT-220520.pdf): Ashwin Gupta and Gururaja H S. IJISET, volume 9, special issue, May 2022 (NCISCT-2022). The publisher may present a browser verification page to automated requests.

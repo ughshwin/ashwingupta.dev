@@ -1,6 +1,6 @@
 # {{profile.name}}
 
-> {{profile.headline}} based in {{profile.location.city}}, {{profile.location.country}}. Current employment: {{currentEmployment.role}} at {{currentEmployment.company}} since {{currentStart}}. Previous employment: {{previousEmployment.role}} at {{previousEmployment.company}}, {{previousPeriod}}.
+> {{profile.headline}} based in {{profile.location.city}}, {{profile.location.country}}. Currently {{currentEmployment.role}} at {{currentEmployment.company}}. Previously {{previousEmployment.role}} at {{previousEmployment.company}}.
 
 This portfolio describes production AI systems, inference routing, concurrency architecture, retrieval-augmented generation, and physics-informed machine learning. Case studies distinguish delivered work from systems in development.
 
@@ -8,20 +8,20 @@ This portfolio describes production AI systems, inference routing, concurrency a
 - [{{profile.name}}]({{profile.siteUrl}}): Authoritative profile, experience, impact, and contact information. Section URLs such as /about and /projects are entry points into this same document.
 
 ## Work
-- [Process Dashboard]({{origin}}{{projects.process-dashboard.href}}): Team-standard process workspace, single-command onboarding, and all eight artefact phases live.
-- [HSBC conversational analytics]({{origin}}{{projects.hsbc-voice.href}}): Voice infrastructure, concurrency, observability, and cost engineering.
-- [PageIndexOllama]({{origin}}{{projects.pageindexollama.href}}): Local-first tree-based retrieval and provider abstraction.
-- [Portfolio engineering]({{origin}}{{projects.ashwingupta-dev.href}}): Interface architecture and performance engineering.
-- [Azure infrastructure documentation]({{origin}}{{projects.azure-infra-docs.href}}): Documentation grounded in live infrastructure inventory.
-- [Here.app]({{origin}}{{projects.here-app.href}}): Multilingual vehicle intelligence and grounded retrieval.
-- [Skill recommendation engine]({{origin}}{{projects.skill-recommendation-engine.href}}): Graph-based recommendations and low-latency inference.
+- [{{projects.process-dashboard.displayName}}]({{origin}}{{projects.process-dashboard.href}}): Team-standard process workspace with single-command onboarding and all eight artefact phases.
+- [{{projects.hsbc-voice.title}}]({{origin}}{{projects.hsbc-voice.href}}): Voice infrastructure, concurrency, observability, and cost engineering.
+- [{{projects.pageindexollama.shortName}}]({{origin}}{{projects.pageindexollama.href}}): Local-first tree-based retrieval and provider abstraction.
+- [{{projects.ashwingupta-dev.shortName}}]({{origin}}{{projects.ashwingupta-dev.href}}): Interface architecture and performance engineering for the original animated portfolio.
+- [{{projects.azure-infra-docs.displayName}}]({{origin}}{{projects.azure-infra-docs.href}}): Documentation grounded in live infrastructure inventory.
+- [{{projects.here-app.displayName}}]({{origin}}{{projects.here-app.href}}): Multilingual vehicle intelligence and grounded retrieval.
+- [{{projects.skill-recommendation-engine.displayName}}]({{origin}}{{projects.skill-recommendation-engine.href}}): Graph-based recommendations and low-latency inference.
 
 ## Research and experimental systems
-- [Controla]({{origin}}{{projects.controla.href}}): Local inference routing with contextual weight learning; in development.
+- [{{projects.controla.displayName}}]({{origin}}{{projects.controla.href}}): Local inference routing with contextual weight learning. In development.
 - [{{projects.agent-control.displayName}}]({{origin}}{{projects.agent-control.href}}): Local Go supervisor for task-scoped agent actions, exact approvals, and audited execution on Linux. In development.
-- [ScholarOS]({{origin}}{{projects.scholaros.href}}): Evidence-bound research execution; in development. This case study is public; the source repository is private.
-- [Physics-informed neural networks]({{origin}}{{projects.pinns.href}}): Dual-loss framework, benchmarks, and publication references.
-- [PHYSCLIP]({{origin}}{{projects.physclip.href}}): Contrastive physics regime classification.
+- [{{projects.scholaros.displayName}}]({{origin}}{{projects.scholaros.href}}): Evidence-bound research execution. In development. The source repository is private.
+- [{{projects.pinns.title}}]({{origin}}{{projects.pinns.href}}): Dual-loss framework, benchmarks, and publication references.
+- [{{projects.physclip.displayName}}]({{origin}}{{projects.physclip.href}}): Contrastive physics regime classification.
 
 ## Writing
 - [Articles]({{profile.siteUrl}}articles): Authored essays.
@@ -35,4 +35,4 @@ This portfolio describes production AI systems, inference routing, concurrency a
 - [Kaggle]({{profile.socials.kaggle}})
 
 ## Published paper
-- [Generating MCQs using Graphs and Language Models]({{projects.ncisct-2022.href}}): {{profile.name}} and Gururaja H S; IJISET, volume 9, special issue, May 2022 (NCISCT-2022). The publisher may present a browser verification page to automated requests.
+- [{{publications.ncisct2022.title}}]({{projects.ncisct-2022.href}}): {{profile.name}} and Gururaja H S. IJISET, volume 9, special issue, May 2022 (NCISCT-2022). The publisher may present a browser verification page to automated requests.

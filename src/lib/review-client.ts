@@ -3,13 +3,14 @@ import { chromeCopy, formatChrome } from '../content/portfolio/chrome';
 import { getKaggleFreshness } from '../content/portfolio/impact';
 import { formatAchievementMetrics } from '../content/portfolio/achievements';
 import { profile } from '../content/portfolio/profile';
-import { documentPaths, sectionIds } from './edition-routes';
+import { originalPath, sectionIds } from './edition-routes';
+import { trackReviewSections } from './review-sections';
 import { subscribeKaggleStats, getKaggleSnapshot, KAGGLE_RECORDED_COUNTS, formatKaggleCount } from './kaggle-stats';
 import { fmtElapsed, fmtCoord } from './portfolio/readouts';
 
 // Functional enhancements only. All portfolio text is already in the document.
-const body = document.body;
-const logical = body.dataset.logicalPath || '/';
+const logical = originalPath(location.pathname.replace(/\/$/, '') || '/');
+const sectionAlias = sectionIds.find(id => logical === '/' + id);
 let activeFeedback: HTMLElement | undefined;
 let feedbackTimer: ReturnType<typeof setTimeout>;
 function announce(message: string, target: HTMLElement) {
@@ -31,11 +32,6 @@ function announce(message: string, target: HTMLElement) {
 document.addEventListener('click', async event => {
   const target = (event.target as Element).closest<HTMLElement>('a,button');
   if (!target) return;
-  if (target instanceof HTMLAnchorElement && target.hash && target.pathname === location.pathname) {
-    const heading = document.getElementById(decodeURIComponent(target.hash.slice(1)));
-    const panel = heading?.closest<HTMLElement>('.cs-tab-panel,.th-tab-panel');
-    if (panel && !panel.classList.contains('active')) document.querySelector<HTMLElement>(`button[data-tab="${panel.dataset.panel}"]`)?.click();
-  }
   if (target.matches('[data-review-copy],a[href^="mailto:"]')) {
     event.preventDefault();
     const email = target.getAttribute('href')?.replace('mailto:','') || profile.email;
@@ -43,11 +39,6 @@ document.addEventListener('click', async event => {
     catch { announce(contactCopy.feedback.email_copy_failed, target); }
   }
 });
-
-// Real section URLs render the same page and locate the source section.
-if (sectionIds.includes(logical.slice(1)) && !location.hash) {
-  document.fonts.ready.then(() => document.getElementById(logical.slice(1))?.scrollIntoView());
-}
 
 // Keep the original switching/rendering handlers. Add keyboard and ARIA state
 // around them; never replace Mermaid initialization or the two panel bodies.
@@ -76,22 +67,7 @@ document.querySelectorAll<HTMLElement>('.cs-tab-toggle,.th-tab-toggle').forEach(
 });
 const requestedTab = new URLSearchParams(location.search).get('tab');
 if (requestedTab) [...document.querySelectorAll<HTMLButtonElement>('.cs-tab-btn,.th-tab-btn')].find(button=>button.dataset.tab===requestedTab)?.click();
-if (location.hash) {
-  const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-  const panel = target?.closest<HTMLElement>('.cs-tab-panel,.th-tab-panel');
-  if (panel && !panel.classList.contains('active')) { document.querySelector<HTMLElement>(`button[data-tab="${panel.dataset.panel}"]`)?.click(); document.fonts.ready.then(()=>target?.scrollIntoView()); }
-}
-
-const railLinks = [...document.querySelectorAll<HTMLAnchorElement>('.rv-rail a[href^="#"]')];
-const headings = railLinks.map(a => document.getElementById(a.hash.slice(1))).filter(Boolean) as HTMLElement[];
-if (headings.length) {
-  const observer = new IntersectionObserver(entries => {
-    for (const entry of entries) if (entry.isIntersecting) railLinks.forEach(a => {
-      if (a.hash === '#' + entry.target.id) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current');
-    });
-  }, { rootMargin:'-5% 0px -70% 0px' });
-  headings.forEach(h => observer.observe(h));
-}
+const scrollToTop = trackReviewSections(sectionAlias);
 
 // Reuse the original dataset store, formatting, fallback and freshness semantics.
 const kaggleHighlights = [...document.querySelectorAll<HTMLElement>('.rv-highlights .rv-serif')]
@@ -116,26 +92,71 @@ function renderKaggle() {
 if (document.querySelector('[data-kaggle-stat]')) { subscribeKaggleStats(renderKaggle); renderKaggle(); }
 
 const utilities = document.querySelector('.rv-utilities')!;
-const readouts = document.createElement('div'); readouts.className = 'rv-readouts';
-readouts.innerHTML = '<span data-session></span><span data-explored></span><span data-coords></span>';
-readouts.querySelector('[data-coords]')!.textContent = formatChrome(chromeCopy.runtime.coordinatesTemplate, {x:fmtCoord(0),y:fmtCoord(0)});
-utilities.append(readouts);
+const sessionReadout = utilities.querySelector('[data-session]')!;
+const coordinates = utilities.querySelector('[data-coords]')!;
+const backToTop = document.querySelector<HTMLButtonElement>('[data-back-to-top]')!;
+const readingFill = backToTop.querySelector('[data-reading-fill]')!;
+const readingDescription = document.getElementById('rv-reading-description')!;
+const backToTopLabel = backToTop.title;
+coordinates.textContent = formatChrome(chromeCopy.runtime.coordinatesTemplate, {x:fmtCoord(0),y:fmtCoord(0)});
+
+const root = document.documentElement;
+const main = document.getElementById('main')!;
+const utilityBar = utilities.closest<HTMLElement>('.rv-utility-bar')!;
+
 let started = Date.now();
-let depths: Record<string,number> = {};
-try { const stored = sessionStorage.getItem('__portfolio_session_start'); if (stored) started = Number(stored); else sessionStorage.setItem('__portfolio_session_start',String(started)); depths = JSON.parse(localStorage.getItem('__portfolio_explored_v2') || '{}'); } catch {}
-function updateReadouts() {
-  const elapsed = Math.max(0,Math.floor((Date.now()-started)/1000));
-  readouts.querySelector('[data-session]')!.textContent = fmtElapsed(elapsed);
-  const max = document.documentElement.scrollHeight-innerHeight;
-  const path = documentPaths.includes(logical) ? logical : '/';
-  depths[path] = Math.max(depths[path] || 0,max > 0 ? Math.min(1,scrollY/max) : 1);
-  const explored = Math.min(100,documentPaths.reduce((s,p)=>s+Math.min(depths[p] || 0,1),0)/documentPaths.length*100);
-  readouts.querySelector('[data-explored]')!.textContent = formatChrome(chromeCopy.runtime.exploredTemplate, {percent: Math.round(explored)});
+try {
+  const stored = Number(sessionStorage.getItem('__portfolio_session_start'));
+  if (Number.isFinite(stored) && stored > 0) started = stored;
+  else sessionStorage.setItem('__portfolio_session_start', String(started));
+} catch {}
+
+let displayedProgress = -1;
+
+function updateReadingProgress() {
+  const maxScroll = root.scrollHeight - window.innerHeight;
+  const progress = maxScroll <= 1 || window.scrollY >= maxScroll - 1
+    ? 100
+    : Math.max(0, window.scrollY / maxScroll * 100);
+  if (progress === displayedProgress) return;
+  displayedProgress = progress;
+  readingFill.setAttribute('stroke-dashoffset', String(100 - progress));
+  const read = Math.floor(progress);
+  const description = formatChrome(chromeCopy.runtime.readingProgressTemplate, { read, left: 100 - read });
+  if (readingDescription.textContent !== description) {
+    readingDescription.textContent = description;
+    backToTop.title = `${backToTopLabel} · ${description}`;
+  }
 }
-setInterval(updateReadouts,1000); updateReadouts();
-window.addEventListener('pagehide',()=>{ try { localStorage.setItem('__portfolio_explored_v2',JSON.stringify(depths)); } catch {} });
+
+function updateReadoutLayout() {
+  const rightGutter = root.clientWidth - main.getBoundingClientRect().right;
+  const buttonOffset = Math.max(0, rightGutter - 16);
+  root.style.setProperty('--rv-utility-height', `${utilityBar.offsetHeight}px`);
+  backToTop.style.setProperty('--rv-back-to-top-offset', `${buttonOffset}px`);
+  updateReadingProgress();
+}
+
+function updateElapsedTime() {
+  const elapsed = Math.max(0, Math.floor((Date.now() - started) / 1000));
+  sessionReadout.textContent = fmtElapsed(elapsed);
+}
+
+updateElapsedTime();
+setInterval(updateElapsedTime, 1000);
+updateReadoutLayout();
+const readoutObserver = new ResizeObserver(updateReadoutLayout);
+readoutObserver.observe(utilityBar, { box: 'border-box' });
+readoutObserver.observe(main);
+window.addEventListener('resize', updateReadoutLayout);
+window.addEventListener('pageshow', updateReadoutLayout);
+window.addEventListener('scroll', updateReadingProgress, { passive: true });
+backToTop.addEventListener('click', () => {
+  scrollToTop();
+  updateReadingProgress();
+});
 let mouseFrame = 0;
-window.addEventListener('mousemove',event=>{ if (mouseFrame) return; mouseFrame=requestAnimationFrame(()=>{ mouseFrame=0; const x=(event.clientX-innerWidth/2)/(innerWidth/2),y=-(event.clientY-innerHeight/2)/(innerHeight/2); readouts.querySelector('[data-coords]')!.textContent=formatChrome(chromeCopy.runtime.coordinatesTemplate,{x:fmtCoord(x),y:fmtCoord(y)}); }); },{passive:true});
+window.addEventListener('mousemove',event=>{ if (mouseFrame) return; mouseFrame=requestAnimationFrame(()=>{ mouseFrame=0; const x=(event.clientX-innerWidth/2)/(innerWidth/2),y=-(event.clientY-innerHeight/2)/(innerHeight/2); coordinates.textContent=formatChrome(chromeCopy.runtime.coordinatesTemplate,{x:fmtCoord(x),y:fmtCoord(y)}); }); },{passive:true});
 
 // Print both existing tabs without changing their normal interactive state.
 let printStates: Array<[HTMLElement,string]> = [];

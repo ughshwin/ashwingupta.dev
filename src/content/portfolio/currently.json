@@ -1,12 +1,12 @@
 [
   {
     "projectId": "controla",
-    "label": "{{projects.controla.currentLabel}}",
+    "label": "{{projects.controla.displayName}}",
     "detail": "Local inference OS with contextual EWMA weight learning. Not open-sourced yet."
   },
   {
     "projectId": "scholaros",
     "label": "{{projects.scholaros.displayName}}",
-    "detail": "Structured research execution - five deterministic MCP services, DAG-executed, fully local. In active development."
+    "detail": "Local research execution with {{projects.scholaros.metrics.capabilities}} capabilities and {{projects.scholaros.metrics.deterministicServices}} deterministic services. In active development."
   }
 ]

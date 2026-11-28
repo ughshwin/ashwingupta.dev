@@ -1,5 +1,6 @@
 import { profile, experience, siteRedirects, contentFacts, projects, articles } from './portfolio-data.mjs';
 import { resolveReferences } from '../src/content/portfolio/references.mjs';
+import { experiencePeriod } from '../src/content/portfolio/selectors.mjs';
 import { darkenWhiteSvg } from '../src/lib/review-svg.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -23,9 +24,19 @@ for(const route of routes){
   const nodes=load(route);
   assert.equal(attr(nodes.find(n=>n.tagName==='body'),'class'),'review-edition',route+' static default');
   assert.equal(nodes.filter(n=>n.tagName==='main').length,1,route+' one main');
+  const detail = nodes.find(node => node.tagName === 'main');
+  const contentIds = new Set(walk(detail).map(node => attr(node, 'id')).filter(Boolean));
+  for (const link of nodes.filter(node => attr(node, 'data-review-section') !== undefined)) {
+    const href = attr(link, 'href');
+    assert.ok(href?.startsWith('#') && contentIds.has(href.slice(1)), route + ' local section link: ' + href);
+  }
   assert.equal(nodes.filter(n=>n.tagName==='canvas'||attr(n,'data-edition-switch')!==undefined).length,0,route+' no animated design or mode switch');
   const islands=nodes.filter(n=>n.tagName==='astro-island').map(n=>attr(n,'component-url'));
   assert.ok(islands.every(url=>/\/(ClockWidget|SiteAnalytics)\./.test(url)),route+' only functional enhancements hydrate');
+  const topButtons = nodes.filter(node => attr(node, 'data-back-to-top') !== undefined);
+  assert.equal(topButtons.length, 1, route + ' one back-to-top control');
+  assert.equal(topButtons[0].tagName, 'button');
+  assert.ok(walk(detail).includes(topButtons[0]), route + ' back-to-top control lives in the main reading area');
   const downloads=nodes.filter(n=>n.tagName==='a'&&attr(n,'download')===profile.resumeFilename);
   assert.equal(downloads.length,1,route+' one CV download');
   const resumeHref=attr(downloads[0],'href');
@@ -55,7 +66,11 @@ const career=home.filter(n=>attr(n,'data-experience-id'));
 assert.deepEqual(career.map(n=>attr(n,'data-experience-id')),[...experience].sort((a,b)=>b.start.localeCompare(a.start)).map(e=>e.id),'Newest experience first');
 for(const entry of experience){
   const card=career.find(n=>attr(n,'data-experience-id')===entry.id);
-  for(const value of [entry.role,entry.company,...entry.bullets])assert.ok(clean(card).includes(value.replace(/\s+/g,' ').trim()),entry.id+' content retained');
+  for(const value of [entry.role,entry.company,experiencePeriod(entry),...entry.bullets])assert.ok(clean(card).includes(value.replace(/\s+/g,' ').trim()),entry.id+' content retained');
+}
+const outsideTimeline = homeSource.childNodes.filter(node => attr(node, 'id') !== 'experience').map(clean).join(' ');
+for (const entry of experience.filter(record => record.track === 'professional')) {
+  assert.ok(!outsideTimeline.includes(experiencePeriod(entry)), entry.id + ' employment period appears only in Experience');
 }
 assert.ok(!/Best Team Award|Pat on Back|Keep It Up Award|Java Spring AI trainer/i.test(clean(career.find(n=>attr(n,'data-experience-id')==='coforge'))),'Coforge work summary excludes duplicate awards');
 const awards=home.filter(n=>attr(n,'data-achievement'));
@@ -74,10 +89,19 @@ assert.equal(ledger.filter(n=>hasClass(n,'ledger-record')).length,impact.entries
 const areas=ledger.filter(n=>attr(n,'data-impact-results')!==undefined);
 const impactOrder=impact.order.filter(category=>impact.entries.some(item=>item.category===category));
 assert.deepEqual(areas.map(n=>attr(n,'data-impact-results')),impactOrder,'Impact categories follow catalogue order');
+for (const area of areas) {
+  const entries = impact.entries.filter(entry => entry.category === attr(area, 'data-impact-results'));
+  const labels = walk(area).filter(node => hasClass(node, 'ledger-source'));
+  assert.equal(labels.length, entries.length, 'Each Impact entry has a source label');
+  for (const [index, entry] of entries.entries()) {
+    if (!entry.projectId) continue;
+    const project = projects.entries[entry.projectId];
+    assert.equal(clean(labels[index]), project.shortName ?? project.displayName, 'Impact uses the shared project name for ' + entry.projectId);
+  }
+}
 assert.deepEqual(areas.filter(n=>attr(n,'hidden')===undefined).map(n=>attr(n,'data-impact-results')),impactOrder.slice(0,1),'First Impact category opens on load');
 assert.equal(walk(section('stack')).filter(n=>hasClass(n,'native-skill-category')).length,read('skills').length,'All skill categories retained');
-const personal=home.find(n=>attr(n,'data-project-id')==='ashwingupta-dev');
-assert.equal(attr(walk(personal).find(n=>n.tagName==='img'),'src'),'/favicon.svg','Personal project favicon');
+assert.equal(walk(section('projects')).filter(node => ['img', 'svg'].includes(node.tagName)).length, 0, 'Project cards use text-only headings');
 for(const logo of ['hsbc-black.svg','kaggle-black.png','sipp-black.png'])assert.ok(home.some(n=>n.tagName==='img'&&attr(n,'src')?.endsWith(logo)),'Dark logo '+logo);
 for(const [original,dark]of Object.entries(JSON.parse(fs.readFileSync('src/lib/review-svg-assets.json','utf8'))))assert.equal(fs.readFileSync('public'+dark,'utf8'),darkenWhiteSvg(fs.readFileSync('public'+original,'utf8')),dark+' changes white paint only');
 const hosting=JSON.parse(fs.readFileSync('vercel.json','utf8'));

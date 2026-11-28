@@ -4,7 +4,6 @@ import source from '../../content/portfolio/copy/Impact.json';
 import { CATEGORY_ORDER, getKaggleFreshness, impactCategories, impacts } from '../../content/portfolio/impact';
 
 const copy = resolveCopy(source);
-const sourceLabels: Readonly<Record<string, string>> = copy.sourceLabels;
 const groups = CATEGORY_ORDER.map(category => {
   const items = impacts.filter(metric => metric.category === category);
   return {
@@ -50,7 +49,7 @@ const freshness = getKaggleFreshness({ stats: null, status: 'recorded' });
                   <strong data-kaggle-value={metric.liveStat ? '' : undefined}>{metric.result ?? metric.value}</strong>{' '}{metric.label}
                 </p>
                 <span class="rv-label ledger-source">
-                  {sourceLabels[metric.projectId ?? ''] ?? metric.item}
+                  {metric.item}
                   {metric.liveStat && <> · <span data-kaggle-freshness title={freshness.detail}>{freshness.label}</span></>}
                 </span>
               </li>
@@ -85,14 +84,13 @@ const freshness = getKaggleFreshness({ stats: null, status: 'recorded' });
 
 <style>
   #impact { container-type: inline-size; }
-  #impact > :is(.rv-label, h2) {
+  #impact > .rv-label {
     text-align: start !important;
   }
   #impact .ledger-reader-select > .rv-label {
     display: block;
     margin-inline: 0;
   }
-  #impact h3,
   #impact .ledger-reader-select > .rv-label,
   #impact .ledger-record :is(p, .ledger-source) {
     text-align: center !important;

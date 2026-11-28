@@ -5,9 +5,6 @@
 #awwwards a:focus-visible { outline:3px solid var(--rv-accent); outline-offset:3px; }
 @media print { #awwwards { display:none; } }
 .rv-native .native-awards-title { margin-top:32px; font-size:13px; }
-.rv-native .native-project-title { font-size:13px !important; margin:0 0 10px !important; }
-.rv-native .native-project-subtitle { font-size:11px !important; margin:0 0 15px !important; }
-.rv-native .native-card-arrow { margin-top:18px !important; color:var(--rv-accent); }
 .rv-native .native-employer { font-size:13px !important; margin-bottom:8px !important; }
 .rv-native .rv-experience-list ul { padding-left:18px; margin:8px 0 0; }
 .rv-native .rv-experience-list li { font-size:14px; margin:7px 0 !important; }
@@ -15,7 +12,6 @@
 .rv-native #hero > p.rv-label { display:block; margin:0; font-size:10px; max-width:none; }
 .rv-native #hero .rv-role-meta .rv-label { margin-bottom:8px; }
 .rv-native #hero .rv-role-meta p { font-size:14px; line-height:1.8; }
-.rv-native .native-tags { margin-bottom:15px !important; }
 .rv-native .impact-outcome-value { display:block; }
 .rv-native .impact-outcome-readout, .rv-native .impact-outcome-copy { width:100%; }
 .rv-native .impact-outcome-readout, .rv-native .impact-outcome-readout * { text-align:center !important; }

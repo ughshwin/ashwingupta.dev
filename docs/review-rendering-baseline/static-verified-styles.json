@@ -1,12 +1,12 @@
 {
   "files": {
-    "src/styles/review.css": "75da0f5f026c134c23ea6a88dd0cd648a8d30a92768b4b75fabd60ea07aee60a",
+    "src/styles/review.css": "e1608875f737bb6e4f23fd7f72732c78e1a8e5ea88d568af1ddfdf04a9ba401b",
     "src/styles/index.css": "cc4f375f803355f32b34316afec9b960e75d4526e26ba1bc008b589d8fcc268f",
     "src/styles/tailwind.css": "bbd2568e24c6cf317129280fa5f770715057c435c6cbd939e48b28dd6806d4a3",
     "src/styles/theme.css": "bbebb4cd280d5c3a3e808233670b18e7ce72c08da66823522d2b5ca3166acde7",
-    "src/styles/static-home.css": "a42236b0a241958339bb664760816d09a485bdec2af6b3341b7dbde2252a4d8d",
-    "src/styles/text-alignment.css": "b0276e4b71476604bd32b0c0476b75b09fd3e06a34a22ae1bfc2956a56ea369e",
-    "src/layouts/ReviewLayout.astro": "0f05f484eea63020f4a221eccee84e8b878b4c755a91baf07505d1869452eba0",
+    "src/styles/static-home.css": "4ce61920f7de1e29c3614f862b82f3844614a751d58bbbacd8b7386b067abc32",
+    "src/styles/text-alignment.css": "a59016dafaf5ddc1e5a3f4d1b8d59f24b4c4ea46fa563e4608a474c21a359ae7",
+    "src/layouts/ReviewLayout.astro": "c43f9c096e8db09fa6ad264e12fe71a56c3f4e924109d2e1e2b337940bfe1a3a",
     "src/lib/review-document.mjs": "80834576396174e159d8cdfee305fc91b78bbf4008759b7074ab230470e159cc",
     "src/pages/work/hsbc.astro": "ba41108562b0299963801d7b294cbbb9a0770a1373de1b04ef590c2cfa5f5dd5",
     "public/vendor/mermaid.min.js": "eda3a0ad572bbe69a318c1be0163e8233dd824f3f12939e5168feba207767151"

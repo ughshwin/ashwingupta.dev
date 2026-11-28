@@ -61,7 +61,7 @@
     "role": "Data Scientist",
     "company": "Gida Technologies",
     "bullets": [
-      "Here.app (HDFC ERGO) - 163-lang multilingual RAG • 97% factual accuracy",
+      "{{projects.here-app.displayName}} (HDFC ERGO) - multilingual RAG across {{projects.here-app.metrics.languagesSupported}} languages • {{projects.here-app.metrics.factualAccuracy}} factual accuracy",
       "Prismforce Skill Graph - +30% relevance • sub-50ms on NVIDIA T4",
       "Laminar / Metamorph / Polymorph - AI CMS • no-code chatbots • cURL→20+ lang API"
     ],
@@ -75,10 +75,10 @@
     "role": "AI Engineer",
     "company": "Coforge",
     "bullets": [
-      "Conversational Analytics (HSBC) - SBC→STT→LLM on GCP/RHEL • authored LLD + orchestration architecture",
-      "GIL fix: CPU-pinned procs + asyncio/uvloop • 20→140–160 sessions/VM • 1,600+ concurrent",
-      "Packer GCE automation • GCP log correlator: 250K lines <5s • MTTR 1–2hr→~10min",
-      "Compute: $118K→$8K/month (~$1.3M/yr) • Azure infra intelligence • Amex GBT RAG"
+      "{{projects.hsbc-voice.displayName}} (HSBC) - SBC→STT→LLM on GCP/RHEL • authored LLD + orchestration architecture",
+      "GIL fix with CPU-pinned processes and asyncio/uvloop • 20 → 140–160 sessions per VM • {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent sessions",
+      "Packer GCE automation • {{projects.hsbc-voice.metrics.correlatedLogLines}} log lines correlated and dashboard generated in {{projects.hsbc-voice.metrics.logCorrelationTime}} • MTTR from {{projects.hsbc-voice.metrics.incidentMttrBefore}} to {{projects.hsbc-voice.metrics.incidentMttr}}",
+      "Monthly compute cost fell from {{projects.hsbc-voice.metrics.monthlyComputeCostBefore}} to {{projects.hsbc-voice.metrics.monthlyComputeCost}} • Azure infrastructure documentation • Amex GBT RAG"
     ],
     "start": "2024-06",
     "end": "2026-06-05"
@@ -91,7 +91,7 @@
     "bullets": [
       "{{experience.skan.role}} - applied LLMs & agentic systems",
       "Process intelligence platform",
-      "Built the team's standard Process Dashboard • one-command onboarding • study & artefact kickoff: 3–4 hrs → 10–15 min"
+      "Built the team's standard {{projects.process-dashboard.displayName}} • one-command onboarding • study and artefact kickoff fell from 3–4 hours to {{projects.process-dashboard.metrics.kickoffTime}}"
     ],
     "start": "2026-06-15",
     "end": null
@@ -103,7 +103,7 @@
     "company": "IIIT Bangalore",
     "bullets": [
       "Dual specialisation - MLOps, GenAI & Agentic AI",
-      "Concurrent with Coforge - formalising the theory behind production systems",
+      "Formal study in the theory behind production systems",
       "Structural ML • probabilistic reasoning • optimisation • MLOps at scale"
     ],
     "start": "2025-10",

@@ -21,7 +21,11 @@ export const personSchema = {
   "image": new URL(profileImage, SITE_URL).href,
   "jobTitle": currentEmployment.role,
   "worksFor": { "@type": "Organization", "name": currentEmployment.company },
-  "memberOf": schemaEmployment.map(entry => ({ "@type": "EmployeeRole", roleName: entry.role, startDate: entry.start, ...(entry.end ? {endDate: entry.end} : {}), memberOf: {"@type":"Organization",name:entry.company} })),
+  "memberOf": schemaEmployment.map(entry => ({
+    "@type": "EmployeeRole",
+    roleName: entry.role,
+    memberOf: { "@type": "Organization", name: entry.company },
+  })),
   "alumniOf": alumni.map(entry => ({"@type":"EducationalOrganization",name:entry.company})),
   "knowsAbout": profile.knowsAbout,
   "sameAs": Object.values(profile.socials),

@@ -19,7 +19,7 @@ export const impacts: Impact[] = resolveCopy(data.entries).map(raw => {
   const project = entry.projectId ? projectById(entry.projectId) : null;
   return {
     ...entry,
-    item: project?.displayName || (entry.liveStat ? kaggle.datasetName : entry.item),
+    item: project?.shortName ?? project?.displayName ?? (entry.liveStat ? kaggle.datasetName : entry.item),
     href: project?.href || (entry.liveStat ? KAGGLE_DATASET_URL : entry.href),
     value: entry.liveStat ? formatKaggleCount(kaggle.recordedCounts[entry.liveStat]) : entry.value,
   };

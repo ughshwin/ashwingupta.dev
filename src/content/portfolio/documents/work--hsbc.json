@@ -2,14 +2,14 @@
   "metadata": {
     "canonical": "{{origin}}{{projects.hsbc-voice.href}}",
     "baselayout_title": "{{projects.hsbc-voice.title}} | {{profile.name}}",
-    "baselayout_description": "Conversational analytics platform for banking at scale. {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent sessions. {{projects.hsbc-voice.metrics.annualizedComputeSavings}} annualized savings. Case study.",
+    "baselayout_description": "HSBC conversational analytics case study covering {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent voice sessions and {{projects.hsbc-voice.metrics.annualizedComputeSavings}} in annualized compute savings.",
     "schema_name": "{{projects.hsbc-voice.title}}"
   },
   "blocks": {
     "intro_back_link": "← Back to featured",
     "intro_cs_context_badge": "Client Delivery • {{experience.coforge.company}}",
     "conversational_analytics_hsbc_cs_title": "{{projects.hsbc-voice.title}}",
-    "conversational_analytics_hsbc_cs_subtitle": "Conversational analytics platform for banking at scale. {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent sessions. {{projects.hsbc-voice.metrics.annualizedComputeSavings}} annualized savings.",
+    "conversational_analytics_hsbc_cs_subtitle": "Real-time voice infrastructure for live banking calls, supporting {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent sessions with {{projects.hsbc-voice.metrics.annualizedComputeSavings}} in annualized compute savings.",
     "conversational_analytics_hsbc_cs_delta_heading": "Δ Infrastructure",
     "infrastructure_before_heading": "Before",
     "infrastructure_after_heading": "After",
@@ -20,12 +20,12 @@
     "infrastructure_application_before": "Single Python process, threading model, no supervision",
     "infrastructure_application_after": "8 CPU-pinned processes, asyncio + uvloop, systemd supervised",
     "infrastructure_observability_label": "Observability",
-    "infrastructure_observability_before": "No log correlation - manual incident reconstruction, 1–2 hrs",
-    "infrastructure_observability_after": "GCP Log Correlator - 250K+ lines correlated in 5–6 min",
+    "infrastructure_observability_before": "Manual log reconstruction took {{projects.hsbc-voice.metrics.incidentMttrBefore}}",
+    "infrastructure_observability_after": "GCP log correlator processed {{projects.hsbc-voice.metrics.correlatedLogLines}} lines and generated the dashboard in {{projects.hsbc-voice.metrics.logCorrelationTime}}",
     "the_constraint_environment_cs_section_title": "The Constraint Environment",
-    "the_constraint_environment_cs_body": "HSBC is the world's largest bank by assets. Every engineering decision operates under compliance and security requirements that most teams never encounter. Timeline pressure was acute - services companies move fast, sometimes unreasonably so.",
+    "the_constraint_environment_cs_body": "The project ran on HSBC's live banking infrastructure. Every engineering decision had to meet the bank's compliance and security requirements under a tight delivery timeline.",
     "the_constraint_environment_cs_body_2": "The production environment: Google Cloud Platform, RHEL VMs, a real-time SIP voice stack handling live banking calls. Latency wasn't a preference - it was a contract. Packet loss above 5% was an incident. Downtime had regulatory implications.",
-    "the_constraint_environment_cs_body_3": "Timeline pressure was typical of services delivery - fast, often unreasonably so, with scope evolving mid-execution. The compliance environment was HSBC's: one of the world's most scrutinised financial institutions, with data handling, access controls, and operational standards that aren't negotiable. Every architectural decision had to satisfy both the engineering constraint and the compliance constraint simultaneously. There was no sandbox for testing ideas - changes went into a live banking infrastructure.",
+    "the_constraint_environment_cs_body_3": "Scope evolved during delivery. The architecture had to satisfy requirements for data handling, access controls, and operational standards. Changes went into live infrastructure without a sandbox for testing ideas.",
     "what_was_actually_broken_cs_section_title": "What Was Actually Broken",
     "what_was_actually_broken_cs_body": "GCP console's VM utilisation board showed we'd never cross about 20% CPU utilisation - but call quality and session capacity kept bottlenecking hard at 20 concurrent calls per VM. The whole team believed the code was incorrect. I knew the code was right. Something else was wrong.",
     "what_was_actually_broken_cs_body_2": "Running",
@@ -52,12 +52,12 @@
     "the_architecture_decision_cs_diagram_label_3": "Process Startup and Lifecycle",
     "observability_after_cs_section_title": "Observability - After",
     "observability_after_cs_body": "The replacement: a GCP Logging API pipeline that ingested every log from every service in the stack - GCE VMs, GKE pods, ingresses, egresses, databases, caches, APIs - sorted them by conversation ID, grouped them by agent extension, highlighted failure points, and generated a complete dashboard of every agent and every conversation within the specified time window.",
-    "observability_after_cs_body_2": "Input: time window start, time window end, environment (dev / UAT / pre-prod / prod). Output: full correlated trace of all agents and all conversations, failure points marked, generated automatically. 250,000+ log lines ingested, processed, analysed, and dashboard generated in under 5–6 minutes. MTTR dropped from 1–2 hours to approximately 10 minutes.",
+    "observability_after_cs_body_2": "Given a time window and an environment (dev, UAT, pre-prod, or prod), the correlator builds a trace of every agent and conversation and marks failure points. Ingesting and processing {{projects.hsbc-voice.metrics.correlatedLogLines}} log lines and generating the dashboard took {{projects.hsbc-voice.metrics.logCorrelationTime}}. Mean time to resolve incidents fell from {{projects.hsbc-voice.metrics.incidentMttrBefore}} to {{projects.hsbc-voice.metrics.incidentMttr}}.",
     "observability_after_cs_diagram_label": "GCP Log Correlator - Full Pipeline Architecture",
     "observability_after_cs_diagram_label_2": "Incident Response Workflow - After",
     "what_a_senior_engineer_should_take_away_cs_section_title": "What a Senior Engineer Should Take Away",
     "what_a_senior_engineer_should_take_away_cs_body": "The GIL problem is well-known in Python. What's less discussed is how session-bound media processing constrains your options for escaping it. Multiprocessing across a SIP session context is non-trivial - you can't naively offload without breaking session continuity. The CPU-pinned parallel instances approach bypasses the coordination problem entirely by accepting the trade-off: more memory overhead per instance, simpler architecture, no shared state.",
-    "what_a_senior_engineer_should_take_away_cs_body_2": "The observability work is the part most teams skip until the third incident. Cross-stack log correlation built before the first production incident is qualitatively different from log correlation bolted on after. When logs are correlated by design, you're never reconstructing - you're reading. The difference in incident response time reflects this directly.",
+    "what_a_senior_engineer_should_take_away_cs_body_2": "Cross-stack log correlation let the on-call engineer read a single incident timeline. That removed the manual work of stitching together logs from different services.",
     "what_a_senior_engineer_should_take_away_cs_body_3": "The underlying lesson: at {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent sessions under a strict latency SLO for a bank, every architectural choice has a cost that's immediately measurable. There's no room for \"we'll fix this later.\" The system had to be correct from the first deployment into production.",
     "what_a_senior_engineer_should_take_away_span": "© 2026 {{profile.name}} • {{profile.headline}} • {{profile.location.city}}, {{profile.location.country}}"
   },
@@ -90,11 +90,11 @@
       },
       {
         "value": "{{projects.hsbc-voice.metrics.incidentMttr}}",
-        "label": "MTTR (from 1–2 hours)"
+        "label": "MTTR (from {{projects.hsbc-voice.metrics.incidentMttrBefore}})"
       },
       {
         "value": "{{projects.hsbc-voice.metrics.monthlyComputeCost}}",
-        "label": "Monthly compute cost (from $118K)"
+        "label": "Monthly compute cost (from {{projects.hsbc-voice.metrics.monthlyComputeCostBefore}})"
       },
       {
         "value": "{{projects.hsbc-voice.metrics.peakLatencySlo}}",
