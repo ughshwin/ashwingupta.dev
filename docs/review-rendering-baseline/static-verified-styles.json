@@ -5,7 +5,7 @@
     "src/styles/tailwind.css": "bbd2568e24c6cf317129280fa5f770715057c435c6cbd939e48b28dd6806d4a3",
     "src/styles/theme.css": "bbebb4cd280d5c3a3e808233670b18e7ce72c08da66823522d2b5ca3166acde7",
     "src/styles/static-home.css": "4ce61920f7de1e29c3614f862b82f3844614a751d58bbbacd8b7386b067abc32",
-    "src/styles/text-alignment.css": "a59016dafaf5ddc1e5a3f4d1b8d59f24b4c4ea46fa563e4608a474c21a359ae7",
+    "src/styles/text-alignment.css": "de124642b42fbe0f25469633396676293c2909867738367bf73dbf3cc7f1e04b",
     "src/layouts/ReviewLayout.astro": "f600178fd1ff19d16e8f6c6f94eb45dfa1a1a841f54ce2da76de65e394ba3101",
     "src/lib/review-document.mjs": "80834576396174e159d8cdfee305fc91b78bbf4008759b7074ab230470e159cc",
     "src/pages/work/hsbc.astro": "ba41108562b0299963801d7b294cbbb9a0770a1373de1b04ef590c2cfa5f5dd5",

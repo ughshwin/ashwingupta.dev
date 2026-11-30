@@ -17,3 +17,8 @@ body :is(h1, h2, h3, h4, h5, h6, [role="heading"]),
 body :is(.rv-card > .rv-serif, .native-project-title, .native-awards-title, .cs-delta-heading, .phase-title) {
   text-align: left !important;
 }
+
+.rv-footer-credits,
+.rv-footer-credits * {
+  text-align: center !important;
+}
