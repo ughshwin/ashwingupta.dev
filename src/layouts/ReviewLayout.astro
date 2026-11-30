@@ -123,7 +123,7 @@ const article = jsonLd.find(s => ['Article','ScholarlyArticle'].includes(s['@typ
     {home && <footer class="rv-footer rv-footer-credits" data-review-chrome>{nativeHome ? <div>{contactCopy.vision_design_by_ashwin_gupta}</div> : <Fragment set:html={footerHtml} />}</footer>}
     <div class="rv-utility-bar" data-review-chrome>
       <div class="rv-frame rv-utilities">
-        <ClockWidget client:idle />
+        <ClockWidget client:load />
         <div class="rv-readouts"><span data-session></span><span data-coords></span></div>
       </div>
     </div>

@@ -5,6 +5,26 @@ import { MapPin } from "lucide-react";
 
 type Airport = { code: string; lat: number; lng: number };
 type LocationStatus = "unavailable" | "available" | "locating";
+const LOCATION_PROMPT_KEY = "portfolio-location-requested";
+
+async function locationPermission() {
+  try {
+    const permission = await navigator.permissions?.query({ name: "geolocation" });
+    return permission?.state;
+  } catch {
+    return undefined;
+  }
+}
+
+function claimLocationPrompt() {
+  try {
+    if (sessionStorage.getItem(LOCATION_PROMPT_KEY)) return false;
+    sessionStorage.setItem(LOCATION_PROMPT_KEY, "1");
+  } catch {
+    // A storage restriction should not prevent the browser's permission prompt.
+  }
+  return true;
+}
 
 function nearestAirport(airports: Airport[], latitude: number, longitude: number) {
   const radians = Math.PI / 180;
@@ -129,7 +149,10 @@ export function ClockWidget() {
           finish("available");
         }
       },
-      error => finish(error.code === error.PERMISSION_DENIED ? "unavailable" : "available"),
+      async error => {
+        const denied = error.code === error.PERMISSION_DENIED && await locationPermission() === "denied";
+        finish(denied ? "unavailable" : "available");
+      },
       { timeout: 6000, maximumAge: 300_000 },
     );
   }, []);
@@ -138,12 +161,13 @@ export function ClockWidget() {
     if (!navigator.geolocation) return;
     setStatus("available");
     let active = true;
-    navigator.permissions?.query({ name: "geolocation" }).then(permission => {
+    void locationPermission().then(permission => {
       if (!active) return;
-      if (permission.state === "granted") locate();
-      if (permission.state === "denied") setStatus("unavailable");
-    }).catch(() => {
-      // The button still works when the browser cannot query permission state.
+      if (permission === "denied") {
+        setStatus("unavailable");
+      } else if (permission === "granted" || claimLocationPrompt()) {
+        locate();
+      }
     });
     return () => { active = false; };
   }, [locate]);
