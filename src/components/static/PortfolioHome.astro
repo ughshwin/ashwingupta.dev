@@ -19,9 +19,10 @@ import experienceCopySource from '../../content/portfolio/copy/ExperienceTimelin
 import projectCopySource from '../../content/portfolio/copy/Projects.json';
 import recommendationCopySource from '../../content/portfolio/copy/Recommendations.json';
 import skillCopySource from '../../content/portfolio/copy/Skills.json';
-import { inlineCopy, staticAsset } from '../../lib/static-assets';
+import { inlineCopy } from '../../lib/static-assets';
 import ImpactReadingPane from './ImpactReadingPane.astro';
 import NarrativeCard from './NarrativeCard.astro';
+import PortfolioLogo from './PortfolioLogo.astro';
 
 const about=resolveCopy(aboutSource), recommendations=resolveCopy(recommendationSource),skills=resolveCopy(skillsSource);
 const hero=resolveCopy(heroSource), aboutCopy=resolveCopy(aboutCopySource), experienceCopy=resolveCopy(experienceCopySource);
@@ -50,7 +51,7 @@ const icons:Record<string,typeof Mail>={email:Mail,github:Github,linkedin:Linked
     <div class="rv-card about-principles"><p class="rv-label">{aboutCopy.principlesHeading}</p>{about.principles.map(principle => <p>- {principle}</p>)}</div>
     <div class="native-awards-title">{aboutCopy.achievementsHeading}</div>
     <div class="rv-highlights">{getAchievements().map(achievement=><div data-achievement={achievement.id}>
-      <img class="rv-logo" src={staticAsset(achievement.icon)} alt="" width="28" height="28" loading="lazy" />
+      <PortfolioLogo class="rv-logo" src={achievement.icon} alt="" width="28" height="28" loading="lazy" />
       <p class="rv-serif" data-kaggle-highlight={achievement.id==='human-faces' || undefined}>{achievement.title}</p>
       <span class="rv-label">{achievement.time}</span><div class="rv-preline">{achievement.sub}</div>
     </div>)}</div>
@@ -102,7 +103,7 @@ const icons:Record<string,typeof Mail>={email:Mail,github:Github,linkedin:Linked
             <li>
               <div class="rv-tech-marks" aria-hidden="true">
                 {technology.icons.map(icon => (
-                  <img class="rv-logo" src={staticAsset('/logos/' + icon)} width="30" height="30" alt="" loading="lazy" />
+                  <PortfolioLogo class="rv-logo" src={'/logos/' + icon} width="30" height="30" alt="" loading="lazy" />
                 ))}
               </div>
               <div class="rv-tech-copy">

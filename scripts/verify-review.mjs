@@ -102,7 +102,23 @@ for (const area of areas) {
 assert.deepEqual(areas.filter(n=>attr(n,'hidden')===undefined).map(n=>attr(n,'data-impact-results')),impactOrder.slice(0,1),'First Impact category opens on load');
 assert.equal(walk(section('stack')).filter(n=>hasClass(n,'native-skill-category')).length,read('skills').length,'All skill categories retained');
 assert.equal(walk(section('projects')).filter(node => ['img', 'svg'].includes(node.tagName)).length, 0, 'Project cards use text-only headings');
-for(const logo of ['hsbc-black.svg','kaggle-black.png','sipp-black.png'])assert.ok(home.some(n=>n.tagName==='img'&&attr(n,'src')?.endsWith(logo)),'Dark logo '+logo);
+const logos = home.filter(n => n.tagName === 'img' && hasClass(n, 'rv-logo'));
+for (const logo of ['hsbc-black.svg', 'kaggle.svg', 'sipp.svg']) {
+  assert.ok(logos.some(n => attr(n, 'src')?.endsWith('/' + logo)), 'SVG logo ' + logo);
+}
+for (const img of logos) {
+  const source = attr(img, 'src');
+  assert.match(source, /^\/(?:logos|review-assets\/logos)\/[^?#]+\.svg$/, 'Home logo is an SVG');
+  assert.ok(fs.existsSync(path.join('dist', source)), 'Logo is included in the build: ' + source);
+}
+const darkMarks = home.filter(n => n.tagName === 'source' && attr(n, 'data-dark-logo') !== undefined);
+assert.ok(darkMarks.length > 0, 'The homepage has logos for dark mode');
+for (const source of darkMarks) {
+  const url = attr(source, 'srcset');
+  assert.equal(attr(source, 'media'), 'screen and (prefers-color-scheme: dark)');
+  assert.match(url, /^\/(?:logos|review-assets\/logos)\/[^?#]+\.svg$/, 'Dark logo is an SVG');
+  assert.ok(fs.existsSync(path.join('dist', url)), 'Dark logo is included in the build: ' + url);
+}
 for(const [original,dark]of Object.entries(JSON.parse(fs.readFileSync('src/lib/review-svg-assets.json','utf8'))))assert.equal(fs.readFileSync('public'+dark,'utf8'),darkenWhiteSvg(fs.readFileSync('public'+original,'utf8')),dark+' changes white paint only');
 const hosting=JSON.parse(fs.readFileSync('vercel.json','utf8'));
 for(const [from,to]of Object.entries(siteRedirects)){
