@@ -1,0 +1,4 @@
+Contact: mailto:ashwingupta3012@gmail.com
+Expires: 2027-11-30T00:00:00Z
+Canonical: https://www.ashwingupta.dev/.well-known/security.txt
+Canonical: https://ashwingupta.dev/.well-known/security.txt
