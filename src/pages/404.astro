@@ -6,6 +6,8 @@ import '@fontsource/playfair-display/latin-400.css';
 import { chromeCopy } from '../content/portfolio/chrome';
 import copy from '../content/portfolio/copy/NotFound.json';
 import { profile } from '../content/portfolio/profile';
+import ThemeHead from '../components/static/ThemeHead.astro';
+import ThemeToggle from '../components/static/ThemeToggle.astro';
 
 const { routes, resources } = chromeCopy;
 ---
@@ -16,7 +18,7 @@ const { routes, resources } = chromeCopy;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
-    <meta name="theme-color" content="#f5f2ed" />
+    <ThemeHead />
     <link rel="icon" href={resources.favicon} type="image/svg+xml" />
     <title>{copy.title} | {profile.name}</title>
   </head>
@@ -24,7 +26,10 @@ const { routes, resources } = chromeCopy;
     <div class="frame">
       <header class="masthead">
         <a class="wordmark" href={routes.home}>{profile.name}<span aria-hidden="true">.</span></a>
-        <a class="articles" href={routes.articles}>{copy.articlesLabel} <span aria-hidden="true">↗</span></a>
+        <div class="site-masthead-actions">
+          <a class="articles" href={routes.articles}>{copy.articlesLabel} <span aria-hidden="true">↗</span></a>
+          <ThemeToggle />
+        </div>
       </header>
       <main class="error">
         <p class="status">404</p>
@@ -43,15 +48,10 @@ const { routes, resources } = chromeCopy;
 
 <style>
   body {
-    --paper: #f5f2ed;
-    --ink: #1d293b;
-    --muted: #536176;
-    --accent: #244ac0;
-    --rule: #ccd2dd;
     --mono: 'DM Mono', Consolas, monospace;
     margin: 0;
-    background: var(--paper);
-    color: var(--ink);
+    background: var(--portfolio-paper);
+    color: var(--portfolio-ink);
     font: 400 1rem/1.5 'DM Sans', system-ui, sans-serif;
   }
 
@@ -68,7 +68,7 @@ const { routes, resources } = chromeCopy;
     justify-content: space-between;
     gap: 0 1rem;
     min-block-size: 4.15rem;
-    border-block-end: 1px solid var(--ink);
+    border-block-end: 1px solid light-dark(var(--portfolio-ink), var(--portfolio-rule));
   }
 
   a {
@@ -78,7 +78,7 @@ const { routes, resources } = chromeCopy;
   }
 
   a:hover { text-decoration: underline; }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  a:focus-visible { outline: 2px solid var(--portfolio-accent); outline-offset: 4px; }
 
   .masthead a,
   .actions a {
@@ -89,7 +89,7 @@ const { routes, resources } = chromeCopy;
 
   .wordmark { font-size: 1.125rem; font-weight: 600; letter-spacing: -.035em; }
   .wordmark span,
-  h1 span { color: var(--accent); }
+  h1 span { color: var(--portfolio-accent); }
   .articles { gap: .44rem; font: 400 .79rem/1.4 var(--mono); }
 
   .error {
@@ -100,14 +100,14 @@ const { routes, resources } = chromeCopy;
 
   .status {
     margin: .25rem 0 0;
-    color: var(--accent);
+    color: var(--portfolio-accent);
     font: 400 clamp(2rem, 5.4vw, 4.4rem)/1 var(--mono);
     letter-spacing: -.075em;
   }
 
   .error-copy {
     padding-inline-start: clamp(1.4rem, 4.7vw, 3.25rem);
-    border-inline-start: 1px solid var(--rule);
+    border-inline-start: 1px solid var(--portfolio-rule);
   }
 
   h1 {
@@ -117,7 +117,7 @@ const { routes, resources } = chromeCopy;
     text-wrap: balance;
   }
 
-  .description { max-inline-size: 36ch; margin: .85rem 0 0; color: var(--muted); }
+  .description { max-inline-size: 36ch; margin: .85rem 0 0; color: var(--portfolio-muted); }
 
   .actions {
     display: flex;
@@ -129,7 +129,7 @@ const { routes, resources } = chromeCopy;
   }
 
   .actions a { gap: .44rem; }
-  .primary { padding-inline: .9rem; background: var(--accent); color: #fff; }
+  .primary { padding-inline: .9rem; background: var(--portfolio-blue); color: var(--portfolio-on-blue); }
 
   @media (max-width: 540px) {
     .error { grid-template-columns: 1fr; gap: .8rem; }

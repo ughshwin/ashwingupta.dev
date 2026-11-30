@@ -23,6 +23,8 @@ import { Github, Linkedin } from '../lib/social-icons';
 import { ClockWidget } from '../app/components/ClockWidget';
 import { contactCopy } from '../content/portfolio/contact';
 import AwwwardsRibbon from '../components/static/AwwwardsRibbon.astro';
+import ThemeHead from '../components/static/ThemeHead.astro';
+import ThemeToggle from '../components/static/ThemeToggle.astro';
 const documentContent = resolveCopy(documentContentSource);
 
 const { title = siteTitle, description = siteDescription, canonical = profile.siteUrl, image = socialImage, jsonLd = [], nativeHome = false, contents: nativeContents = [] } = Astro.props;
@@ -38,7 +40,7 @@ const article = jsonLd.find(s => ['Article','ScholarlyArticle'].includes(s['@typ
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f5f2ed" />
+    <ThemeHead />
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="author" content={profile.name} />
@@ -73,8 +75,11 @@ const article = jsonLd.find(s => ['Article','ScholarlyArticle'].includes(s['@typ
     <div class="rv-frame">
       <header class="rv-masthead" data-review-chrome>
         <a class="rv-brand" href={documentContent.links.a_href}>{documentContent.blocks.intro_rv_brand} <span>{documentContent.blocks.intro_span}</span></a>
-        <a class="rv-link rv-mobile-articles" href={documentContent.links.a_href_2}>{documentContent.blocks.intro_span_2}</a>
-        <span class="rv-masthead-note">{documentContent.blocks.intro_rv_masthead_note}</span>
+        <div class="site-masthead-actions">
+          <a class="rv-link rv-mobile-articles" href={documentContent.links.a_href_2}>{documentContent.blocks.intro_span_2}</a>
+          <span class="rv-masthead-note">{documentContent.blocks.intro_rv_masthead_note}</span>
+          <ThemeToggle />
+        </div>
       </header>
       <div class="rv-layout">
         <aside class="rv-rail" data-review-chrome>

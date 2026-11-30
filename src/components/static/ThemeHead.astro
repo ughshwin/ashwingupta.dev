@@ -1,0 +1,62 @@
+---
+import '../../styles/portfolio-theme.css';
+---
+
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#252525" media="(prefers-color-scheme: dark)" />
+<meta name="theme-color" content="#f5f2ed" />
+<script is:inline>
+  (() => {
+    const root = document.documentElement;
+    const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
+    const storageKey = 'portfolio-theme';
+    const themeMeta = document.querySelectorAll('meta[name="theme-color"]');
+    const colors = { dark: themeMeta[0].content, light: themeMeta[1].content };
+
+    function storedTheme() {
+      try {
+        const value = localStorage.getItem(storageKey);
+        if (value === 'light' || value === 'dark') return value;
+      } catch {
+        // The device setting still works when storage is unavailable.
+      }
+      return null;
+    }
+
+    let preference = storedTheme();
+    let toggle;
+
+    function applyTheme() {
+      const theme = preference ?? (systemTheme.matches ? 'dark' : 'light');
+      root.dataset.theme = theme;
+      for (const meta of themeMeta) meta.content = colors[theme];
+      toggle?.setAttribute('aria-pressed', String(theme === 'dark'));
+    }
+
+    applyTheme();
+    systemTheme.addEventListener('change', applyTheme);
+    window.addEventListener('storage', event => {
+      if (event.key !== storageKey && event.key !== null) return;
+      preference = storedTheme();
+      applyTheme();
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      toggle = document.querySelector('[data-theme-toggle]');
+      if (!toggle) return;
+
+      toggle.addEventListener('click', () => {
+        preference = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        try {
+          localStorage.setItem(storageKey, preference);
+        } catch {
+          // Keep the current page switchable even without storage.
+        }
+        applyTheme();
+      });
+
+      applyTheme();
+      toggle.hidden = false;
+    }, { once: true });
+  })();
+</script>
