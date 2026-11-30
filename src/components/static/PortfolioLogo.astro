@@ -1,0 +1,16 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import { logoSources } from '../../lib/static-assets';
+
+interface Props extends HTMLAttributes<'img'> {
+  src: string;
+}
+
+const { src, ...attributes } = Astro.props;
+const { light, dark } = logoSources(src);
+---
+
+<picture class="portfolio-logo">
+  {dark && <source srcset={dark} media="screen and (prefers-color-scheme: dark)" data-dark-logo />}
+  <img {...attributes} src={light} />
+</picture>

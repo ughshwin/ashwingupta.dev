@@ -40,11 +40,12 @@ body.review-edition .rv-rail nav a[aria-current="location"] > span:is(:first-chi
   color: light-dark(var(--rv-accent), var(--portfolio-on-blue));
 }
 
-/* These assets contain fixed dark artwork. Give them a readable canvas. */
-.review-edition .rv-protected-diagram .mermaid,
-.review-edition img.rv-logo {
+/* The case-study diagrams are rendered with fixed dark ink. */
+.review-edition .rv-protected-diagram .mermaid {
   background-color: var(--portfolio-media-paper);
 }
+
+.portfolio-logo { display: contents; }
 
 .site-masthead-actions {
   display: flex;

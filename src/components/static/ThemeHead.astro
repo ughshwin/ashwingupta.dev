@@ -25,11 +25,13 @@ import '../../styles/portfolio-theme.css';
 
     let preference = storedTheme();
     let toggle;
+    let logoSources = [];
 
     function applyTheme() {
       const theme = preference ?? (systemTheme.matches ? 'dark' : 'light');
       root.dataset.theme = theme;
       for (const meta of themeMeta) meta.content = colors[theme];
+      for (const source of logoSources) source.media = theme === 'dark' ? 'screen' : 'not all';
       toggle?.setAttribute('aria-pressed', String(theme === 'dark'));
     }
 
@@ -43,6 +45,7 @@ import '../../styles/portfolio-theme.css';
 
     document.addEventListener('DOMContentLoaded', () => {
       toggle = document.querySelector('[data-theme-toggle]');
+      logoSources = document.querySelectorAll('source[data-dark-logo]');
       if (!toggle) return;
 
       toggle.addEventListener('click', () => {
