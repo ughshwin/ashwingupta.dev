@@ -1,11 +1,11 @@
 :root {
   color-scheme: light dark;
-  --portfolio-paper: light-dark(#f5f2ed, #252525);
+  --portfolio-paper: light-dark(#f5f2ed, #111111);
   --portfolio-ink: light-dark(#1d293b, #ededed);
   --portfolio-muted: light-dark(#536176, #b3b3b3);
   --portfolio-accent: light-dark(#244ac0, #6898ff);
-  --portfolio-rule: light-dark(#ccd2dd, #484848);
-  --portfolio-wash: light-dark(#e9edf6, #2e2e2e);
+  --portfolio-rule: light-dark(#ccd2dd, #383838);
+  --portfolio-wash: light-dark(#e9edf6, #1b1b1b);
   --portfolio-blue: #244ac0;
   --portfolio-on-blue: light-dark(#fff, #ededed);
   --portfolio-media-paper: light-dark(transparent, #e2e2e2);
