@@ -1,0 +1,101 @@
+:root {
+  color-scheme: light dark;
+  --portfolio-paper: light-dark(#f5f2ed, #252525);
+  --portfolio-ink: light-dark(#1d293b, #ededed);
+  --portfolio-muted: light-dark(#536176, #b3b3b3);
+  --portfolio-accent: light-dark(#244ac0, #6898ff);
+  --portfolio-rule: light-dark(#ccd2dd, #484848);
+  --portfolio-wash: light-dark(#e9edf6, #2e2e2e);
+  --portfolio-blue: #244ac0;
+  --portfolio-on-blue: light-dark(#fff, #ededed);
+  --portfolio-media-paper: light-dark(transparent, #e2e2e2);
+  background: var(--portfolio-paper);
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+html body.review-edition {
+  --rv-paper: var(--portfolio-paper);
+  --rv-ink: var(--portfolio-ink);
+  --rv-muted: var(--portfolio-muted);
+  --rv-accent: var(--portfolio-accent);
+  --rv-rule: var(--portfolio-rule);
+  --rv-wash: var(--portfolio-wash);
+}
+
+.review-edition .rv-masthead {
+  border-block-end-color: light-dark(var(--rv-ink), var(--rv-rule));
+}
+
+.review-edition .rv-footer {
+  border-block-start-color: light-dark(var(--rv-ink), var(--rv-rule));
+}
+
+.review-edition .rv-rail nav a[aria-current="location"] {
+  background: light-dark(transparent, var(--portfolio-blue));
+}
+
+body.review-edition .rv-rail nav a[aria-current="location"] > span:is(:first-child, :last-child) {
+  color: light-dark(var(--rv-accent), var(--portfolio-on-blue));
+}
+
+/* These assets contain fixed dark artwork. Give them a readable canvas. */
+.review-edition .rv-protected-diagram .mermaid,
+.review-edition img.rv-logo {
+  background-color: var(--portfolio-media-paper);
+}
+
+.site-masthead-actions {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(.5rem, 2vw, 1rem);
+}
+
+.site-theme-toggle {
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  padding: 0;
+  border: 1px solid var(--portfolio-rule);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--portfolio-ink);
+  cursor: pointer;
+}
+
+.site-theme-toggle:hover {
+  background: var(--portfolio-wash);
+  color: var(--portfolio-accent);
+}
+
+.site-theme-toggle:focus-visible {
+  outline: 2px solid var(--portfolio-accent);
+  outline-offset: 3px;
+}
+
+.site-theme-toggle[hidden],
+.site-theme-toggle[aria-pressed="false"] .site-theme-sun,
+.site-theme-toggle[aria-pressed="true"] .site-theme-moon {
+  display: none;
+}
+
+@media (max-width: 360px) {
+  .review-edition .rv-masthead { gap: 5px; }
+  .review-edition .rv-masthead .rv-brand {
+    min-inline-size: 0;
+    font-size: 20px;
+    white-space: normal;
+  }
+  .review-edition .site-masthead-actions { gap: 4px; }
+}
+
+@media print {
+  :root,
+  :root[data-theme] { color-scheme: light; background: #fff; }
+  .site-theme-toggle { display: none; }
+}

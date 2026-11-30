@@ -1,0 +1,11 @@
+---
+import { Moon, Sun } from 'lucide-react';
+import { chromeCopy } from '../../content/portfolio/chrome';
+
+const label = chromeCopy.review.darkThemeLabel;
+---
+
+<button class="site-theme-toggle" type="button" data-theme-toggle aria-label={label} aria-pressed="false" title={label} hidden>
+  <Moon className="site-theme-moon" size={18} aria-hidden="true" />
+  <Sun className="site-theme-sun" size={18} aria-hidden="true" />
+</button>

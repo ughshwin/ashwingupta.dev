@@ -32,6 +32,7 @@
   "review": {
     "name": "The Technical Review",
     "initials": "{{profile.initials}}",
-    "mastheadNote": "AI systems / Engineering / Research"
+    "mastheadNote": "AI systems / Engineering / Research",
+    "darkThemeLabel": "Dark theme"
   }
 }
