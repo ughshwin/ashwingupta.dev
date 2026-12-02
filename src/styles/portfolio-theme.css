@@ -3,11 +3,11 @@
   --portfolio-paper: light-dark(#f5f2ed, #111111);
   --portfolio-ink: light-dark(#1d293b, #ededed);
   --portfolio-muted: light-dark(#536176, #b3b3b3);
-  --portfolio-accent: light-dark(#244ac0, #6898ff);
+  --portfolio-accent: light-dark(#244ac0, #8a98d7);
   --portfolio-rule: light-dark(#ccd2dd, #383838);
   --portfolio-wash: light-dark(#e9edf6, #1b1b1b);
-  --portfolio-blue: #244ac0;
-  --portfolio-on-blue: light-dark(#fff, #ededed);
+  --portfolio-accent-fill: light-dark(#244ac0, #465089);
+  --portfolio-on-accent-fill: light-dark(#fff, #ededed);
   --portfolio-media-paper: light-dark(transparent, #e2e2e2);
   background: var(--portfolio-paper);
 }
@@ -33,11 +33,11 @@ html body.review-edition {
 }
 
 .review-edition .rv-rail nav a[aria-current="location"] {
-  background: light-dark(transparent, var(--portfolio-blue));
+  background: light-dark(transparent, var(--portfolio-accent-fill));
 }
 
 body.review-edition .rv-rail nav a[aria-current="location"] > span:is(:first-child, :last-child) {
-  color: light-dark(var(--rv-accent), var(--portfolio-on-blue));
+  color: light-dark(var(--rv-accent), var(--portfolio-on-accent-fill));
 }
 
 /* The case-study diagrams are rendered with fixed dark ink. */

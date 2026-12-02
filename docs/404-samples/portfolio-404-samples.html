@@ -1,0 +1,298 @@
+<div id="portfolio-404-samples" class="viz-carousel" aria-label="Portfolio 404 page designs">
+  <section data-variant="Editorial" aria-label="Editorial 404 page">
+    <article class="preview editorial" data-accent="#244ac0" aria-label="Editorial page styling">
+      <header class="masthead">
+        <a class="wordmark" href="https://www.ashwingupta.dev/" target="_blank" rel="noopener">Ashwin Gupta<span>.</span></a>
+        <a class="masthead-link" href="https://www.ashwingupta.dev/articles" target="_blank" rel="noopener">Articles <span aria-hidden="true">↗</span></a>
+      </header>
+      <main class="editorial-main">
+        <p class="folio-number">404</p>
+        <div class="editorial-copy">
+          <h1>Page not found<span>.</span></h1>
+          <p class="intro">This link may be out of date. Head back to the homepage or browse the projects.</p>
+          <nav class="actions" aria-label="Continue browsing">
+            <a class="primary" href="https://www.ashwingupta.dev/" target="_blank" rel="noopener"><span aria-hidden="true">←</span> Back to home</a>
+            <a class="secondary" href="https://www.ashwingupta.dev/projects" target="_blank" rel="noopener">Browse projects <span aria-hidden="true">↗</span></a>
+          </nav>
+        </div>
+      </main>
+    </article>
+  </section>
+
+  <section data-variant="Signal" aria-label="Signal 404 page" hidden>
+    <article class="preview signal" data-accent="#bce8bf" aria-label="Signal page styling">
+      <header class="masthead">
+        <a class="wordmark" href="https://www.ashwingupta.dev/" target="_blank" rel="noopener">Ashwin Gupta<span>.</span></a>
+        <a class="masthead-link" href="https://www.ashwingupta.dev/projects" target="_blank" rel="noopener">Projects <span aria-hidden="true">↗</span></a>
+      </header>
+      <main class="signal-main">
+        <p class="status"><span class="indicator" aria-hidden="true"></span> HTTP 404</p>
+        <h1>Signal lost<span>.</span></h1>
+        <p class="intro">There’s no page at this address. Return home or pick up with an article.</p>
+        <nav class="actions" aria-label="Continue browsing">
+          <a class="primary" href="https://www.ashwingupta.dev/" target="_blank" rel="noopener">Back to home <span aria-hidden="true">→</span></a>
+          <a class="secondary" href="https://www.ashwingupta.dev/articles" target="_blank" rel="noopener">Read the articles <span aria-hidden="true">↗</span></a>
+        </nav>
+      </main>
+    </article>
+  </section>
+
+  <section data-variant="Site index" aria-label="Site index 404 page" hidden>
+    <article class="preview index" data-accent="#244ac0" aria-label="Site index page styling">
+      <header class="masthead">
+        <a class="wordmark" href="https://www.ashwingupta.dev/" target="_blank" rel="noopener">Ashwin Gupta<span>.</span></a>
+        <a class="masthead-link" href="https://www.ashwingupta.dev/" target="_blank" rel="noopener"><span aria-hidden="true">←</span> Home</a>
+      </header>
+      <main class="index-main">
+        <p class="status">404</p>
+        <h1>Page not found<span>.</span></h1>
+        <p class="intro">Try one of these sections to find what you came for.</p>
+        <nav class="site-links" aria-label="Portfolio sections">
+          <a href="https://www.ashwingupta.dev/projects" target="_blank" rel="noopener"><span class="link-title">Projects</span><span class="link-detail">Work and research</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.ashwingupta.dev/articles" target="_blank" rel="noopener"><span class="link-title">Articles</span><span class="link-detail">Essays on systems and design</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.ashwingupta.dev/about" target="_blank" rel="noopener"><span class="link-title">About</span><span class="link-detail">Background and experience</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+        </nav>
+      </main>
+    </article>
+  </section>
+</div>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:wght@400;500;600&family=Playfair+Display&display=swap');
+
+  #portfolio-404-samples .preview {
+    --paper: #f5f2ed;
+    --ink: #1d293b;
+    --muted: #536176;
+    --accent: #244ac0;
+    --rule: #ccd2dd;
+    --button-ink: #fff;
+    --serif: 'Playfair Display', Georgia, serif;
+    --mono: 'DM Mono', Consolas, monospace;
+    --gutter: clamp(1.25rem, 5vw, 3.5rem);
+    box-sizing: border-box;
+    min-block-size: 28rem;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    padding-inline: var(--gutter);
+    background: var(--paper);
+    color: var(--ink);
+    font: 400 1rem/1.5 'DM Sans', system-ui, sans-serif;
+  }
+
+  #portfolio-404-samples .preview :is(h1, p) { margin: 0; }
+  #portfolio-404-samples .preview h1 {
+    font: 400 clamp(2.5rem, 7vw, 5.25rem)/1.08 var(--serif);
+    letter-spacing: -.055em;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+
+  #portfolio-404-samples .preview h1 > span,
+  #portfolio-404-samples .wordmark > span { color: var(--accent); }
+
+  #portfolio-404-samples .preview a {
+    color: inherit;
+    text-decoration: none;
+    text-underline-offset: .22em;
+  }
+
+  #portfolio-404-samples .preview a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+  }
+
+  #portfolio-404-samples .masthead {
+    min-block-size: 4.15rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem 1rem;
+    border-block-end: 1px solid var(--rule);
+  }
+
+  #portfolio-404-samples .wordmark {
+    font-size: 1.125rem;
+    font-weight: 600;
+    letter-spacing: -.035em;
+  }
+
+  #portfolio-404-samples .masthead-link {
+    font: 400 .79rem/1.4 var(--mono);
+    white-space: nowrap;
+  }
+
+  #portfolio-404-samples .masthead a,
+  #portfolio-404-samples .actions a {
+    min-block-size: 44px;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    gap: .44rem;
+  }
+
+  #portfolio-404-samples .masthead .wordmark { gap: 0; }
+
+  #portfolio-404-samples .masthead a:hover,
+  #portfolio-404-samples .actions .secondary:hover { text-decoration: underline; }
+
+  #portfolio-404-samples .preview .intro {
+    max-inline-size: 36ch;
+    margin-block-start: .85rem;
+    color: var(--muted);
+  }
+
+  #portfolio-404-samples .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .45rem 1.3rem;
+    margin-block-start: 1.45rem;
+    font-size: .9rem;
+    font-weight: 600;
+  }
+
+  #portfolio-404-samples .actions .primary {
+    padding-inline: .9rem;
+    background: var(--accent);
+    color: var(--button-ink);
+  }
+
+  #portfolio-404-samples .actions .primary:hover { text-decoration: underline; }
+
+  #portfolio-404-samples .editorial .masthead { border-color: var(--ink); }
+  #portfolio-404-samples .editorial-main {
+    display: grid;
+    grid-template-columns: minmax(6rem, .26fr) minmax(0, 1fr);
+    align-content: center;
+    padding-block: 2.5rem 3.25rem;
+  }
+
+  #portfolio-404-samples .folio-number {
+    padding-block-start: .25rem;
+    color: var(--accent);
+    font: 400 clamp(2rem, 5.4vw, 4.4rem)/1 var(--mono);
+    letter-spacing: -.075em;
+  }
+
+  #portfolio-404-samples .editorial-copy {
+    padding-inline-start: clamp(1.4rem, 4.7vw, 3.25rem);
+    border-inline-start: 1px solid var(--rule);
+  }
+
+  #portfolio-404-samples .signal {
+    --paper: #131c18;
+    --ink: #edf2eb;
+    --muted: #b9c7bc;
+    --accent: #bce8bf;
+    --rule: #44564a;
+    --button-ink: #111d15;
+    position: relative;
+    isolation: isolate;
+    background-image: radial-gradient(ellipse at 50% 67%, #263c2d 0%, transparent 65%);
+  }
+
+  #portfolio-404-samples .signal::before {
+    content: '';
+    position: absolute;
+    inset: 4.15rem 0 0;
+    z-index: -1;
+    background-image: radial-gradient(rgba(188, 232, 191, .29) .75px, transparent .75px);
+    background-size: 13px 13px;
+    mask-image: radial-gradient(ellipse at 50% 62%, transparent 21%, #000 48%, transparent 75%);
+    pointer-events: none;
+  }
+
+  #portfolio-404-samples .signal-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-block: 2.5rem 3rem;
+    text-align: center;
+  }
+
+  #portfolio-404-samples .preview .status {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+    margin-block-end: .75rem;
+    color: var(--accent);
+    font: 400 .78rem/1.4 var(--mono);
+    letter-spacing: .09em;
+  }
+
+  #portfolio-404-samples .indicator {
+    inline-size: .44rem;
+    block-size: .44rem;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  #portfolio-404-samples .signal .actions { justify-content: center; }
+
+  #portfolio-404-samples .index { --paper: #faf8f4; }
+  #portfolio-404-samples .index-main {
+    align-self: center;
+    padding-block: 2rem 2.4rem;
+  }
+
+  #portfolio-404-samples .index h1 { font-size: clamp(2.5rem, 6vw, 4.55rem); }
+  #portfolio-404-samples .index .intro { max-inline-size: none; }
+  #portfolio-404-samples .site-links {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-block-start: 1.55rem;
+    border-block: 1px solid var(--rule);
+  }
+
+  #portfolio-404-samples .site-links a {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-content: start;
+    gap: .12rem .35rem;
+    min-block-size: 4rem;
+    padding: .75rem .85rem;
+  }
+
+  #portfolio-404-samples .site-links a:first-child { padding-inline-start: 0; }
+  #portfolio-404-samples .site-links a + a { border-inline-start: 1px solid var(--rule); }
+  #portfolio-404-samples .link-title { font-weight: 600; }
+  #portfolio-404-samples .link-detail {
+    grid-area: 2 / 1;
+    font-size: .81rem;
+    color: var(--muted);
+  }
+
+  #portfolio-404-samples .link-arrow {
+    grid-area: 1 / 2;
+    color: var(--accent);
+  }
+
+  #portfolio-404-samples .site-links a:hover .link-title { text-decoration: underline; }
+
+  @media (max-width: 540px) {
+    #portfolio-404-samples .preview { min-block-size: 30rem; }
+    #portfolio-404-samples .editorial-main { grid-template-columns: 1fr; gap: .8rem; }
+    #portfolio-404-samples .editorial-copy { padding-inline-start: 0; border-inline-start: 0; }
+    #portfolio-404-samples .folio-number { font-size: 2rem; }
+    #portfolio-404-samples .site-links { grid-template-columns: 1fr; }
+    #portfolio-404-samples .site-links a { min-block-size: 3.38rem; padding: .4rem 0; }
+    #portfolio-404-samples .site-links a + a { border-inline-start: 0; border-block-start: 1px solid var(--rule); }
+  }
+</style>
+
+<script>
+  if (globalThis.Tweak) {
+    const carousel = document.getElementById('portfolio-404-samples');
+    for (const preview of carousel.querySelectorAll('[data-accent]')) {
+      const style = { accent: preview.dataset.accent };
+      const tweak = new Tweak({
+        container: preview,
+        onChange: () => preview.style.setProperty('--accent', style.accent),
+      });
+      tweak.addColorPicker(style, 'accent', { label: 'Accent color', reference: '--accent' });
+    }
+  }
+</script>

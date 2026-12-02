@@ -41,7 +41,7 @@ const freshness = getKaggleFreshness({ stats: null, status: 'recorded' });
       {groups.map(({ category, label, items }) => (
         <section id={`impact-results-${category}`} data-impact-results={category}
           aria-labelledby={`impact-title-${category}`} hidden={category !== initial}>
-          <h3 id={`impact-title-${category}`}>{label}</h3>
+          <h3 class="ledger-results-heading" id={`impact-title-${category}`}>{label}</h3>
           <ul class="ledger-records">
             {items.map(metric => (
               <li class="rv-card ledger-record" data-kaggle-stat={metric.liveStat}>
@@ -111,6 +111,7 @@ const freshness = getKaggleFreshness({ stats: null, status: 'recorded' });
     color: var(--rv-muted);
     font: inherit;
     font-size: 14px;
+    line-height: 1.2;
     text-align: start;
     cursor: pointer;
   }
@@ -119,6 +120,13 @@ const freshness = getKaggleFreshness({ stats: null, status: 'recorded' });
     border-block-end-color: var(--rv-accent);
     color: var(--rv-accent);
   }
+  .ledger-area-button[aria-pressed='true'],
+  .ledger-reader-select select {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.25rem;
+    font-weight: 400;
+  }
+  .ledger-results-heading { display: none; }
   #impact .ledger-records {
     margin: 0;
     padding: 0;
@@ -157,8 +165,6 @@ const freshness = getKaggleFreshness({ stats: null, status: 'recorded' });
     border-radius: 0;
     background: var(--rv-paper);
     color: var(--rv-ink);
-    font: inherit;
-    font-size: 16px;
   }
   .ledger-status {
     position: absolute;
@@ -174,6 +180,7 @@ const freshness = getKaggleFreshness({ stats: null, status: 'recorded' });
   }
   @media print, (scripting: none) {
     .ledger-reader-buttons, .ledger-reader-select { display: none; }
+    .ledger-results-heading,
     .ledger-reader-results > section[hidden] { display: block; }
     .ledger-reader-results > section + section { margin-top: 20px; }
   }

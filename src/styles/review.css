@@ -323,7 +323,7 @@ body.review-edition .rv-source :is(em,code):not(.rv-protected-diagram *) {
   overflow-wrap: anywhere;
 }
 
-.review-edition .rv-source a:not(.rv-protected-diagram *) {
+.review-edition .rv-source a:not(.rv-protected-diagram *, .article-card, .back-link, .cta-link) {
   text-decoration: underline;
   text-decoration-thickness: 1px;
 }
@@ -338,6 +338,17 @@ body.review-edition .rv-source :is(em,code):not(.rv-protected-diagram *) {
 .review-edition .rv-source .back-link {
   margin: 0 0 28px;
   display: inline-block;
+  text-decoration: none;
+}
+
+.review-edition .rv-source .cta-link {
+  border-color: color-mix(in srgb, var(--rv-accent) 35%, transparent);
+  color: var(--rv-accent);
+  text-decoration: none;
+}
+
+.review-edition .rv-source .cta-link:is(:hover,:focus-visible) {
+  background-color: color-mix(in srgb, var(--rv-accent) 8%, transparent);
 }
 
 .review-edition .rv-source :where(.thinking-scroll,.case-study-scroll,.spatial-scene,.thinking-body,.case-study-body) {
@@ -393,6 +404,15 @@ body.review-edition .rv-source :is(em,code):not(.rv-protected-diagram *) {
   color: var(--rv-muted);
   margin: 24px 0;
   font-size: 15px;
+}
+
+.review-edition .rv-source .th-bridge {
+  border-left-color: var(--rv-accent);
+}
+
+.review-edition .rv-source .th-badge-award {
+  border-color: color-mix(in srgb, var(--rv-accent) 40%, transparent);
+  background-color: color-mix(in srgb, var(--rv-accent) 6%, transparent);
 }
 
 .review-edition .rv-source :where(.th-footer) {
@@ -512,9 +532,11 @@ body.review-edition .rv-source .article-card:is(:hover,:focus-visible) .article-
   font-size: 15px;
 }
 
-.review-edition .rv-source .article-read {
+.review-edition .rv-source .article-card .article-read,
+.review-edition .rv-source a.article-card:hover .article-read {
   display: inline-block;
   color: var(--rv-accent);
+  opacity: 1;
 }
 
 /* Preserve Mermaid's original measurement context. The shared renderer selects

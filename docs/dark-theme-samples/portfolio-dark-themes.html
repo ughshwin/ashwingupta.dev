@@ -1,0 +1,239 @@
+<article id="portfolio-dark-themes" aria-label="Portfolio in charcoal, white, and blue">
+  <header class="masthead">
+    <a href="https://www.ashwingupta.dev/" target="_blank" rel="noopener"><strong>AG</strong> <span>The Technical Review</span></a>
+    <p>AI systems / Engineering / Research</p>
+  </header>
+  <div class="site-layout">
+    <aside class="rail">
+      <div class="rail-identity">
+        <p class="rail-name">Ashwin<br />Gupta<span>.</span></p>
+        <p>AI Systems Engineer<br />Bangalore, India</p>
+      </div>
+      <nav aria-label="Portfolio preview navigation">
+        <button type="button" data-open="overview" aria-pressed="true">Overview</button>
+        <button type="button" data-open="articles" aria-pressed="false">Articles</button>
+        <a href="https://www.ashwingupta.dev/projects" target="_blank" rel="noopener">Projects <span aria-hidden="true">↗</span></a>
+      </nav>
+    </aside>
+
+    <main class="page" data-page="overview">
+      <div class="overview">
+        <h1>Ashwin Gupta</h1>
+        <p class="lead">I build AI systems for production, with a focus on inference, reliability, and performance under load.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Software Engineer 1</dd></div>
+          <div><dt>Company</dt><dd>SkanAI</dd></div>
+        </dl>
+      </div>
+      <div class="projects">
+        <h2>Selected work</h2>
+        <a class="feature" href="https://www.ashwingupta.dev/work/agent-control" target="_blank" rel="noopener">
+          <div class="feature-top">
+            <h3>Agent Control</h3>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </div>
+          <p>A local supervisor that checks an agent’s proposed actions against task permissions and policy.</p>
+          <div class="project-meta"><span class="status">In development</span><span>Go / Linux</span></div>
+        </a>
+      </div>
+    </main>
+
+    <main class="page reading" data-page="articles" inert>
+      <div class="essay">
+        <p class="date">May 2026</p>
+        <h1>The Space<br />Between Stars</h1>
+        <p class="lead">Why my portfolio lives in the cosmos.</p>
+        <p class="summary">An essay about holding a reader’s attention, the cosmos as a metaphor for complex systems, and what a portfolio communicates through its design.</p>
+        <a class="text-link" href="https://www.ashwingupta.dev/articles/the-space-between-stars" target="_blank" rel="noopener">Read the essay <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="related">
+        <h2>Also in Articles</h2>
+        <a href="https://www.ashwingupta.dev/articles/the-layer-nobody-talks-about" target="_blank" rel="noopener"><span>The Layer Nobody Talks About</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </main>
+  </div>
+  <p class="view-announcement" role="status"></p>
+</article>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:wght@400;500;600&family=Playfair+Display&display=swap');
+
+  #portfolio-dark-themes {
+    --canvas: #252525;
+    --panel: color-mix(in srgb, var(--canvas) 96%, white);
+    --panel-hover: color-mix(in srgb, var(--canvas) 93%, white);
+    --active: #244ac0;
+    --ink: #ededed;
+    --muted: #b3b3b3;
+    --accent: #6898ff;
+    --rule: color-mix(in srgb, var(--canvas) 84%, white);
+    --status-bg: color-mix(in srgb, var(--canvas) 91%, white);
+    --serif: 'Playfair Display', Georgia, serif;
+    --mono: 'DM Mono', Consolas, monospace;
+    --gutter: clamp(1.25rem, 4vw, 2.5rem);
+    color-scheme: dark;
+    box-sizing: border-box;
+    min-block-size: 35rem;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    background: var(--canvas);
+    color: var(--ink);
+    font: 400 1rem/1.55 'DM Sans', system-ui, sans-serif;
+  }
+
+  #portfolio-dark-themes :is(p, h1, h2, h3, dl, dd) { margin: 0; }
+  #portfolio-dark-themes a { color: inherit; text-decoration: none; text-underline-offset: .22em; }
+  #portfolio-dark-themes :is(a, button):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  #portfolio-dark-themes :is(a:hover, button:hover) { text-decoration: underline; }
+  #portfolio-dark-themes .page[inert] { visibility: hidden; }
+
+  #portfolio-dark-themes .masthead {
+    min-block-size: 4.15rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .45rem 1rem;
+    padding-inline: var(--gutter);
+    border-block-end: 1px solid var(--rule);
+  }
+
+  #portfolio-dark-themes .masthead a { display: inline-flex; align-items: center; gap: .75rem; min-block-size: 44px; }
+  #portfolio-dark-themes .masthead strong { font-size: 1.02rem; font-weight: 600; letter-spacing: -.025em; color: var(--accent); }
+  #portfolio-dark-themes .masthead a span { padding-inline-start: .75rem; border-inline-start: 1px solid var(--rule); font: 400 1rem/1.2 var(--serif); }
+  #portfolio-dark-themes .masthead p { font: 400 .73rem/1.35 var(--mono); color: var(--muted); text-align: end; }
+
+  #portfolio-dark-themes .site-layout {
+    display: grid;
+    grid-template-areas: 'rail content';
+    grid-template-columns: minmax(11.5rem, 22%) minmax(0, 1fr);
+  }
+
+  #portfolio-dark-themes .rail {
+    grid-area: rail;
+    padding: 1.85rem 1.1rem 1.65rem var(--gutter);
+    border-inline-end: 1px solid var(--rule);
+  }
+
+  #portfolio-dark-themes .rail-identity { color: var(--muted); font-size: .82rem; }
+  #portfolio-dark-themes .rail-identity .rail-name {
+    margin-block-end: .75rem;
+    color: var(--ink);
+    font: 400 clamp(1.65rem, 3.3vw, 2.25rem)/1.05 var(--serif);
+    letter-spacing: -.047em;
+  }
+
+  #portfolio-dark-themes .rail-name span { color: var(--accent); }
+  #portfolio-dark-themes .rail nav { display: grid; gap: .27rem; margin-block-start: 1.35rem; }
+  #portfolio-dark-themes .rail nav :is(a, button) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .35rem;
+    box-sizing: border-box;
+    min-block-size: 44px;
+    padding-inline: .65rem;
+    border: 0;
+    border-inline-start: 2px solid transparent;
+    background: transparent;
+    color: var(--ink);
+    font: 500 .86rem/1.2 'DM Sans', system-ui, sans-serif;
+    text-align: start;
+  }
+
+  #portfolio-dark-themes .rail nav button[aria-pressed="true"] { background: var(--active); border-inline-start-color: var(--accent); }
+  #portfolio-dark-themes .rail nav a span,
+  #portfolio-dark-themes .arrow { color: var(--accent); }
+
+  #portfolio-dark-themes .page { grid-area: content; min-inline-size: 0; padding: 1.9rem var(--gutter) 2rem; }
+  #portfolio-dark-themes .page h1 {
+    color: var(--ink);
+    font: 400 clamp(2.65rem, 6vw, 4.5rem)/1.05 var(--serif);
+    letter-spacing: -.045em;
+  }
+
+  #portfolio-dark-themes .page .lead { max-inline-size: 42ch; margin-block-start: .85rem; line-height: 1.6; }
+  #portfolio-dark-themes .overview .facts { display: flex; flex-wrap: wrap; gap: .75rem 2rem; margin-block-start: 1.15rem; }
+  #portfolio-dark-themes :is(.facts dt, .date, .projects h2, .related h2) {
+    color: var(--muted);
+    font: 400 .76rem/1.35 var(--mono);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+  }
+
+  #portfolio-dark-themes .facts dd { margin-block-start: .24rem; font-size: .9rem; }
+  #portfolio-dark-themes .projects,
+  #portfolio-dark-themes .related { margin-block-start: 1.55rem; padding-block-start: 1.3rem; border-block-start: 1px solid var(--rule); }
+  #portfolio-dark-themes .feature {
+    display: block;
+    margin-block-start: .65rem;
+    padding: .85rem 1.05rem;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  #portfolio-dark-themes .feature:hover { background: var(--panel-hover); text-decoration: none; }
+  #portfolio-dark-themes .feature:hover h3 { text-decoration: underline; text-underline-offset: .22em; }
+  #portfolio-dark-themes .feature-top { display: flex; justify-content: space-between; gap: .8rem; }
+  #portfolio-dark-themes .feature h3 { font: 400 1.43rem/1.2 var(--serif); letter-spacing: -.025em; }
+  #portfolio-dark-themes .feature p { margin-block-start: .4rem; font-size: .87rem; }
+  #portfolio-dark-themes .project-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .36rem .72rem; margin-block-start: .65rem; font: 400 .72rem/1.35 var(--mono); color: var(--muted); }
+  #portfolio-dark-themes .status { padding: .19rem .42rem; background: var(--status-bg); }
+
+  #portfolio-dark-themes .reading .date { margin-block-end: .75rem; }
+  #portfolio-dark-themes .reading .summary { max-inline-size: 55ch; margin-block-start: 1rem; }
+  #portfolio-dark-themes .reading :is(.text-link, .related a) { color: var(--accent); }
+  #portfolio-dark-themes .reading .text-link { display: inline-flex; align-items: center; gap: .48rem; min-block-size: 44px; margin-block-start: .25rem; font-size: .9rem; text-decoration: underline; }
+  #portfolio-dark-themes .related a { display: flex; align-items: center; justify-content: space-between; gap: .6rem; min-block-size: 44px; margin-block-start: .3rem; font-size: .92rem; }
+
+  #portfolio-dark-themes .view-announcement { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  @media (max-width: 660px) {
+    #portfolio-dark-themes { min-block-size: 36rem; }
+    #portfolio-dark-themes .site-layout { grid-template-areas: 'rail' 'content'; grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+    #portfolio-dark-themes .rail { padding: .3rem var(--gutter); border-inline-end: 0; border-block-end: 1px solid var(--rule); }
+    #portfolio-dark-themes .rail nav { display: flex; flex-wrap: wrap; gap: .2rem .3rem; margin: 0; }
+    #portfolio-dark-themes .rail nav :is(a, button) { border-inline-start: 0; border-block-end: 2px solid transparent; }
+    #portfolio-dark-themes .rail nav button[aria-pressed="true"] { border-block-end-color: var(--accent); }
+    #portfolio-dark-themes .rail-identity { display: none; }
+    #portfolio-dark-themes .page { padding-block-start: 1.55rem; }
+  }
+
+  @media (max-width: 450px) {
+    #portfolio-dark-themes { min-block-size: 39rem; }
+    #portfolio-dark-themes .masthead p { display: none; }
+    #portfolio-dark-themes .page h1 { font-size: clamp(2.4rem, 9vw, 3.5rem); }
+    #portfolio-dark-themes .overview .facts { gap: .65rem 1.15rem; }
+    #portfolio-dark-themes .rail nav :is(a, button) { padding-inline: .44rem; }
+  }
+</style>
+
+<script>
+  {
+    const preview = document.getElementById('portfolio-dark-themes');
+    const buttons = [...preview.querySelectorAll('[data-open]')];
+    const pages = [...preview.querySelectorAll('[data-page]')];
+    const announcement = preview.querySelector('.view-announcement');
+
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        if (button.getAttribute('aria-pressed') === 'true') return;
+        for (const control of buttons) control.setAttribute('aria-pressed', String(control === button));
+        for (const page of pages) page.inert = page.dataset.page !== button.dataset.open;
+        announcement.textContent = button.textContent + ' preview';
+      });
+    }
+
+    if (globalThis.Tweak) {
+      const style = { background: '#252525', accent: '#6898ff' };
+      const tweak = new Tweak({
+        container: preview,
+        onChange: () => {
+          preview.style.setProperty('--canvas', style.background);
+          preview.style.setProperty('--accent', style.accent);
+        },
+      });
+      tweak.addColorPicker(style, 'background', { label: 'Background', reference: '--canvas' });
+      tweak.addColorPicker(style, 'accent', { label: 'Link color', reference: '--accent' });
+    }
+  }
+</script>
