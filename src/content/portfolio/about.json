@@ -2,7 +2,7 @@
   "pillars": [
     {
       "title": "Systems & Concurrency Over Brute-Force Scaling",
-      "desc": "At {{experience.coforge.company}}, I replaced GIL-bound threading in HSBC’s SIP voice pipeline with CPU-pinned workers and asyncio/uvloop. Capacity rose from **20 to 140–160 sessions per VM** and monthly compute fell from **{{projects.hsbc-voice.metrics.monthlyComputeCostBefore}} to {{projects.hsbc-voice.metrics.monthlyComputeCost}}**."
+      "desc": "At {{experience.coforge.company}}, I replaced GIL-bound threading in HSBC’s SIP voice pipeline with CPU-pinned workers and asyncio/uvloop. Capacity rose from **20 to 140–160 sessions per VM**. With fewer, smaller VMs, the cost model projected a monthly compute reduction from **{{projects.hsbc-voice.metrics.monthlyComputeCostBefore}} to {{projects.hsbc-voice.metrics.projectedMonthlyComputeCost}}**."
     },
     {
       "title": "End-to-End Inference Ownership",

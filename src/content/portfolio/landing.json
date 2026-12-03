@@ -49,7 +49,7 @@
   },
   "proof": [
     { "value": "{{projects.hsbc-voice.metrics.sessionCapacityMultiplier}}", "label": "session capacity" },
-    { "value": "{{projects.hsbc-voice.metrics.annualizedComputeSavings}}", "label": "annualized savings" },
+    { "value": "{{projects.hsbc-voice.metrics.projectedAnnualComputeSavings}}", "label": "projected annual compute savings" },
     { "value": "{{projects.here-app.metrics.languagesSupported}}", "label": "languages supported" }
   ],
   "samples": [

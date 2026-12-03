@@ -42,14 +42,15 @@
       "metrics": {
         "sessionCapacityMultiplier": "7×",
         "concurrentSessions": "1,600+",
-        "annualizedComputeSavings": "~$1.3M",
+        "projectedAnnualComputeSavings": "~$1.3M",
         "incidentMttrBefore": "1–2 hours",
         "incidentMttr": "~10 min",
         "correlatedLogLines": "250K+",
         "logCorrelationTime": "5–6 min",
         "monthlyComputeCostBefore": "$118K",
-        "monthlyComputeCost": "$8K",
-        "peakLatencySlo": "<300 ms"
+        "projectedMonthlyComputeCost": "$8K",
+        "peakSipServerToClientLatency": "<300 ms",
+        "speechToScreenLatency": "<2 s"
       }
     },
     "azure-infra-docs": {

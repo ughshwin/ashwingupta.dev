@@ -2,20 +2,20 @@
   "metadata": {
     "canonical": "{{origin}}{{projects.hsbc-voice.href}}",
     "baselayout_title": "{{projects.hsbc-voice.title}} | {{profile.name}}",
-    "baselayout_description": "HSBC conversational analytics case study covering {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent voice sessions and {{projects.hsbc-voice.metrics.annualizedComputeSavings}} in annualized compute savings.",
+    "baselayout_description": "HSBC conversational analytics case study covering {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent voice sessions and {{projects.hsbc-voice.metrics.projectedAnnualComputeSavings}} in projected annual compute savings.",
     "schema_name": "{{projects.hsbc-voice.title}}"
   },
   "blocks": {
     "intro_back_link": "← Back to featured",
     "intro_cs_context_badge": "Client Delivery • {{experience.coforge.company}}",
     "conversational_analytics_hsbc_cs_title": "{{projects.hsbc-voice.title}}",
-    "conversational_analytics_hsbc_cs_subtitle": "Real-time voice infrastructure for live banking calls, supporting {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent sessions with {{projects.hsbc-voice.metrics.annualizedComputeSavings}} in annualized compute savings.",
+    "conversational_analytics_hsbc_cs_subtitle": "Real-time voice infrastructure for live banking calls, supporting {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent sessions. Higher session density reduced the number and size of production VMs, with {{projects.hsbc-voice.metrics.projectedAnnualComputeSavings}} in projected annual compute savings.",
     "conversational_analytics_hsbc_cs_delta_heading": "Δ Infrastructure",
     "infrastructure_before_heading": "Before",
     "infrastructure_after_heading": "After",
     "infrastructure_vm_label": "VM",
-    "infrastructure_vm_before": "80+ 32 vCPU VMs - 1 core active, 31 idle",
-    "infrastructure_vm_after": "~15 8 vCPU VMs - all 8 cores active",
+    "infrastructure_vm_before": "80+ 32-vCPU VMs, with 1 core active per VM",
+    "infrastructure_vm_after": "About 15 8-vCPU VMs, with all 8 cores active per VM",
     "infrastructure_application_label": "Application",
     "infrastructure_application_before": "Single Python process, threading model, no supervision",
     "infrastructure_application_after": "8 CPU-pinned processes, asyncio + uvloop, systemd supervised",
@@ -85,20 +85,24 @@
         "label": "Concurrent sessions sustained"
       },
       {
-        "value": "{{projects.hsbc-voice.metrics.annualizedComputeSavings}}",
-        "label": "Annualized compute savings"
+        "value": "{{projects.hsbc-voice.metrics.projectedAnnualComputeSavings}}",
+        "label": "Projected annual compute savings"
       },
       {
         "value": "{{projects.hsbc-voice.metrics.incidentMttr}}",
         "label": "MTTR (from {{projects.hsbc-voice.metrics.incidentMttrBefore}})"
       },
       {
-        "value": "{{projects.hsbc-voice.metrics.monthlyComputeCost}}",
-        "label": "Monthly compute cost (from {{projects.hsbc-voice.metrics.monthlyComputeCostBefore}})"
+        "value": "{{projects.hsbc-voice.metrics.projectedMonthlyComputeCost}}",
+        "label": "Projected monthly compute cost (from a {{projects.hsbc-voice.metrics.monthlyComputeCostBefore}} baseline)"
       },
       {
-        "value": "{{projects.hsbc-voice.metrics.peakLatencySlo}}",
-        "label": "Latency SLO held at peak load"
+        "value": "{{projects.hsbc-voice.metrics.peakSipServerToClientLatency}}",
+        "label": "HSBC SIP server to SIP client at peak"
+      },
+      {
+        "value": "{{projects.hsbc-voice.metrics.speechToScreenLatency}}",
+        "label": "Speech to on-screen transcript"
       }
     ]
   }

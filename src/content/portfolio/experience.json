@@ -78,7 +78,7 @@
       "{{projects.hsbc-voice.displayName}} (HSBC) - SBC→STT→LLM on GCP/RHEL • authored LLD + orchestration architecture",
       "GIL fix with CPU-pinned processes and asyncio/uvloop • 20 → 140–160 sessions per VM • {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent sessions",
       "Packer GCE automation • {{projects.hsbc-voice.metrics.correlatedLogLines}} log lines correlated and dashboard generated in {{projects.hsbc-voice.metrics.logCorrelationTime}} • MTTR from {{projects.hsbc-voice.metrics.incidentMttrBefore}} to {{projects.hsbc-voice.metrics.incidentMttr}}",
-      "Monthly compute cost fell from {{projects.hsbc-voice.metrics.monthlyComputeCostBefore}} to {{projects.hsbc-voice.metrics.monthlyComputeCost}} • Azure infrastructure documentation • Amex GBT RAG"
+      "Modeled monthly compute cost reduction from {{projects.hsbc-voice.metrics.monthlyComputeCostBefore}} to {{projects.hsbc-voice.metrics.projectedMonthlyComputeCost}} with a smaller VM fleet • Azure infrastructure documentation • Amex GBT RAG"
     ],
     "start": "2024-06",
     "end": "2026-06-05"

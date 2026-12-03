@@ -54,11 +54,18 @@
       "value": "2,000"
     },
     {
-      "label": "end-to-end latency at peak",
+      "label": "from HSBC’s SIP server to the SIP client at peak",
       "category": "scale",
       "magnitude": 4,
       "projectId": "hsbc-voice",
-      "value": "{{projects.hsbc-voice.metrics.peakLatencySlo}}"
+      "value": "{{projects.hsbc-voice.metrics.peakSipServerToClientLatency}}"
+    },
+    {
+      "label": "from speech on the call to the transcript on screen",
+      "category": "scale",
+      "magnitude": 4,
+      "projectId": "hsbc-voice",
+      "value": "{{projects.hsbc-voice.metrics.speechToScreenLatency}}"
     },
     {
       "label": "packet loss at {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent sessions",
@@ -112,21 +119,21 @@
       "projectId": "process-dashboard"
     },
     {
-      "label": "in annualized compute savings",
+      "label": "in projected annual compute savings from fewer, smaller VMs and more sessions per VM",
       "category": "cost",
       "magnitude": 5,
       "projectId": "hsbc-voice",
-      "value": "{{projects.hsbc-voice.metrics.annualizedComputeSavings}}"
+      "value": "{{projects.hsbc-voice.metrics.projectedAnnualComputeSavings}}"
     },
     {
-      "label": "monthly compute cost",
+      "label": "in monthly compute costs from the baseline to the projection for the smaller fleet",
       "category": "cost",
       "magnitude": 5,
       "projectId": "hsbc-voice",
-      "value": "{{projects.hsbc-voice.metrics.monthlyComputeCostBefore}} → {{projects.hsbc-voice.metrics.monthlyComputeCost}}"
+      "value": "{{projects.hsbc-voice.metrics.monthlyComputeCostBefore}} → {{projects.hsbc-voice.metrics.projectedMonthlyComputeCost}}"
     },
     {
-      "label": "production VMs, from 32 to 8 vCPU each",
+      "label": "production VMs, moving from 32 to 8 vCPUs per VM",
       "category": "cost",
       "magnitude": 3,
       "projectId": "hsbc-voice",
