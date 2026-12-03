@@ -46,7 +46,7 @@
     "the_architecture_decision_cs_body_4": "A shell runner script brought up all 8 instances. A systemd service managed startup and restarts. Each instance owned its core entirely - no GIL contention, no shared memory, no coordination overhead. The concurrency model switched from threading (serialised by GIL) to process-level parallelism (each instance isolated).",
     "the_architecture_decision_cs_body_5": "The concurrency layer was simultaneously rewritten with",
     "the_architecture_decision_strong": "asyncio + uvloop",
-    "the_architecture_decision_cs_body_6": "- replacing the threading model with an event loop. Each SIP session became a coroutine across the SBC, STT, and LLM stages, eliminating GIL contention across the full pipeline.",
+    "the_architecture_decision_cs_body_6": "- replacing the threading model with an event loop. Each SIP session became a coroutine across the SBC, STT, and LLM stages, eliminating GIL contention across the full pipeline. The SIP module I built streamed live call audio to the transcription backend over WebSockets. During brief periods of downstream backpressure at peak load, a queue inside the SIP module held incoming audio bytes until the WebSocket could accept more data, preventing audio drops at the transcription handoff.",
     "the_architecture_decision_cs_diagram_label": "System Topology - After",
     "the_architecture_decision_cs_diagram_label_2": "Concurrency Model - After (per-instance asyncio + uvloop)",
     "the_architecture_decision_cs_diagram_label_3": "Process Startup and Lifecycle",
