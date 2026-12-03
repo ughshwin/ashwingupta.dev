@@ -32,6 +32,10 @@ html body.review-edition {
   border-block-start-color: light-dark(var(--rv-ink), var(--rv-rule));
 }
 
+.review-edition .rv-rail nav a {
+  padding-inline-start: .5rem;
+}
+
 .review-edition .rv-rail nav a[aria-current="location"] {
   background: light-dark(transparent, var(--portfolio-accent-fill));
 }
