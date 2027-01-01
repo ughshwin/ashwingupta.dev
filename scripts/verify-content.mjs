@@ -23,6 +23,8 @@ export function verifyContent(root = 'dist') {
     return docs.get(pathname);
   };
   const robots = read('robots.txt');
+  const scripts = new Map();
+  const assetRoot = path.resolve(root,'_astro');
   const titles = new Set(), descriptions = new Set(), graph = new Map(), rows = [];
   for (const p of pages) {
     for (const bot of CRAWLERS) assert.ok(allowsPath(robots,bot,p),`${bot} blocked from ${p}`);
@@ -34,10 +36,22 @@ export function verifyContent(root = 'dist') {
       assert.ok(!/\b(noindex|none|nosnippet)\b/i.test(attr(n,'content')??''),`${p}: restrictive indexing or snippet directive`);
     }
     const main = one(n=>n.tagName==='main'||attr(n,'role')==='main','main landmark');
+    // Telemetry consumes deployment-provided public configuration, so require
+    // the actual same-origin module assets instead of inline script bytes.
+    const moduleSource = n => {
+      const src=attr(n,'src');
+      if(n.tagName!=='script'||attr(n,'type')!=='module'||!src)return '';
+      const url=new URL(src,ORIGIN+p);
+      if(url.origin!==ORIGIN||!url.pathname.startsWith('/_astro/')||!url.pathname.endsWith('.js'))return '';
+      const file=path.resolve(root,'.'+decodeURIComponent(url.pathname));
+      assert.ok(file.startsWith(assetRoot+path.sep),`${p}: script escaped built asset directory`);
+      if(!scripts.has(url.pathname))scripts.set(url.pathname,fs.readFileSync(file,'utf8'));
+      return scripts.get(url.pathname);
+    };
     for(const [name,endpoint] of [['vercel-analytics','/insights/script.js'],['vercel-speed-insights','/speed-insights/script.js']]){
       const integration=one(n=>n.tagName===name,name);
       assert.equal((attr(integration,'data-pathname')||'').replace(/\/$/,'')||'/',p,p+': telemetry route');
-      one(n=>n.tagName==='script'&&n.childNodes?.some(c=>c.value?.includes(name)&&c.value?.includes(endpoint)),name+' native integration script');
+      one(n=>{const source=moduleSource(n);return source.includes(name)&&source.includes(endpoint);},name+' native integration module');
     }
     assert.ok(!nodes.some(n=>n.tagName==='astro-island'),p+': static routes must not hydrate a framework island');
     const title = normalized(one(n=>n.tagName==='title','title'));

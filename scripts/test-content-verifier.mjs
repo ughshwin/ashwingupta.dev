@@ -17,10 +17,14 @@ try {
   const expectedPages=[...fs.readFileSync(path.join(fixture,'sitemap-0.xml'),'utf8').matchAll(/<loc>/g)].length;
   assert.equal(verifyContent(fixture).length,expectedPages);
   const home=path.join(fixture,'index.html');const good=fs.readFileSync(home,'utf8');
+  const analyticsScript=[...good.matchAll(/<script\b[^>]*src="(\/_astro\/[^\"]+\.js)"[^>]*><\/script>/g)].find(match=>fs.readFileSync(path.join(fixture,match[1].slice(1)),'utf8').includes('vercel-analytics'));
+  assert.ok(analyticsScript,'Expected a same-origin analytics module on the home page');
   for(const [label,mutate] of [
     ['missing landmark',s=>s.replace(/<main\b/g,'<div').replace(/<\/main>/g,'</div>')],
     ['duplicate primary heading',s=>s.replace('<h1','<h1>Extra heading</h1><h1')],
     ['missing analytics coverage',s=>s.replace('<vercel-analytics','<missing-analytics').replace('</vercel-analytics>','</missing-analytics>')],
+    ['missing analytics module',s=>s.replace(analyticsScript[0],'')],
+    ['duplicate analytics module',s=>s.replace(analyticsScript[0],analyticsScript[0]+analyticsScript[0])],
     ['broken link',s=>s.replace('href="/work/hsbc"','href="/work/missing"')],
     ['missing experience',s=>s.replaceAll('OutLawed','Removed employer')],
     ['missing anchor',s=>s.replace('href="/work/hsbc"','href="/work/hsbc#missing"')],

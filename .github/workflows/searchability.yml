@@ -19,6 +19,11 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm audit --audit-level=high
+      - name: Verify deployment-dependent observability configuration
+        env:
+          PUBLIC_VERCEL_OBSERVABILITY_BASEPATH: '/_vercel'
+          PUBLIC_VERCEL_OBSERVABILITY_CLIENT_CONFIG: '{"test":"csp-reproduction"}'
+        run: npm run build:verified
       - run: npm run build:verified
       - run: node scripts/test-seo-verifier.mjs
       - run: node scripts/test-content-verifier.mjs

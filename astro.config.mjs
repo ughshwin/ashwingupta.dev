@@ -27,5 +27,12 @@ export default defineConfig({
   ],
   vite: {
     plugins: [tailwindcss()],
+    build: {
+      // Vercel injects public observability configuration at build time. Keep
+      // processed scripts in same-origin, content-addressed JS assets rather
+      // than letting Astro inline environment-dependent bundles into the HTML.
+      // Preserve the default inlining behavior for non-JavaScript assets.
+      assetsInlineLimit: (filename) => /\.[cm]?js$/i.test(filename) ? false : undefined,
+    },
   },
 });

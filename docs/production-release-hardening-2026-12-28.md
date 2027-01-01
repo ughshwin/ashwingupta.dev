@@ -89,3 +89,41 @@ were performed. See SEO.md for the repeatable release process.
 Only notify IndexNow after live checks pass. Nothing in these local tests
 asserts that the new build is already deployed or that Google/AI indexes
 have updated.
+
+## Deployment follow-up — 2027-01-01
+
+Commit `0fc3b48` failed Vercel's final `check:release` (not Astro's
+compilation or the Node version warning), with two inline CSP hashes
+different from the locally approved hashes. The two affected inline modules
+were `@vercel/analytics` 2.0.1 and `@vercel/speed-insights` 2.0.0. Their
+Astro integrations read `PUBLIC_VERCEL_OBSERVABILITY_BASEPATH` and
+`PUBLIC_VERCEL_OBSERVABILITY_CLIENT_CONFIG` at build time. Astro 7.4.5's
+`core/build/plugins/plugin-scripts.js` inlines small compiled script chunks,
+so deployment-specific configuration changes their inline bytes. The
+development server never runs the production release audit. A synthetic
+observability configuration reproduced the same two-hash mismatch on Windows.
+
+The build now prevents JavaScript chunk inlining through Vite's
+`assetsInlineLimit` callback, preserving default non-JavaScript asset
+behavior. Both integrations use content-addressed same-origin modules, while
+the CSP retains exact hashes for the two intentional, stable inline scripts.
+Deployment policy generation and verification reject inline module scripts;
+content verification still requires exactly one actual same-origin telemetry
+module per canonical page. Regression fixtures reject an injected inline
+module as well as missing or duplicated analytics modules. CI additionally
+builds with synthetic deployment observability configuration before its
+ordinary verified build; no real environment values or credentials are used.
+
+Verification: the original synthetic-env reproduction failed before the fix;
+`npm run build:verified` passes with and without the observability fixture,
+as do `npm run test:release`, `node scripts/test-content-verifier.mjs`, and
+`npm run test:release:browser` (56 document checks at 1440px and 390px,
+including actual CSP enforcement in a local browser). The fixed build remains
+within the existing asset and JavaScript budgets. A fresh Vercel deployment
+and live telemetry confirmation are still required.
+
+Separate blocker: the GitHub Actions run for `0fc3b48` failed its `npm audit`
+gate before building (seven advisories: three moderate, three high, one
+critical, including Vite and parse5). The package registry is unreachable in
+this editing environment, so the advisory remediation and locked-install
+verification remain open; the audit gate must not be bypassed.
