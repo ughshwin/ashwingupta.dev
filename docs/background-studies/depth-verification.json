@@ -1,0 +1,488 @@
+{
+  "checks": [
+    {
+      "theme": "light",
+      "mode": "terrain",
+      "desktop": true
+    },
+    {
+      "theme": "light",
+      "mode": "ribbons",
+      "desktop": true
+    },
+    {
+      "theme": "light",
+      "mode": "vortex",
+      "desktop": true
+    },
+    {
+      "theme": "light",
+      "mode": "resonance",
+      "desktop": true
+    },
+    {
+      "theme": "light",
+      "mode": "mesh-relief",
+      "desktop": true
+    },
+    {
+      "theme": "light",
+      "mode": "voxel-relief",
+      "desktop": true
+    },
+    {
+      "theme": "light",
+      "mode": "planes",
+      "desktop": true
+    },
+    {
+      "theme": "light",
+      "mode": "routing-space",
+      "desktop": true
+    },
+    {
+      "theme": "dark",
+      "mode": "terrain",
+      "desktop": true
+    },
+    {
+      "theme": "dark",
+      "mode": "ribbons",
+      "desktop": true
+    },
+    {
+      "theme": "dark",
+      "mode": "vortex",
+      "desktop": true
+    },
+    {
+      "theme": "dark",
+      "mode": "resonance",
+      "desktop": true
+    },
+    {
+      "theme": "dark",
+      "mode": "mesh-relief",
+      "desktop": true
+    },
+    {
+      "theme": "dark",
+      "mode": "voxel-relief",
+      "desktop": true
+    },
+    {
+      "theme": "dark",
+      "mode": "planes",
+      "desktop": true
+    },
+    {
+      "theme": "dark",
+      "mode": "routing-space",
+      "desktop": true
+    },
+    {
+      "mode": "terrain",
+      "mobile": true,
+      "reduced": true
+    },
+    {
+      "mode": "ribbons",
+      "mobile": true,
+      "reduced": true
+    },
+    {
+      "mode": "vortex",
+      "mobile": true,
+      "reduced": true
+    },
+    {
+      "mode": "resonance",
+      "mobile": true,
+      "reduced": true
+    },
+    {
+      "mode": "mesh-relief",
+      "mobile": true,
+      "reduced": true
+    },
+    {
+      "mode": "voxel-relief",
+      "mobile": true,
+      "reduced": true
+    },
+    {
+      "mode": "planes",
+      "mobile": true,
+      "reduced": true
+    },
+    {
+      "mode": "routing-space",
+      "mobile": true,
+      "reduced": true
+    }
+  ],
+  "contrasts": [
+    {
+      "theme": "light",
+      "study": "terrain",
+      "#hero h1": {
+        "ratio": 13.12,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 14.11,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 6.46,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "light",
+      "study": "ribbons",
+      "#hero h1": {
+        "ratio": 13.85,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 14.94,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 6.79,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "light",
+      "study": "vortex",
+      "#hero h1": {
+        "ratio": 13.66,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 13.94,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 6.37,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "light",
+      "study": "resonance",
+      "#hero h1": {
+        "ratio": 13.12,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 14.11,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 6.45,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "light",
+      "study": "mesh-relief",
+      "#hero h1": {
+        "ratio": 12.17,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 13.47,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 6.38,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "light",
+      "study": "voxel-relief",
+      "#hero h1": {
+        "ratio": 10.82,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 13.68,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 6.26,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "light",
+      "study": "planes",
+      "#hero h1": {
+        "ratio": 12.78,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 13.54,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 6.2,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "light",
+      "study": "routing-space",
+      "#hero h1": {
+        "ratio": 9.9,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 11.27,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 6.14,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "dark",
+      "study": "terrain",
+      "#hero h1": {
+        "ratio": 12.65,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 14.04,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 8.93,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "dark",
+      "study": "ribbons",
+      "#hero h1": {
+        "ratio": 13.37,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 14.72,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 9.45,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "dark",
+      "study": "vortex",
+      "#hero h1": {
+        "ratio": 13.33,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 13.78,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 8.85,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "dark",
+      "study": "resonance",
+      "#hero h1": {
+        "ratio": 12.65,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 14.08,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 8.95,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "dark",
+      "study": "mesh-relief",
+      "#hero h1": {
+        "ratio": 11.5,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 12.65,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 8.74,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "dark",
+      "study": "voxel-relief",
+      "#hero h1": {
+        "ratio": 10.08,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 13.45,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 8.77,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "dark",
+      "study": "planes",
+      "#hero h1": {
+        "ratio": 12,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 12.95,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 8,
+        "required": 4.5
+      }
+    },
+    {
+      "theme": "dark",
+      "study": "routing-space",
+      "#hero h1": {
+        "ratio": 8.36,
+        "required": 3
+      },
+      "#hero .role": {
+        "ratio": 10.84,
+        "required": 3
+      },
+      "#hero .dek": {
+        "ratio": 8.75,
+        "required": 4.5
+      }
+    }
+  ],
+  "drawCostMs": [
+    {
+      "theme": "light",
+      "study": "terrain",
+      "median": 3.5,
+      "max": 5.7
+    },
+    {
+      "theme": "light",
+      "study": "ribbons",
+      "median": 1.1,
+      "max": 1.4
+    },
+    {
+      "theme": "light",
+      "study": "vortex",
+      "median": 0.8,
+      "max": 1.4
+    },
+    {
+      "theme": "light",
+      "study": "resonance",
+      "median": 2.3,
+      "max": 3.5
+    },
+    {
+      "theme": "light",
+      "study": "mesh-relief",
+      "median": 2.1,
+      "max": 2.5
+    },
+    {
+      "theme": "light",
+      "study": "voxel-relief",
+      "median": 1.9,
+      "max": 2.8
+    },
+    {
+      "theme": "light",
+      "study": "planes",
+      "median": 0.1,
+      "max": 0.1
+    },
+    {
+      "theme": "light",
+      "study": "routing-space",
+      "median": 0.1,
+      "max": 0.2
+    },
+    {
+      "theme": "dark",
+      "study": "terrain",
+      "median": 3.6,
+      "max": 5.4
+    },
+    {
+      "theme": "dark",
+      "study": "ribbons",
+      "median": 1.1,
+      "max": 1.2
+    },
+    {
+      "theme": "dark",
+      "study": "vortex",
+      "median": 0.8,
+      "max": 0.9
+    },
+    {
+      "theme": "dark",
+      "study": "resonance",
+      "median": 2,
+      "max": 3.5
+    },
+    {
+      "theme": "dark",
+      "study": "mesh-relief",
+      "median": 2.2,
+      "max": 2.8
+    },
+    {
+      "theme": "dark",
+      "study": "voxel-relief",
+      "median": 1.9,
+      "max": 2.2
+    },
+    {
+      "theme": "dark",
+      "study": "planes",
+      "median": 0,
+      "max": 0.2
+    },
+    {
+      "theme": "dark",
+      "study": "routing-space",
+      "median": 0.1,
+      "max": 0.2
+    }
+  ],
+  "offline": {
+    "allEight": true,
+    "originalAlternatives": true,
+    "keyboard": true,
+    "search": true,
+    "externalRequests": 0
+  },
+  "errors": []
+}

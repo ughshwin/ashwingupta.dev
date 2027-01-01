@@ -13,6 +13,7 @@ export type Achievement = {
   title: string;
   sub: string;
   icon: string;
+  additionalIcons: string[];
   time: string;
 };
 
@@ -31,6 +32,7 @@ export function getAchievements(counts = kaggle.recordedCounts): Achievement[] {
       : item.title!,
     sub: item.live === 'kaggle' ? kaggle.datasetName : item.sub!,
     icon: portfolioAsset(item.icon),
+    additionalIcons: (item.additionalIcons ?? []).map(portfolioAsset),
     time: item.time,
   }));
 }

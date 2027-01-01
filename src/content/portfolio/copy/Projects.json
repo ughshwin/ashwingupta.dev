@@ -12,6 +12,7 @@
     "client": "Client Delivery",
     "completed": "Shipped",
     "development": "In Development",
-    "team": "Team Standard"
+    "team": "Team Standard",
+    "validated": "Validated"
   }
 }

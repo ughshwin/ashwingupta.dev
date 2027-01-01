@@ -2,11 +2,67 @@
   "trailingSlash": false,
   "headers": [
     {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; object-src 'self' https://ijiset.com; frame-src 'self' https://ijiset.com; script-src 'self' 'sha256-4TJLJaobuqtQZyogjOxRpI8rv8Y/F5hFpBuqog8Bl84=' 'sha256-hIBd3M+/apf2eVXVrBB83VyJ07DTmSzYaS/MblsnSnA=' 'sha256-qCDKo6OEzF+IQle+mcnvKPNwGgkt2rprVn9DumGSTP4=' 'sha256-rXYwZhSJLJawgOanwxf+VjwvvVegMct0wLPWk6uvYkg=' https://va.vercel-scripts.com; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://vitals.vercel-insights.com https://va.vercel-scripts.com; worker-src 'self' blob:"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000"
+        }
+      ]
+    },
+    {
       "source": "/.well-known/security.txt",
       "headers": [
         {
           "key": "Content-Type",
           "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/geist-latin-wght-normal.woff2",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/playfair-display-latin-400-1fe9ad5d.woff2",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/dm-mono-latin-400-e1896b13.woff2",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
         }
       ]
     },
@@ -106,6 +162,11 @@
       "statusCode": 301
     },
     {
+      "source": "/projects/process-execution",
+      "destination": "/work/process-execution",
+      "statusCode": 301
+    },
+    {
       "source": "/review",
       "destination": "/",
       "statusCode": 301
@@ -173,6 +234,16 @@
     {
       "source": "/review/work/process-dashboard",
       "destination": "/work/process-dashboard",
+      "statusCode": 301
+    },
+    {
+      "source": "/review/work/process-execution",
+      "destination": "/work/process-execution",
+      "statusCode": 301
+    },
+    {
+      "source": "/review/articles/only-the-layers-changed",
+      "destination": "/articles/only-the-layers-changed",
       "statusCode": 301
     },
     {
@@ -273,6 +344,11 @@
     {
       "source": "/review/projects/process-dashboard",
       "destination": "/work/process-dashboard",
+      "statusCode": 301
+    },
+    {
+      "source": "/review/projects/process-execution",
+      "destination": "/work/process-execution",
       "statusCode": 301
     },
     {

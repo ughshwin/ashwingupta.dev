@@ -37,15 +37,6 @@
         "icons": [
           "gnubash.svg"
         ]
-      },
-      {
-        "name": "Linux",
-        "icons": [
-          "redhat.svg",
-          "archlinux.svg",
-          "ubuntu.svg"
-        ],
-        "detail": "RHEL, Arch, Ubuntu"
       }
     ]
   },
@@ -119,6 +110,21 @@
           "locust.svg"
         ],
         "detail": "Locust"
+      },
+      {
+        "name": "Linux",
+        "icons": [
+          "redhat.svg",
+          "archlinux.svg",
+          "ubuntu.svg"
+        ],
+        "detail": "RHEL, Arch, Ubuntu"
+      },
+      {
+        "name": "FastAPI",
+        "icons": [
+          "fastapi.svg"
+        ]
       }
     ]
   },
@@ -203,12 +209,6 @@
           "apachespark.svg"
         ],
         "detail": "Kafka, Spark"
-      },
-      {
-        "name": "FastAPI",
-        "icons": [
-          "fastapi.svg"
-        ]
       },
       {
         "name": "NetworkX",
@@ -344,7 +344,8 @@
         "name": "Autoscaling",
         "icons": [
           "tb-arrows-maximize.svg"
-        ]
+        ],
+        "detail": "KEDA"
       },
       {
         "name": "Packer",
@@ -362,7 +363,8 @@
         "name": "CI/CD",
         "icons": [
           "githubactions.svg"
-        ]
+        ],
+        "detail": "GitHub Actions, Harness"
       }
     ]
   }

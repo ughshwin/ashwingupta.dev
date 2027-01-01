@@ -1,0 +1,57 @@
+{
+  "protectedScripts": {
+    "src/pages/work/hsbc.astro": {
+      "previous": "422cf0496ed763e5b6c2cf7a896c400d5f0cf678b2db1a0c4671afb58536f5b0",
+      "approved": "28a5da9d2f43478e78becd5c57dadc79017693faf292c2ca63df23879a90f588",
+      "reason": "Replace asynchronous runtime Mermaid and duplicate tab owner with pre-rendered SVGs; preserve source and stylesheet."
+    }
+  },
+  "files": {
+    "src/pages/work/hsbc.astro": {
+      "previous": "1b2489cd1d7590d239d79dce950e25c43bd939009fe961e480bb52f85312adf5",
+      "approved": "577ea0f0fc214290f0c5a82d3b140ed83881152d5d20f2c66a9f9c465c553a31",
+      "reason": "Server-rendered diagram source and SVGs"
+    },
+    "src/layouts/InstrumentsLayout.astro": {
+      "previous": "da97bb7aa23e620f45935e02c4c6968edcadd84c119842cf3501e518e370702e",
+      "approved": "01f88c6074de1cd9647ffc10ccccbef40aa95141cc511eeeb2d05edc135ae8b7",
+      "reason": "Social and touch icon metadata"
+    },
+    "src/pages/404.astro": {
+      "previous": "852bb60456e0d6365f02b968a41b6c9cf13b6dab07595e7000ab261699001c37",
+      "approved": "a1313579e9924374ccf84a19cfe7b9fbc7a742fbf6f43a8b6d829c0a96f974f1",
+      "reason": "Touch icon metadata"
+    },
+    "src/components/instruments/Publication.astro": {
+      "previous": "8e8b71bc6ab66a5c600d82879f00ccf94be948117d76f2611c83336c0e72e3f2",
+      "approved": "70d442abba8ca24a31455d472b9a62f3765744d5ec4c54e8547bd7c9d1f9d555",
+      "reason": "Real server-rendered project navigation targets"
+    },
+    "src/lib/instruments/workbench.js": {
+      "previous": "1bebca6b0bd1c305d526676b52ffc7b50b51026ff724e4116c630963b96c73e0",
+      "approved": "2e6fb7d95c9b22174898198f0513c8c62f7edd1c6fa748bd73ae66f81424576c",
+      "reason": "Remove stale hidden section href"
+    },
+    "public/vendor/mermaid.min.js": {
+      "previous": "eda3a0ad572bbe69a318c1be0163e8233dd824f3f12939e5168feba207767151",
+      "approved": "eda3a0ad572bbe69a318c1be0163e8233dd824f3f12939e5168feba207767151",
+      "relocatedTo": "tools/diagram-renderer/mermaid.min.js",
+      "reason": "Offline trusted code generation only; no public deployment."
+    },
+    "src/lib/instruments/study-index.js": {
+      "previous": "7122113fdd658a895668d54884e7a438549f06e4469a5a184fe4e30f0aecd0eb",
+      "approved": "23f0148b5238789821bb21348ee75499f018cc794cbd97535da56f59dad8eb9f",
+      "reason": "Do not pin when diagram modal intentionally hides every study-index target; fixes undefined active item during resize/scroll."
+    },
+    "src/lib/instruments/reader.js": {
+      "previous": "58b66eda83d3c9c695c8bb27ab1824995dda0e92b84ea60a224698874b182e10",
+      "approved": "241c55a9856eb74496187fbf34e67e9c03df8ac20641669dfb8e60b097ec36d5",
+      "reason": "Remove obsolete Mermaid marker observer; static SVG generator validates and scopes all IDs at build time."
+    },
+    "src/components/static/PortfolioHome.astro": {
+      "previous": "364eeb9eeb0bf0d6648ca97f16aa0de01186fb07ebdee0abe69c7d9104153b11",
+      "approved": "cc6bbe68103ca6ecaa1801fc30505b1c04c3f08890b91852ddf28582d3a08523",
+      "reason": "Explicit recorded freshness status on server-rendered Kaggle numbers while API parked"
+    }
+  }
+}

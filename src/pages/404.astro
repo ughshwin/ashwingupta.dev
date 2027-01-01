@@ -1,139 +1,48 @@
 ---
-import '@fontsource/dm-mono/latin-400.css';
-import '@fontsource/dm-sans/latin-400.css';
-import '@fontsource/dm-sans/latin-600.css';
-import '@fontsource/playfair-display/latin-400.css';
+import { ClientRouter } from "astro:transitions";
 import { chromeCopy } from '../content/portfolio/chrome';
 import copy from '../content/portfolio/copy/NotFound.json';
 import { profile } from '../content/portfolio/profile';
 import ThemeHead from '../components/static/ThemeHead.astro';
-import ThemeToggle from '../components/static/ThemeToggle.astro';
-
+import Header from '../components/instruments/Header.astro';
+import CorridorBackground from '../components/instruments/CorridorBackground.astro';
+import CorridorMotion from '../components/instruments/CorridorMotion.astro';
+import styles from '../styles/instruments.css?url';
 const { routes, resources } = chromeCopy;
 ---
-
 <!doctype html>
-<html lang="en">
+<html lang="en" transition:animate="none">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
-    <ThemeHead />
+    <ThemeHead lightColor="#d6d9d6" darkColor="#101210" />
+    <ClientRouter fallback="swap" />
     <link rel="icon" href={resources.favicon} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>{copy.title} | {profile.name}</title>
+    <link rel="preload" href="/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href={styles} />
   </head>
-  <body>
-    <div class="frame">
-      <header class="masthead">
-        <a class="wordmark" href={routes.home}>{profile.name}<span aria-hidden="true">.</span></a>
-        <div class="site-masthead-actions">
-          <a class="articles" href={routes.articles}>{copy.articlesLabel} <span aria-hidden="true">↗</span></a>
-          <ThemeToggle />
-        </div>
-      </header>
-      <main class="error">
-        <p class="status">404</p>
-        <div class="error-copy">
-          <h1>{copy.title}<span>.</span></h1>
-          <p class="description">{copy.description}</p>
-          <nav class="actions" aria-label={copy.navigationLabel}>
-            <a class="primary" href={routes.home}><span aria-hidden="true">←</span> {copy.homeLabel}</a>
-            <a href="/projects">{copy.projectsLabel} <span aria-hidden="true">↗</span></a>
-          </nav>
-        </div>
-      </main>
-    </div>
+  <body class="review-edition">
+    <CorridorBackground />
+    <Header/>
+    <main id="main" class="shell" data-corridor-reading tabindex="-1">
+      <strong>404</strong>
+      <h1>{copy.title}</h1>
+      <p>{copy.description}</p>
+      <nav class="links" aria-label={copy.navigationLabel}>
+        <a href={routes.home}>{copy.homeLabel}</a>
+        <a href="/#work">{copy.projectsLabel}</a>
+        <a href={routes.articles}>{copy.articlesLabel}</a>
+      </nav>
+      <CorridorMotion />
+    </main>
   </body>
 </html>
-
 <style>
-  body {
-    --mono: 'DM Mono', Consolas, monospace;
-    margin: 0;
-    background: var(--portfolio-paper);
-    color: var(--portfolio-ink);
-    font: 400 1rem/1.5 'DM Sans', system-ui, sans-serif;
-  }
-
-  .frame {
-    max-inline-size: 76rem;
-    margin-inline: auto;
-    padding-inline: clamp(1.25rem, 5vw, 3.5rem);
-  }
-
-  .masthead {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0 1rem;
-    min-block-size: 4.15rem;
-    border-block-end: 1px solid light-dark(var(--portfolio-ink), var(--portfolio-rule));
-  }
-
-  a {
-    color: inherit;
-    text-decoration: none;
-    text-underline-offset: .22em;
-  }
-
-  a:hover { text-decoration: underline; }
-  a:focus-visible { outline: 2px solid var(--portfolio-accent); outline-offset: 4px; }
-
-  .masthead a,
-  .actions a {
-    display: inline-flex;
-    align-items: center;
-    min-block-size: 44px;
-  }
-
-  .wordmark { font-size: 1.125rem; font-weight: 600; letter-spacing: -.035em; }
-  .wordmark span,
-  h1 span { color: var(--portfolio-accent); }
-  .articles { gap: .44rem; font: 400 .79rem/1.4 var(--mono); }
-
-  .error {
-    display: grid;
-    grid-template-columns: minmax(6rem, .26fr) minmax(0, 1fr);
-    padding-block: clamp(3.5rem, 13vh, 9rem) 4rem;
-  }
-
-  .status {
-    margin: .25rem 0 0;
-    color: var(--portfolio-accent);
-    font: 400 clamp(2rem, 5.4vw, 4.4rem)/1 var(--mono);
-    letter-spacing: -.075em;
-  }
-
-  .error-copy {
-    padding-inline-start: clamp(1.4rem, 4.7vw, 3.25rem);
-    border-inline-start: 1px solid var(--portfolio-rule);
-  }
-
-  h1 {
-    margin: 0;
-    font: 400 clamp(2.5rem, 7vw, 5.25rem)/1.08 'Playfair Display', Georgia, serif;
-    letter-spacing: -.055em;
-    text-wrap: balance;
-  }
-
-  .description { max-inline-size: 36ch; margin: .85rem 0 0; color: var(--portfolio-muted); }
-
-  .actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .45rem 1.3rem;
-    margin-block-start: 1.45rem;
-    font-size: .9rem;
-    font-weight: 600;
-  }
-
-  .actions a { gap: .44rem; }
-  .primary { padding-inline: .9rem; background: var(--portfolio-accent-fill); color: var(--portfolio-on-accent-fill); }
-
-  @media (max-width: 540px) {
-    .error { grid-template-columns: 1fr; gap: .8rem; }
-    .error-copy { padding-inline-start: 0; border-inline-start: 0; }
-    .status { font-size: 2rem; }
-  }
+  main.shell{padding-block:14vh}
+  strong{color:var(--accent)}
+  main h1{font-size:var(--type-title);margin:22px 0 30px}
+  main p{font-size:var(--type-body);color:var(--muted);max-inline-size:var(--measure-copy)}
 </style>

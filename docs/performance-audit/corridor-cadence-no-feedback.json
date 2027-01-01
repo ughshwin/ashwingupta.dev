@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-29T08:40:23.845Z",
+  "notes": "Canvas draw completion counts, not physical monitor scanout; local test assets; page callback cadence measured separately.",
+  "rows": [
+    {
+      "label": "candidate",
+      "profile": "software-1x",
+      "route": "/",
+      "name": "idle",
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 109,
+        "fps": 60,
+        "p95": 16.7,
+        "max": 16.8
+      },
+      "particles": {
+        "count": 108,
+        "fps": 60.08,
+        "p95": 24.9,
+        "max": 31.6
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "workerDrawMs": 0.73,
+      "drawStages": {
+        "grid": 0,
+        "composite": 0.01,
+        "particles": 0.63
+      },
+      "workerLatencyMs": 1.76,
+      "mainTaskPct": 8.04,
+      "elapsed": 1811.8,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "software-1x",
+      "route": "/",
+      "name": "scroll",
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 109,
+        "fps": 60,
+        "p95": 16.7,
+        "max": 16.8
+      },
+      "particles": {
+        "count": 12,
+        "fps": 6.21,
+        "p95": 186.8,
+        "max": 186.8
+      },
+      "grid": {
+        "count": 11,
+        "fps": 6.17,
+        "p95": 186.8,
+        "max": 186.8
+      },
+      "workerDrawMs": 131.96,
+      "drawStages": {
+        "grid": 1.55,
+        "composite": 129.72,
+        "particles": 0.61
+      },
+      "workerLatencyMs": 135.4,
+      "mainTaskPct": 13.93,
+      "elapsed": 1804.7,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "software-1x",
+      "route": "/",
+      "name": "pointer",
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 109,
+        "fps": 60,
+        "p95": 16.7,
+        "max": 16.8
+      },
+      "particles": {
+        "count": 13,
+        "fps": 7.36,
+        "p95": 145.8,
+        "max": 145.8
+      },
+      "grid": {
+        "count": 13,
+        "fps": 7.36,
+        "p95": 145.8,
+        "max": 145.8
+      },
+      "workerDrawMs": 124.44,
+      "drawStages": {
+        "grid": 1.64,
+        "composite": 122.15,
+        "particles": 0.58
+      },
+      "workerLatencyMs": 128.42,
+      "mainTaskPct": 8.39,
+      "elapsed": 1812.5,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "software-4x",
+      "route": "/",
+      "name": "idle",
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 110,
+        "fps": 60,
+        "p95": 16.8,
+        "max": 16.8
+      },
+      "particles": {
+        "count": 109,
+        "fps": 59.87,
+        "p95": 25.2,
+        "max": 27.4
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "workerDrawMs": 0.53,
+      "drawStages": {
+        "grid": 0,
+        "composite": 0.01,
+        "particles": 0.47
+      },
+      "workerLatencyMs": 3.27,
+      "mainTaskPct": 26.14,
+      "elapsed": 1819.4,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "software-4x",
+      "route": "/",
+      "name": "scroll",
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 103,
+        "fps": 56.15,
+        "p95": 16.8,
+        "max": 66.6
+      },
+      "particles": {
+        "count": 12,
+        "fps": 6.51,
+        "p95": 185,
+        "max": 185
+      },
+      "grid": {
+        "count": 10,
+        "fps": 5.99,
+        "p95": 185,
+        "max": 185
+      },
+      "workerDrawMs": 114.66,
+      "drawStages": {
+        "grid": 1.43,
+        "composite": 112.51,
+        "particles": 0.67
+      },
+      "workerLatencyMs": 122.72,
+      "mainTaskPct": 73.6,
+      "elapsed": 1825.9,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "software-4x",
+      "route": "/",
+      "name": "pointer",
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 110,
+        "fps": 60,
+        "p95": 16.7,
+        "max": 16.8
+      },
+      "particles": {
+        "count": 15,
+        "fps": 8.38,
+        "p95": 135.6,
+        "max": 135.6
+      },
+      "grid": {
+        "count": 15,
+        "fps": 8.38,
+        "p95": 135.6,
+        "max": 135.6
+      },
+      "workerDrawMs": 107.21,
+      "drawStages": {
+        "grid": 1.36,
+        "composite": 105.29,
+        "particles": 0.53
+      },
+      "workerLatencyMs": 113.28,
+      "mainTaskPct": 42.26,
+      "elapsed": 1819.2,
+      "errors": []
+    }
+  ]
+}

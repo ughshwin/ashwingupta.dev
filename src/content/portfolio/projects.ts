@@ -20,12 +20,13 @@ type ProjectDetails = {
   bullets: string[];
 };
 const detailsById: Readonly<Record<string, ProjectDetails | undefined>> = resolveCopy(details);
+const isProjectStatusTone = (value: string): value is ProjectStatusTone => Object.hasOwn(copy.statusLabels, value);
 
 function projectCard(id: string) {
   const record = detailsById[id];
   if (!record) throw new Error(`Missing portfolio project details: ${id}`);
   const statusTone = record.statusTone;
-  if (statusTone !== 'award' && statusTone !== 'client' && statusTone !== 'completed' && statusTone !== 'development' && statusTone !== 'team') {
+  if (!isProjectStatusTone(statusTone)) {
     throw new Error(`Unknown portfolio project status tone: ${statusTone}`);
   }
   const identity = projectById(id);

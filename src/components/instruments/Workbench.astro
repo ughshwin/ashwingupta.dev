@@ -1,0 +1,46 @@
+---
+import { work } from '../../content/portfolio/instruments';
+import { workbenches, initialState, readState } from '../../lib/instruments/workbench-data.js';
+interface Props { id:string; item:typeof work[number]; items?:typeof work }
+const {id,item,items=[item]}=Astro.props;
+const entries=items.map(({id,title,href,parts})=>({id,title,href,parts}));
+const entry=entries.find(e=>e.id===item.id)!;
+const definition=workbenches[item.id];
+const state=initialState(definition);
+const detail=readState(entry,state);
+const WorkbenchHeading = id === 'case-view' ? 'h2' : 'h3';
+const DetailHeading = id === 'case-view' ? 'h3' : 'h4';
+const sectionHref=detail.section ? (id==='inspect'?entry.href:'')+'#'+detail.section : undefined;
+---
+<section class="project-workbench" id={id} aria-label={item.title+' interactive study'} data-workbench={item.id} data-entries={JSON.stringify(entries)}>
+  <header class="wb-header"><WorkbenchHeading data-wb-title>{definition.title}</WorkbenchHeading><p data-wb-intro>{definition.description}</p></header>
+  <div class="wb-controls" data-wb-controls>
+    {definition.controls.map(g=><div class="wb-group" role="group" aria-label={g.label}><span>{g.label}</span><div class="wb-options">
+      {g.options.map(o=><button type="button" data-control={g.key} data-value={o.value} aria-pressed={String(state[g.key]===o.value)}>{o.label}</button>)}
+    </div></div>)}
+  </div>
+  <div class="wb-overview">
+  <figure class="wb-figure">
+    <canvas width="1" height="1" aria-hidden="true"></canvas>
+    <figcaption><span data-wb-caption>{definition.caption}</span><button type="button" data-wb-enlarge aria-haspopup="dialog" aria-controls={id+'-zoom'}>Enlarge visual</button></figcaption>
+  </figure>
+  <dialog class="wb-zoom" id={id+'-zoom'} aria-label="Enlarged project illustration" data-corridor-focus>
+    <div class="wb-zoom-head"><h2 data-wb-zoom-title>{definition.title}</h2><form method="dialog"><button>Close visual</button></form></div>
+    <div class="wb-zoom-space" tabindex="0" aria-label="Scrollable illustration"></div>
+    <p data-wb-zoom-summary>{detail.title}. {detail.description}</p>
+    <details class="wb-labels" hidden><summary>Illustration labels</summary><ul data-wb-labels></ul></details>
+  </dialog>
+  <div class="wb-copy">
+  <div data-wb-support class="wb-support" hidden></div>
+  <div class="wb-detail" aria-live="polite" aria-atomic="true">
+    <p class="wb-result" data-wb-result>{detail.result}</p>
+    <DetailHeading data-wb-detail-title>{detail.title}</DetailHeading><p data-wb-detail>{detail.description}</p>
+  </div>
+  </div>
+  </div>
+  <div class="wb-evidence">
+    <small>Case-study evidence</small>
+    <dl data-wb-metrics>{detail.metrics.map(metric=><div><dd>{metric.value}</dd><dt>{metric.label}</dt></div>)}</dl>
+    <a data-wb-section href={sectionHref} hidden={!sectionHref}>{id==='inspect'?'Read supporting section':'Read supporting section'}</a>
+  </div>
+</section>

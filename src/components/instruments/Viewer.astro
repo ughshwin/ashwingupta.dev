@@ -1,0 +1,62 @@
+---
+import { heroHomeContents } from '../../content/portfolio/home';
+interface Props {
+  id: string; model: number; title: string; count?: number;
+  initialExpanded?: boolean;
+  parts?: { name: string; topic: string; section: string | null; note: string;
+    metrics: { value: string; label: string }[] }[];
+}
+const { id, model, title, parts = [], count, initialExpanded = model < 0 } = Astro.props;
+const home = model === -1;
+const labels = home ? heroHomeContents.map(({title})=>title) : parts.map(part=>part.topic);
+const links = heroHomeContents.map(({id})=>'#'+id);
+const actions: Record<string, string[]> = {
+  home: ['Explore sections', 'Collapse sections'],
+  'experience-view': ['Show role', 'List roles'],
+  'stack-view': ['Show tools', 'Categories'],
+  'writing-view': ['Show previews', 'Titles only'],
+  'paper-view': ['Show metrics', 'Overview']
+};
+const [expand,collapse] = actions[id] ?? ['Show metrics','Overview'];
+const panel = id === 'inspect' ? 'project-preview' : model >= 0 ? id+'-detail' : id === 'home' ? 'home-index' : id+'-list';
+---
+<div class:list={['viewer',{'main-view': home, prop: model >= 0, labelled: labels.length > 0}]} id={id} data-model={model} data-count={count} data-expanded={String(initialExpanded)} role="group" aria-label={title} data-parts={model>=0 ? JSON.stringify(parts) : undefined}>
+  <div class="viewport">
+    <svg class="draft" viewBox="0 0 600 500" preserveAspectRatio="none" fill="none" aria-hidden="true">
+      <path d="M23 177 300 49 577 177M23 323 300 451 577 323M23 177v146m554-146v146M300 12v476M4 250h592" stroke="currentColor" stroke-dasharray="2 5"/>
+      <path d="M17 177h12m-6-6v12M17 323h12m-6-6v12M571 177h12m-6-6v12M571 323h12m-6-6v12" stroke="currentColor"/>
+    </svg>
+    <div class="floor"></div>
+    <svg class="axes" aria-hidden="true" fill="none" stroke="currentColor" stroke-dasharray="3 5"><path/></svg>
+    <canvas width="1" height="1" aria-hidden="true"></canvas>
+    {model >= 0 ? <>
+      <span class="part-prompt">Select a part to see its metrics</span>
+      <svg class="part-line" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path/>
+        {parts.map(() => <g class="part-spot"><circle r="6"/><circle r="4"/></g>)}
+      </svg>
+      <div class="part-metrics" id={id+'-metrics'} role="status" aria-atomic="true"></div>
+    </> : <svg class="leaders" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.1">
+      {labels.map(() => <g><path/><circle r="3.6"/></g>)}
+    </svg>}
+    <div class="pins" id={home?'home-index':undefined}>{labels.map((name, i) => home
+      ? <a href={links[i]} data-piece={i}>{name}</a>
+      : <button data-piece={i} aria-controls={panel+' '+id+'-metrics'} title={parts[i].name} aria-pressed="false">{name}</button>)}</div>
+    <slot/>
+  </div>
+  <div class="tools">
+    <button type="button" class="toggle" data-expand={expand} data-collapse={collapse} aria-expanded={String(initialExpanded)} aria-controls={panel}>
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="m1 7 11-5 11 5-11 5zM1 12l11 5 11-5M1 17l11 5 11-5"/></svg>
+      <span>{initialExpanded ? collapse : expand}</span>
+    </button>
+    <div class="track"><input type="range" aria-label="Part separation" min="0" max="100" value={initialExpanded ? 100 : 0} /></div>
+    <button type="button" class="rotate" aria-label="Rotate model a quarter turn">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M16 6c4 1 6 3 6 6 0 4-4.4 6.6-10 6.6S2 16 2 12c0-3.8 4-6.4 10-6.4M8 2l4 3.6L8 10"/></svg>
+      <span>Rotate</span>
+    </button>
+  </div>
+  {model >= 0 && id!=='inspect' && <div class="part-detail" id={panel} hidden>
+    <p role="status"></p>
+    {id==='case-view' && <><a>Read section</a><span hidden>Reading now</span></>}
+  </div>}
+</div>

@@ -73,6 +73,8 @@ function onVisibilityChange() {
 }
 
 export function subscribeKaggleStats(listener: () => void) {
+  // The recorded figures remain authoritative while upstream API work is parked.
+  if (!dataset.liveEnabled) return () => {};
   listeners.add(listener);
   if (listeners.size === 1) {
     document.addEventListener("visibilitychange", onVisibilityChange);

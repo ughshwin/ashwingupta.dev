@@ -1,0 +1,4717 @@
+{
+  "canonical": 19,
+  "aliases": 8,
+  "notFound": 1,
+  "screens": 112,
+  "scrolledScreens": 152,
+  "checks": [
+    {
+      "route": "/",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.06,
+        "worst": "Gupta",
+        "samples": 6,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.45,
+        "worst": "September 2026",
+        "samples": 22,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/only-the-layers-changed",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "I've been thinking about why I let that happen, and why",
+        "samples": 24,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "← Back to writing",
+        "samples": 22,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-space-between-stars",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "← Back to writing",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/what-it-takes-to-leave-a-system-alone",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "Ten or fifteen days into development, we would test ano",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/controla",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "Commercial Software / In Development",
+        "samples": 10,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/physclip",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "Open Source / Personal",
+        "samples": 14,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/pinns",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "Best Outgoing Project '23 / BMS College of Engineering",
+        "samples": 16,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/scholaros",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "Commercial Software / In Development",
+        "samples": 12,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/agent-control",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "Personal Project • In Development",
+        "samples": 9,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/ashwingupta-dev",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "Shipped / Personal / Original animated edition",
+        "samples": 13,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/azure-infra-docs",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "Client Delivery / Coforge",
+        "samples": 13,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/here-app",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "Client Delivery / Gida Technologies / HDFC ERGO",
+        "samples": 15,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/hsbc",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "Client Delivery / Coforge",
+        "samples": 14,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/pageindexollama",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "Shipped / Open Source",
+        "samples": 16,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-dashboard",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "Internal Tooling • SkanAI • Team Standard",
+        "samples": 13,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-execution",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "SkanAI / Internal execution tooling / December 2026",
+        "samples": 12,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/skill-recommendation-engine",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "Client Delivery / Gida Technologies / Prismforce",
+        "samples": 14,
+        "violations": []
+      }
+    },
+    {
+      "route": "/about",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.43,
+        "worst": "I take AI systems from design to on-call.",
+        "samples": 26,
+        "violations": []
+      }
+    },
+    {
+      "route": "/contact",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#151715",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.88,
+        "worst": "Location",
+        "samples": 17,
+        "violations": []
+      }
+    },
+    {
+      "route": "/experience",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "Jan 2023 – May 2024",
+        "samples": 10,
+        "violations": []
+      }
+    },
+    {
+      "route": "/featured",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.19,
+        "worst": "Inspect project",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/impact",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.45,
+        "worst": "1,600+",
+        "samples": 15,
+        "violations": []
+      }
+    },
+    {
+      "route": "/projects",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.19,
+        "worst": "Inspect project",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/recommendations",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 7.52,
+        "worst": "Browse articles",
+        "samples": 17,
+        "violations": []
+      }
+    },
+    {
+      "route": "/stack",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#151715",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 9.26,
+        "worst": "AI / ML Systems",
+        "samples": 7,
+        "violations": []
+      }
+    },
+    {
+      "route": "/missing-page",
+      "theme": "dark",
+      "width": 390,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.3,
+        "worst": "Browse projects",
+        "samples": 7,
+        "violations": []
+      }
+    },
+    {
+      "route": "/",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.08,
+        "worst": "Gupta",
+        "samples": 6,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.85,
+        "worst": "September 2026",
+        "samples": 22,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/only-the-layers-changed",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.54,
+        "worst": "I've been thinking about why I let that happen, and why",
+        "samples": 24,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.71,
+        "worst": "Think about what that race actually looks like from the",
+        "samples": 22,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-space-between-stars",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.54,
+        "worst": "I didn't want that.",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/what-it-takes-to-leave-a-system-alone",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.54,
+        "worst": "Ten or fifteen days into development, we would test ano",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/controla",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.29,
+        "worst": "Commercial Software / In Development",
+        "samples": 10,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/physclip",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.29,
+        "worst": "Open Source / Personal",
+        "samples": 14,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/pinns",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.1,
+        "worst": "Physics domain",
+        "samples": 16,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/scholaros",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.29,
+        "worst": "Commercial Software / In Development",
+        "samples": 12,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/agent-control",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.29,
+        "worst": "Personal Project • In Development",
+        "samples": 9,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/ashwingupta-dev",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.29,
+        "worst": "Shipped / Personal / Original animated edition",
+        "samples": 13,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/azure-infra-docs",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.29,
+        "worst": "Client Delivery / Coforge",
+        "samples": 13,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/here-app",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.22,
+        "worst": "Answer language",
+        "samples": 15,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/hsbc",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.1,
+        "worst": "Trace the call",
+        "samples": 14,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/pageindexollama",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.1,
+        "worst": "Runtime",
+        "samples": 16,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-dashboard",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.29,
+        "worst": "Internal Tooling • SkanAI • Team Standard",
+        "samples": 13,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-execution",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.29,
+        "worst": "SkanAI / Internal execution tooling / December 2026",
+        "samples": 12,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/skill-recommendation-engine",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.29,
+        "worst": "Client Delivery / Gida Technologies / Prismforce",
+        "samples": 14,
+        "violations": []
+      }
+    },
+    {
+      "route": "/about",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.31,
+        "worst": "I take AI systems from design to on-call.",
+        "samples": 26,
+        "violations": []
+      }
+    },
+    {
+      "route": "/contact",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#151715",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.88,
+        "worst": "Location",
+        "samples": 17,
+        "violations": []
+      }
+    },
+    {
+      "route": "/experience",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.54,
+        "worst": "Jan 2023 – May 2024",
+        "samples": 10,
+        "violations": []
+      }
+    },
+    {
+      "route": "/featured",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.45,
+        "worst": "Inspect project",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/impact",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.92,
+        "worst": "1,600+",
+        "samples": 15,
+        "violations": []
+      }
+    },
+    {
+      "route": "/projects",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.45,
+        "worst": "Inspect project",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/recommendations",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 7.07,
+        "worst": "AI Engineer, Gida Technologies",
+        "samples": 17,
+        "violations": []
+      }
+    },
+    {
+      "route": "/stack",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#151715",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 9.26,
+        "worst": "AI / ML Systems",
+        "samples": 7,
+        "violations": []
+      }
+    },
+    {
+      "route": "/missing-page",
+      "theme": "light",
+      "width": 390,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.43,
+        "worst": "Browse projects",
+        "samples": 7,
+        "violations": []
+      }
+    },
+    {
+      "route": "/",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.49,
+        "worst": "I architect and scale AI infrastructure for voice, infe",
+        "samples": 6,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.54,
+        "worst": "September 2026",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/only-the-layers-changed",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.3,
+        "worst": "The Other End of the Interaction",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.96,
+        "worst": "The Printer Behind the Printer",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-space-between-stars",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.45,
+        "worst": "Where the Eye Came From",
+        "samples": 18,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/what-it-takes-to-leave-a-system-alone",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.88,
+        "worst": "← Back to writing",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/controla",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.89,
+        "worst": "Inspect how task constraints shape a routing decision.",
+        "samples": 30,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/physclip",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.06,
+        "worst": "Enlarge visual",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/pinns",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.99,
+        "worst": "Physics constraints as regularizers. Sparse data made s",
+        "samples": 34,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/scholaros",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.06,
+        "worst": "Enlarge visual",
+        "samples": 24,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/agent-control",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.21,
+        "worst": "A local supervisor that checks what an AI agent is abou",
+        "samples": 23,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/ashwingupta-dev",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.21,
+        "worst": "This case study covers the original animated portfolio,",
+        "samples": 24,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/azure-infra-docs",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.21,
+        "worst": "Live-state extraction pipeline for enterprise Azure inf",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/here-app",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.71,
+        "worst": "Specification preserved",
+        "samples": 22,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/hsbc",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.21,
+        "worst": "Real-time voice infrastructure for live banking calls, ",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/pageindexollama",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.71,
+        "worst": "Local indexing",
+        "samples": 18,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-dashboard",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.06,
+        "worst": "Enlarge visual",
+        "samples": 25,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-execution",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.21,
+        "worst": "A passing replay was not necessarily a healthy replay. ",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/skill-recommendation-engine",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.21,
+        "worst": "+30% relevance, sub-50ms inference. Weighted directed g",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/about",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.63,
+        "worst": "Most AI engineering breaks down at the seams between th",
+        "samples": 51,
+        "violations": []
+      }
+    },
+    {
+      "route": "/contact",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#151715",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.38,
+        "worst": "Have an AI system to scale or a digital experience to d",
+        "samples": 16,
+        "violations": []
+      }
+    },
+    {
+      "route": "/experience",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.91,
+        "worst": "Feb 2021 – Dec 2021",
+        "samples": 19,
+        "violations": []
+      }
+    },
+    {
+      "route": "/featured",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.89,
+        "worst": "9 deterministic services",
+        "samples": 30,
+        "violations": []
+      }
+    },
+    {
+      "route": "/impact",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.38,
+        "worst": "One T4",
+        "samples": 35,
+        "violations": []
+      }
+    },
+    {
+      "route": "/projects",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.89,
+        "worst": "9 deterministic services",
+        "samples": 30,
+        "violations": []
+      }
+    },
+    {
+      "route": "/recommendations",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 7.44,
+        "worst": "Delivery Head, HSBC AI, Pat on Back award / Nov 2024",
+        "samples": 12,
+        "violations": []
+      }
+    },
+    {
+      "route": "/stack",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#151715",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.21,
+        "worst": "Writing",
+        "samples": 11,
+        "violations": []
+      }
+    },
+    {
+      "route": "/missing-page",
+      "theme": "dark",
+      "width": 1280,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.62,
+        "worst": "Articles",
+        "samples": 6,
+        "violations": []
+      }
+    },
+    {
+      "route": "/",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.35,
+        "worst": "Gupta",
+        "samples": 6,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.13,
+        "worst": "Three weeks of scripting per process prompted an attemp",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/only-the-layers-changed",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.47,
+        "worst": "The Other End of the Interaction",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.13,
+        "worst": "The Printer Behind the Printer",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-space-between-stars",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.7,
+        "worst": "Where the Eye Came From",
+        "samples": 18,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/what-it-takes-to-leave-a-system-alone",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.54,
+        "worst": "The question that stayed with me was simple:",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/controla",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.87,
+        "worst": "Dispatch to Compact text",
+        "samples": 30,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/physclip",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.08,
+        "worst": "Enlarge visual",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/pinns",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.75,
+        "worst": "Fluid dynamics",
+        "samples": 34,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/scholaros",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.08,
+        "worst": "Enlarge visual",
+        "samples": 24,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/agent-control",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.14,
+        "worst": "Personal Project • In Development",
+        "samples": 23,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/ashwingupta-dev",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.88,
+        "worst": "Historical case-study architecture, not a live FPS meas",
+        "samples": 24,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/azure-infra-docs",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.88,
+        "worst": "Illustrative resources and document, not a customer sub",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/here-app",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.87,
+        "worst": "Specification preserved",
+        "samples": 22,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/hsbc",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.07,
+        "worst": "8 of 8 cores active",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/pageindexollama",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.87,
+        "worst": "Local indexing",
+        "samples": 18,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-dashboard",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.13,
+        "worst": "Illustrative workflow, no client captures",
+        "samples": 25,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-execution",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.88,
+        "worst": "Recorded aggregate measurements from the internal valid",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/skill-recommendation-engine",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.07,
+        "worst": "Python → related skills",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/about",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.4,
+        "worst": "I take AI systems from design to on-call.",
+        "samples": 51,
+        "violations": []
+      }
+    },
+    {
+      "route": "/contact",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#151715",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.38,
+        "worst": "Have an AI system to scale or a digital experience to d",
+        "samples": 16,
+        "violations": []
+      }
+    },
+    {
+      "route": "/experience",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.44,
+        "worst": "Aug 2019 – May 2023",
+        "samples": 19,
+        "violations": []
+      }
+    },
+    {
+      "route": "/featured",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.18,
+        "worst": "9 deterministic services",
+        "samples": 30,
+        "violations": []
+      }
+    },
+    {
+      "route": "/impact",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.75,
+        "worst": "One T4",
+        "samples": 35,
+        "violations": []
+      }
+    },
+    {
+      "route": "/projects",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.18,
+        "worst": "9 deterministic services",
+        "samples": 30,
+        "violations": []
+      }
+    },
+    {
+      "route": "/recommendations",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 7.95,
+        "worst": "AI Engineer, Gida Technologies",
+        "samples": 12,
+        "violations": []
+      }
+    },
+    {
+      "route": "/stack",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#151715",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.62,
+        "worst": "Writing",
+        "samples": 11,
+        "violations": []
+      }
+    },
+    {
+      "route": "/missing-page",
+      "theme": "light",
+      "width": 1280,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.73,
+        "worst": "404",
+        "samples": 6,
+        "violations": []
+      }
+    }
+  ],
+  "scrolled": [
+    {
+      "route": "/",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.29,
+        "worst": "Aug 2019 – May 2023",
+        "samples": 16,
+        "violations": []
+      }
+    },
+    {
+      "route": "/",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 7.45,
+        "worst": "Process Execution",
+        "samples": 10,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.69,
+        "worst": "Read →",
+        "samples": 27,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.45,
+        "worst": "May 2026",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/only-the-layers-changed",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.6,
+        "worst": "Back to the Drawing Board",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/only-the-layers-changed",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "The fixed ceilings went. The renderer now follows avail",
+        "samples": 31,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "Android is a coalition by design. Qualcomm and MediaTek",
+        "samples": 33,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.29,
+        "worst": "What This Means If I Ever Actually Build Something",
+        "samples": 30,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-space-between-stars",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.77,
+        "worst": "The Night Sky as Systems Thinking",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-space-between-stars",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "I think about this the same way I think about latency i",
+        "samples": 33,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/what-it-takes-to-leave-a-system-alone",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.54,
+        "worst": "A Checkpoint Is a Record of Belief",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/what-it-takes-to-leave-a-system-alone",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "I was willing to pay the initial cost of reusable infra",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/controla",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.6,
+        "worst": "What's Wrong With Inference Routing Today",
+        "samples": 27,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/controla",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.13,
+        "worst": "What Building It Revealed",
+        "samples": 24,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/physclip",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.27,
+        "worst": "Contrastive alignment",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/physclip",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.05,
+        "worst": "Position in the Pipeline",
+        "samples": 25,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/pinns",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "The Honest Trade-offs",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/pinns",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.3,
+        "worst": "Validation Across Six Benchmarks",
+        "samples": 25,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/scholaros",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.29,
+        "worst": "5,479",
+        "samples": 23,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/scholaros",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.29,
+        "worst": "The Pipeline",
+        "samples": 33,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/agent-control",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "Approval matches",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/agent-control",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.68,
+        "worst": "One supervisor across three SDKs",
+        "samples": 24,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/ashwingupta-dev",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.9,
+        "worst": "The Problem With Self-Defeating Baselines",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/ashwingupta-dev",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "Bottom-right: normalized",
+        "samples": 36,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/azure-infra-docs",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.27,
+        "worst": "Live-state inventory",
+        "samples": 23,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/azure-infra-docs",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "The Problem",
+        "samples": 25,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/here-app",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.6,
+        "worst": "~97%",
+        "samples": 22,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/here-app",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "QA-gated retrieval validates lookup quality before gene",
+        "samples": 26,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/hsbc",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.6,
+        "worst": "<2 s",
+        "samples": 26,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/hsbc",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.97,
+        "worst": "What Was Actually Broken",
+        "samples": 22,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/pageindexollama",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.06,
+        "worst": "0",
+        "samples": 18,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/pageindexollama",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "The key insight: tree-RAG correctness depends on finish",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-dashboard",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.88,
+        "worst": "The System",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-dashboard",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.29,
+        "worst": "Reuse the same interface with a separate instance for e",
+        "samples": 25,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-execution",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "An imported external stylesheet font blocked the browse",
+        "samples": 27,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-execution",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "These results establish a validated milestone for this ",
+        "samples": 26,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/skill-recommendation-engine",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.27,
+        "worst": "Python → related skills",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/skill-recommendation-engine",
+      "theme": "dark",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "encoding multi-level skill hierarchy relationships as t",
+        "samples": 26,
+        "violations": []
+      }
+    },
+    {
+      "route": "/",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.77,
+        "worst": "Aug 2019 – May 2023",
+        "samples": 16,
+        "violations": []
+      }
+    },
+    {
+      "route": "/",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.9,
+        "worst": "Process Execution",
+        "samples": 10,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6,
+        "worst": "Read →",
+        "samples": 27,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.54,
+        "worst": "On visual captivity, the cosmos as a metaphor for compl",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/only-the-layers-changed",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.8,
+        "worst": "Back to the Drawing Board",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/only-the-layers-changed",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.54,
+        "worst": "The fixed ceilings went. The renderer now follows avail",
+        "samples": 31,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.54,
+        "worst": "Android is a coalition by design. Qualcomm and MediaTek",
+        "samples": 33,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.63,
+        "worst": "What This Means If I Ever Actually Build Something",
+        "samples": 30,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-space-between-stars",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.89,
+        "worst": "The Night Sky as Systems Thinking",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-space-between-stars",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.54,
+        "worst": "I think about this the same way I think about latency i",
+        "samples": 33,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/what-it-takes-to-leave-a-system-alone",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.75,
+        "worst": "A Checkpoint Is a Record of Belief",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/what-it-takes-to-leave-a-system-alone",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.17,
+        "worst": "The Next Process Was the Real Test",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/controla",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.8,
+        "worst": "What's Wrong With Inference Routing Today",
+        "samples": 27,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/controla",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.45,
+        "worst": "What Building It Revealed",
+        "samples": 24,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/physclip",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.57,
+        "worst": "2",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/physclip",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.49,
+        "worst": "Position in the Pipeline",
+        "samples": 25,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/pinns",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.42,
+        "worst": "6",
+        "samples": 20,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/pinns",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.67,
+        "worst": "Validation Across Six Benchmarks",
+        "samples": 25,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/scholaros",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.63,
+        "worst": "5,479",
+        "samples": 23,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/scholaros",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.63,
+        "worst": "The Pipeline",
+        "samples": 33,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/agent-control",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.63,
+        "worst": "3",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/agent-control",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.79,
+        "worst": "One supervisor across three SDKs",
+        "samples": 24,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/ashwingupta-dev",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.39,
+        "worst": "The Problem With Self-Defeating Baselines",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/ashwingupta-dev",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.12,
+        "worst": "Performance Outcomes",
+        "samples": 36,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/azure-infra-docs",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.37,
+        "worst": "0",
+        "samples": 23,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/azure-infra-docs",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.06,
+        "worst": "The Problem",
+        "samples": 25,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/here-app",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.92,
+        "worst": "~97%",
+        "samples": 22,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/here-app",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.71,
+        "worst": "The System",
+        "samples": 26,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/hsbc",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.83,
+        "worst": "<300 ms",
+        "samples": 26,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/hsbc",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.12,
+        "worst": "What Was Actually Broken",
+        "samples": 22,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/pageindexollama",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.17,
+        "worst": "0",
+        "samples": 18,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/pageindexollama",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.29,
+        "worst": "The Approach",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-dashboard",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.98,
+        "worst": "The System",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-dashboard",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.2,
+        "worst": "All eight phases, live in one workspace",
+        "samples": 25,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-execution",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.44,
+        "worst": "Remove dependencies from the startup path",
+        "samples": 27,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-execution",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.64,
+        "worst": "These results establish a validated milestone for this ",
+        "samples": 26,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/skill-recommendation-engine",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.37,
+        "worst": "0",
+        "samples": 21,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/skill-recommendation-engine",
+      "theme": "light",
+      "width": 390,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.11,
+        "worst": "The Problem",
+        "samples": 26,
+        "violations": []
+      }
+    },
+    {
+      "route": "/",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.65,
+        "worst": "19 backends",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#151715",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 7.12,
+        "worst": "Capacity, throughput and response time.",
+        "samples": 12,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.54,
+        "worst": "May 2026",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.79,
+        "worst": "Read →",
+        "samples": 25,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/only-the-layers-changed",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.74,
+        "worst": "Back to the Drawing Board",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/only-the-layers-changed",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.74,
+        "worst": "The Number That Looked Better Than the Product",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.74,
+        "worst": "The Apple Detour - When Owning Everything Is the Answer",
+        "samples": 32,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.19,
+        "worst": "What This Means If I Ever Actually Build Something",
+        "samples": 31,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-space-between-stars",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.74,
+        "worst": "The Night Sky as Systems Thinking",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-space-between-stars",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.99,
+        "worst": "Print designers know this feeling instinctively. A regi",
+        "samples": 30,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/what-it-takes-to-leave-a-system-alone",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.74,
+        "worst": "A Checkpoint Is a Record of Belief",
+        "samples": 27,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/what-it-takes-to-leave-a-system-alone",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.95,
+        "worst": "The Next Process Was the Real Test",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/controla",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.65,
+        "worst": "Why Statefulness Matters",
+        "samples": 37,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/controla",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.19,
+        "worst": "Policy",
+        "samples": 31,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/physclip",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.54,
+        "worst": "The Upstream Problem",
+        "samples": 26,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/physclip",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.11,
+        "worst": "The Approach",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/pinns",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.13,
+        "worst": "The Problem With Data-Driven Physics",
+        "samples": 43,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/pinns",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.65,
+        "worst": "Validation Across Six Benchmarks",
+        "samples": 41,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/scholaros",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.12,
+        "worst": "Case-study evidence",
+        "samples": 37,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/scholaros",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.74,
+        "worst": "The Architecture",
+        "samples": 38,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/agent-control",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.96,
+        "worst": "Approve the exact action",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/agent-control",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.74,
+        "worst": "Approve the exact action",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/ashwingupta-dev",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.19,
+        "worst": "The Problem With Self-Defeating Baselines",
+        "samples": 34,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/ashwingupta-dev",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.3,
+        "worst": "Performance Outcomes",
+        "samples": 54,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/azure-infra-docs",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.37,
+        "worst": "The Problem",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/azure-infra-docs",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.3,
+        "worst": "The Problem",
+        "samples": 30,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/here-app",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.12,
+        "worst": "Case-study evidence",
+        "samples": 35,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/here-app",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.13,
+        "worst": "Outcomes",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/hsbc",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.45,
+        "worst": "What Was Actually Broken",
+        "samples": 39,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/hsbc",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.6,
+        "worst": "Enlarge diagram",
+        "samples": 16,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/pageindexollama",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.13,
+        "worst": "The Problem",
+        "samples": 24,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/pageindexollama",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.99,
+        "worst": "The failure mode was particularly dangerous: traversal ",
+        "samples": 30,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-dashboard",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.3,
+        "worst": "The Problem",
+        "samples": 37,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-dashboard",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.97,
+        "worst": "Static validation & replay",
+        "samples": 47,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-execution",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.99,
+        "worst": "The diagnostic unit was the execution receipt, not a si",
+        "samples": 34,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-execution",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.65,
+        "worst": "Measured execution gains",
+        "samples": 36,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/skill-recommendation-engine",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.96,
+        "worst": "The Problem",
+        "samples": 27,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/skill-recommendation-engine",
+      "theme": "dark",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#101210",
+        "surface": "#101210",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.99,
+        "worst": "The recommendation system treated related skills as ind",
+        "samples": 34,
+        "violations": []
+      }
+    },
+    {
+      "route": "/",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.75,
+        "worst": "9 deterministic services",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#151715",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 6.59,
+        "worst": "Capacity, throughput and response time.",
+        "samples": 12,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.13,
+        "worst": "On NVIDIA, ASML, Apple, and Mold-Tek - and the pattern ",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.94,
+        "worst": "Read →",
+        "samples": 25,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/only-the-layers-changed",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.66,
+        "worst": "Back to the Drawing Board",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/only-the-layers-changed",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.08,
+        "worst": "The Number That Looked Better Than the Product",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.92,
+        "worst": "The Apple Detour - When Owning Everything Is the Answer",
+        "samples": 32,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.98,
+        "worst": "What This Means If I Ever Actually Build Something",
+        "samples": 31,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-space-between-stars",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.86,
+        "worst": "The Night Sky as Systems Thinking",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/the-space-between-stars",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.6,
+        "worst": "The Phone With Nothing to Spare",
+        "samples": 30,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/what-it-takes-to-leave-a-system-alone",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.66,
+        "worst": "A Checkpoint Is a Record of Belief",
+        "samples": 27,
+        "violations": []
+      }
+    },
+    {
+      "route": "/articles/what-it-takes-to-leave-a-system-alone",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.68,
+        "worst": "The Components Were Necessary",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/controla",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.82,
+        "worst": "What's Wrong With Inference Routing Today",
+        "samples": 37,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/controla",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.47,
+        "worst": "What Building It Revealed",
+        "samples": 31,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/physclip",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.47,
+        "worst": "The Upstream Problem",
+        "samples": 26,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/physclip",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.8,
+        "worst": "Position in the Pipeline",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/pinns",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.67,
+        "worst": "The Problem With Data-Driven Physics",
+        "samples": 43,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/pinns",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.98,
+        "worst": "The Framework",
+        "samples": 41,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/scholaros",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.8,
+        "worst": "The Problem With Research Copilots",
+        "samples": 37,
+        "violations": []
+      }
+    },
+    {
+      "route": "/research/scholaros",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.13,
+        "worst": "Outputs & Current State",
+        "samples": 38,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/agent-control",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.13,
+        "worst": "Approve the exact action",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/agent-control",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.6,
+        "worst": "What the tests established",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/ashwingupta-dev",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.85,
+        "worst": "The Architecture",
+        "samples": 34,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/ashwingupta-dev",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.42,
+        "worst": "The Exploration Tracker",
+        "samples": 54,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/azure-infra-docs",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.63,
+        "worst": "The Problem",
+        "samples": 29,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/azure-infra-docs",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.55,
+        "worst": "Outcomes",
+        "samples": 30,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/here-app",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.8,
+        "worst": "The Problem",
+        "samples": 35,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/here-app",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.67,
+        "worst": "Outcomes",
+        "samples": 28,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/hsbc",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.6,
+        "worst": "What Was Actually Broken",
+        "samples": 39,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/hsbc",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 4.2,
+        "worst": "Observability - Before",
+        "samples": 16,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/pageindexollama",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.67,
+        "worst": "The Problem",
+        "samples": 24,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/pageindexollama",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.85,
+        "worst": "Outcomes",
+        "samples": 30,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-dashboard",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.82,
+        "worst": "10–15 min",
+        "samples": 37,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-dashboard",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 5.22,
+        "worst": "Static validation & replay",
+        "samples": 47,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-execution",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.98,
+        "worst": "When success hides a performance failure",
+        "samples": 34,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/process-execution",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.82,
+        "worst": "Bound failure and preserve evidence",
+        "samples": 36,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/skill-recommendation-engine",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.33,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.13,
+        "worst": "The Problem",
+        "samples": 27,
+        "violations": []
+      }
+    },
+    {
+      "route": "/work/skill-recommendation-engine",
+      "theme": "light",
+      "width": 1280,
+      "fraction": 0.72,
+      "bg": {
+        "paper": "#d6d9d6",
+        "surface": "#d6d9d6",
+        "matching": 1,
+        "overflow": 0
+      },
+      "contrast": {
+        "minimum": 3.63,
+        "worst": "Outcomes",
+        "samples": 34,
+        "violations": []
+      }
+    }
+  ],
+  "sharpness": [
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "samples": 41,
+      "maxError": 0,
+      "maxDelta": 23,
+      "footprint": {
+        "occupied": 615,
+        "faint": 324,
+        "strong": 89,
+        "nearBlack": 0
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "samples": 13,
+      "maxError": 0,
+      "maxDelta": 14,
+      "footprint": {
+        "occupied": 608,
+        "faint": 294,
+        "strong": 170,
+        "nearBlack": 170
+      }
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "dark",
+      "samples": 105,
+      "maxError": 0,
+      "maxDelta": 62,
+      "footprint": {
+        "occupied": 1420,
+        "faint": 481,
+        "strong": 418,
+        "nearBlack": 0
+      }
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "light",
+      "samples": 46,
+      "maxError": 0,
+      "maxDelta": 34,
+      "footprint": {
+        "occupied": 1432,
+        "faint": 475,
+        "strong": 548,
+        "nearBlack": 548
+      }
+    }
+  ],
+  "violations": [],
+  "liveScroll": true,
+  "pauseAcrossRoutes": true,
+  "reducedMotion": true,
+  "print": true,
+  "fallback": true,
+  "nojs": true,
+  "errors": []
+}

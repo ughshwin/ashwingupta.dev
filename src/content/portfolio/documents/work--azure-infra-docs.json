@@ -7,7 +7,7 @@
   },
   "blocks": {
     "intro_back_link": "← Back to projects",
-    "intro_th_badge": "Client Delivery • {{experience.coforge.company}}",
+    "intro_th_badge": "Client Delivery / {{experience.coforge.company}}",
     "azure_infrastructure_documentation_engine_th_title": "{{projects.azure-infra-docs.displayName}}",
     "azure_infrastructure_documentation_engine_th_subtitle": "Live-state extraction pipeline for enterprise Azure infrastructure. Auto-generated SDDs and PlantUML from the actual subscription state - not stale manual exports.",
     "the_problem_th_section_title": "The Problem",
@@ -26,7 +26,7 @@
     "outcomes_span": "© 2026 {{profile.name}} • {{profile.headline}} • {{profile.location.city}}, {{profile.location.country}}"
   },
   "links": {
-    "back_to_section": "/#projects"
+    "back_to_section": "/#project-azure-infra-docs"
   },
   "diagrams": {},
   "data": {

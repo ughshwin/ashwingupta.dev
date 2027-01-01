@@ -2,11 +2,13 @@
 
 Date: 28 October 2026
 
+Historical migration plan for the now-retired parallel edition. Its route map, implementation directives, typography record, and preservation procedures document that migration; they are not requirements to restore the old edition or its visual treatment. For future work, follow the [current portfolio design reference](design-reference.md) and [development guidelines](development-guidelines.md).
+
 ## The build contract
 
 Build a complete second presentation of the current website under **`/review`**. The existing edition stays at its current URLs. Every current public page, section destination, project, research page, article, download, diagram, and piece of content has a corresponding place in the Review edition.
 
-**The original site supplies the content. `/editions/review` supplies the visual system.**
+**During this migration, the original site supplied the content and `/editions/review` supplied the reference presentation.**
 
 The sample is a design reference, not the content source. Its shortened career list, rewritten project titles, invented introductory copy, and selected subset of projects must not become the production content. For example, the original homepage heading remains **“Ashwin Gupta”**. Original project and article titles remain verbatim. The original article about the cosmos stays verbatim in the journal edition, including its discussion of the original design.
 
@@ -17,7 +19,7 @@ Preserve words, punctuation, capitalisation, numbers, caveats, dates, status lab
 **The existing Mermaid rendering is protected work. It must survive this transformation intact.** The user has invested substantial time and effort in getting it right. This migration must preserve that result, its two-tab presentation, and the full depth of the case study.
 
 - Keep **both existing HSBC tabs**, their exact labels, ordering, default state, switching behavior, and complete contents. Keep **all eight existing diagrams**, in their original tab/section associations and reading order.
-- Preserve Mermaid source verbatim, including every node, edge, sequence, label, note, grouping, and diagram type. Preserve the current renderer, initialization configuration, layout algorithm, typography, colours, strokes, arrowheads, spacing, sizing behavior, and resulting diagram appearance. Do not retheme diagrams to cobalt merely to match the publication.
+- Preserve Mermaid source verbatim, including every node, edge, sequence, label, note, grouping, and diagram type. Preserve the current renderer, initialization configuration, layout algorithm, typography, colours, strokes, arrowheads, spacing, sizing behavior, and resulting diagram appearance. Do not retheme protected diagrams merely to match the surrounding presentation.
 - Preserve the comparison table, captions, explanations, caveats, and all surrounding technical prose. A cleaner page is not permission to reduce the technical depth or replace detailed diagrams with summaries.
 - The permitted changes are the **surrounding page background, publication layout, and placement of the existing content**. Treat each diagram and its established rendering surface as a protected component placed inside the new layout. Retain its own existing theme/background where needed to preserve its appearance and contrast.
 - Do not replace the renderer with screenshots, hand-drawn approximations, simplified diagrams, raw-source-only fallbacks, or an alternative diagram library. Do not upgrade Mermaid as part of this visual migration. Isolate the existing rendering from inherited journal CSS.
@@ -85,16 +87,10 @@ Keep `/editions/review`, its rendered style guide, and the other studies availab
 
 Record a rendered desktop, tablet, and phone reference for the selected sample, plus the style-guide panels. The inventory already records hashes of the five source files that define the studies. Keep reference assets separate from production rendering so production edits cannot silently alter the reference.
 
-The approved Review design rules are:
+The following records the typography, layout, and motion of the historical Review sample. These are not active redesign directives:
 
 | Element | Reference |
 | --- | --- |
-| Page | `#F7F8FA` |
-| Ink | `#1D293B` |
-| Supporting text | `#536176` |
-| Cobalt accent | `#244AC0` |
-| Dividing rules | `#CCD2DD` |
-| Figure/result wash | `#E9EDF6` |
 | Display type | Playfair Display, regular; selective italic emphasis |
 | Body type | DM Sans, regular; medium/semibold for hierarchy |
 | Labels and annotations | DM Mono, regular |
@@ -105,7 +101,7 @@ The approved Review design rules are:
 | Editorial components | Fine rules, numbered context labels, precise metadata, restrained tags, washed figures and result strips |
 | Motion | Static reading surface and native scrolling; small functional interactions only |
 
-Apply this system to every page type. A long technical case study should feel like another page in the same publication, not a return to the cosmic UI or a generic blog theme. Retain the sample's typography, whitespace, hierarchy, and restraint while accommodating the full original text.
+The migration applied the reference consistently across page types while accommodating the full original text. The current design guide supersedes these historical choices.
 
 Exception: the existing Mermaid diagrams retain their established rendering, theme, and internal typography. Their surrounding frames and position can follow the publication layout; their internals are not a new design exercise.
 

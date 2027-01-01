@@ -1,3 +1,5 @@
+Historical asset-generation record. The exact prompt is retained for provenance and applies only to the named asset; it does not establish a portfolio theme.
+
 Created with the built-in ImageGen tool, using `public/logos/sipp.png` as the edit target and requesting a transparent background.
 
 Final asset: `public/review-assets/logos/sipp-black.png`

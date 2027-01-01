@@ -1,0 +1,579 @@
+{
+  "mode": "visual-software",
+  "date": "2026-12-29T07:42:03.066Z",
+  "notes": "matched loopback gzip; platform telemetry stubs; single browser per profile; rAF callbacks, not presented frames; baseline unchanged artifact",
+  "runs": [],
+  "visual": [
+    {
+      "route": "/",
+      "width": 1280,
+      "height": 800,
+      "theme": "light",
+      "selector": "#hero",
+      "beforeGeometry": {
+        "scroll": 0,
+        "height": 8523,
+        "footerHeight": 161.6875,
+        "motionHidden": true,
+        "rect": {
+          "x": 85.125,
+          "y": 80,
+          "width": 1109.75,
+          "height": 720,
+          "top": 80,
+          "right": 1194.875,
+          "bottom": 800,
+          "left": 85.125
+        },
+        "composite": "native"
+      },
+      "afterGeometry": {
+        "scroll": 0,
+        "height": 8523,
+        "footerHeight": 161.6875,
+        "motionHidden": true,
+        "rect": {
+          "x": 85.125,
+          "y": 80,
+          "width": 1109.75,
+          "height": 720,
+          "top": 80,
+          "right": 1194.875,
+          "bottom": 800,
+          "left": 85.125
+        },
+        "composite": "raster"
+      },
+      "composite": "raster",
+      "meanAbsolute": 2.11,
+      "exactPercent": 31.34,
+      "over12Percent": 1.58,
+      "max": 41
+    },
+    {
+      "route": "/",
+      "width": 1280,
+      "height": 800,
+      "theme": "light",
+      "selector": "#work",
+      "beforeGeometry": {
+        "scroll": 2861,
+        "height": 8523,
+        "footerHeight": 161.6875,
+        "motionHidden": true,
+        "rect": {
+          "x": 85.125,
+          "y": 80.71875,
+          "width": 1109.75,
+          "height": 1496.265625,
+          "top": 80.71875,
+          "right": 1194.875,
+          "bottom": 1576.984375,
+          "left": 85.125
+        },
+        "composite": "native"
+      },
+      "afterGeometry": {
+        "scroll": 2861,
+        "height": 8523,
+        "footerHeight": 161.6875,
+        "motionHidden": true,
+        "rect": {
+          "x": 85.125,
+          "y": 80.71875,
+          "width": 1109.75,
+          "height": 1496.265625,
+          "top": 80.71875,
+          "right": 1194.875,
+          "bottom": 1576.984375,
+          "left": 85.125
+        },
+        "composite": "raster"
+      },
+      "composite": "raster",
+      "meanAbsolute": 2.73,
+      "exactPercent": 30,
+      "over12Percent": 2.9,
+      "max": 48
+    },
+    {
+      "route": "/",
+      "width": 1280,
+      "height": 800,
+      "theme": "light",
+      "selector": "#contact",
+      "beforeGeometry": {
+        "scroll": 7635,
+        "height": 8523,
+        "footerHeight": 161.6875,
+        "motionHidden": true,
+        "rect": {
+          "x": 0,
+          "y": 79.71875,
+          "width": 1280,
+          "height": 646.3125,
+          "top": 79.71875,
+          "right": 1280,
+          "bottom": 726.03125,
+          "left": 0
+        },
+        "composite": "native"
+      },
+      "afterGeometry": {
+        "scroll": 7635,
+        "height": 8523,
+        "footerHeight": 161.6875,
+        "motionHidden": true,
+        "rect": {
+          "x": 0,
+          "y": 79.71875,
+          "width": 1280,
+          "height": 646.3125,
+          "top": 79.71875,
+          "right": 1280,
+          "bottom": 726.03125,
+          "left": 0
+        },
+        "composite": "raster"
+      },
+      "composite": "raster",
+      "meanAbsolute": 1.98,
+      "exactPercent": 31.78,
+      "over12Percent": 2.08,
+      "max": 40
+    },
+    {
+      "route": "/",
+      "width": 1280,
+      "height": 800,
+      "theme": "light",
+      "selector": "footer",
+      "beforeGeometry": {
+        "scroll": 7723,
+        "height": 8523,
+        "footerHeight": 161.6875,
+        "motionHidden": true,
+        "rect": {
+          "x": 0,
+          "y": 638.03125,
+          "width": 1280,
+          "height": 161.6875,
+          "top": 638.03125,
+          "right": 1280,
+          "bottom": 799.71875,
+          "left": 0
+        },
+        "composite": "native"
+      },
+      "afterGeometry": {
+        "scroll": 7723,
+        "height": 8523,
+        "footerHeight": 161.6875,
+        "motionHidden": true,
+        "rect": {
+          "x": 0,
+          "y": 638.03125,
+          "width": 1280,
+          "height": 161.6875,
+          "top": 638.03125,
+          "right": 1280,
+          "bottom": 799.71875,
+          "left": 0
+        },
+        "composite": "raster"
+      },
+      "composite": "raster",
+      "meanAbsolute": 2.12,
+      "exactPercent": 31.2,
+      "over12Percent": 2.64,
+      "max": 59
+    },
+    {
+      "route": "/",
+      "width": 1280,
+      "height": 800,
+      "theme": "dark",
+      "selector": "#hero",
+      "beforeGeometry": {
+        "scroll": 0,
+        "height": 8523,
+        "footerHeight": 161.6875,
+        "motionHidden": true,
+        "rect": {
+          "x": 85.125,
+          "y": 80,
+          "width": 1109.75,
+          "height": 720,
+          "top": 80,
+          "right": 1194.875,
+          "bottom": 800,
+          "left": 85.125
+        },
+        "composite": "native"
+      },
+      "afterGeometry": {
+        "scroll": 0,
+        "height": 8523,
+        "footerHeight": 161.6875,
+        "motionHidden": true,
+        "rect": {
+          "x": 85.125,
+          "y": 80,
+          "width": 1109.75,
+          "height": 720,
+          "top": 80,
+          "right": 1194.875,
+          "bottom": 800,
+          "left": 85.125
+        },
+        "composite": "raster"
+      },
+      "composite": "raster",
+      "meanAbsolute": 1.72,
+      "exactPercent": 27.84,
+      "over12Percent": 1.09,
+      "max": 35
+    },
+    {
+      "route": "/",
+      "width": 1280,
+      "height": 800,
+      "theme": "dark",
+      "selector": "#work",
+      "beforeGeometry": {
+        "scroll": 2861,
+        "height": 8523,
+        "footerHeight": 161.6875,
+        "motionHidden": true,
+        "rect": {
+          "x": 85.125,
+          "y": 80.71875,
+          "width": 1109.75,
+          "height": 1496.265625,
+          "top": 80.71875,
+          "right": 1194.875,
+          "bottom": 1576.984375,
+          "left": 85.125
+        },
+        "composite": "native"
+      },
+      "afterGeometry": {
+        "scroll": 2861,
+        "height": 8523,
+        "footerHeight": 161.6875,
+        "motionHidden": true,
+        "rect": {
+          "x": 85.125,
+          "y": 80.71875,
+          "width": 1109.75,
+          "height": 1496.265625,
+          "top": 80.71875,
+          "right": 1194.875,
+          "bottom": 1576.984375,
+          "left": 85.125
+        },
+        "composite": "raster"
+      },
+      "composite": "raster",
+      "meanAbsolute": 2.29,
+      "exactPercent": 25.15,
+      "over12Percent": 2.55,
+      "max": 40
+    },
+    {
+      "route": "/",
+      "width": 1280,
+      "height": 800,
+      "theme": "dark",
+      "selector": "#contact",
+      "beforeGeometry": {
+        "scroll": 7635,
+        "height": 8523,
+        "footerHeight": 161.6875,
+        "motionHidden": true,
+        "rect": {
+          "x": 0,
+          "y": 79.71875,
+          "width": 1280,
+          "height": 646.3125,
+          "top": 79.71875,
+          "right": 1280,
+          "bottom": 726.03125,
+          "left": 0
+        },
+        "composite": "native"
+      },
+      "afterGeometry": {
+        "scroll": 7635,
+        "height": 8523,
+        "footerHeight": 161.6875,
+        "motionHidden": true,
+        "rect": {
+          "x": 0,
+          "y": 79.71875,
+          "width": 1280,
+          "height": 646.3125,
+          "top": 79.71875,
+          "right": 1280,
+          "bottom": 726.03125,
+          "left": 0
+        },
+        "composite": "raster"
+      },
+      "composite": "raster",
+      "meanAbsolute": 1.94,
+      "exactPercent": 31.9,
+      "over12Percent": 2.02,
+      "max": 40
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "selector": "#hero",
+      "beforeGeometry": {
+        "scroll": 0,
+        "height": 11655,
+        "footerHeight": 150.28125,
+        "motionHidden": true,
+        "rect": {
+          "x": 7.21875,
+          "y": 62,
+          "width": 375.5625,
+          "height": 782,
+          "top": 62,
+          "right": 382.78125,
+          "bottom": 844,
+          "left": 7.21875
+        },
+        "composite": "native"
+      },
+      "afterGeometry": {
+        "scroll": 0,
+        "height": 11655,
+        "footerHeight": 150.28125,
+        "motionHidden": true,
+        "rect": {
+          "x": 7.21875,
+          "y": 62,
+          "width": 375.5625,
+          "height": 782,
+          "top": 62,
+          "right": 382.78125,
+          "bottom": 844,
+          "left": 7.21875
+        },
+        "composite": "raster"
+      },
+      "composite": "raster",
+      "meanAbsolute": 2.8,
+      "exactPercent": 31.51,
+      "over12Percent": 2.64,
+      "max": 38
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "selector": "#work",
+      "beforeGeometry": {
+        "scroll": 4432,
+        "height": 11655,
+        "footerHeight": 150.28125,
+        "motionHidden": true,
+        "rect": {
+          "x": 21.0625,
+          "y": 63.265625,
+          "width": 347.875,
+          "height": 1984.25,
+          "top": 63.265625,
+          "right": 368.9375,
+          "bottom": 2047.515625,
+          "left": 21.0625
+        },
+        "composite": "native"
+      },
+      "afterGeometry": {
+        "scroll": 4432,
+        "height": 11655,
+        "footerHeight": 150.28125,
+        "motionHidden": true,
+        "rect": {
+          "x": 21.0625,
+          "y": 63.265625,
+          "width": 347.875,
+          "height": 1984.25,
+          "top": 63.265625,
+          "right": 368.9375,
+          "bottom": 2047.515625,
+          "left": 21.0625
+        },
+        "composite": "raster"
+      },
+      "composite": "raster",
+      "meanAbsolute": 4.33,
+      "exactPercent": 16.95,
+      "over12Percent": 5.5,
+      "max": 48
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "selector": "#contact",
+      "beforeGeometry": {
+        "scroll": 10727,
+        "height": 11655,
+        "footerHeight": 150.28125,
+        "motionHidden": true,
+        "rect": {
+          "x": 0,
+          "y": 62.265625,
+          "width": 390,
+          "height": 715.1875,
+          "top": 62.265625,
+          "right": 390,
+          "bottom": 777.453125,
+          "left": 0
+        },
+        "composite": "native"
+      },
+      "afterGeometry": {
+        "scroll": 10727,
+        "height": 11655,
+        "footerHeight": 150.28125,
+        "motionHidden": true,
+        "rect": {
+          "x": 0,
+          "y": 62.265625,
+          "width": 390,
+          "height": 715.1875,
+          "top": 62.265625,
+          "right": 390,
+          "bottom": 777.453125,
+          "left": 0
+        },
+        "composite": "raster"
+      },
+      "composite": "raster",
+      "meanAbsolute": 3.33,
+      "exactPercent": 9.48,
+      "over12Percent": 4.24,
+      "max": 94
+    },
+    {
+      "route": "/work/hsbc",
+      "width": 1280,
+      "height": 800,
+      "theme": "light",
+      "selector": "#main",
+      "beforeGeometry": {
+        "scroll": 0,
+        "height": 5025,
+        "footerHeight": 104,
+        "motionHidden": true,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 4921.296875,
+          "top": 0,
+          "right": 1280,
+          "bottom": 4921.296875,
+          "left": 0
+        },
+        "composite": "native"
+      },
+      "afterGeometry": {
+        "scroll": 0,
+        "height": 5025,
+        "footerHeight": 104,
+        "motionHidden": true,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 4921.296875,
+          "top": 0,
+          "right": 1280,
+          "bottom": 4921.296875,
+          "left": 0
+        },
+        "composite": "raster"
+      },
+      "composite": "raster",
+      "meanAbsolute": 2.64,
+      "exactPercent": 29.06,
+      "over12Percent": 2.43,
+      "max": 46
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "selector": "#main",
+      "beforeGeometry": {
+        "scroll": 0,
+        "height": 8325,
+        "footerHeight": 74,
+        "motionHidden": true,
+        "rect": {
+          "x": 0,
+          "y": 62,
+          "width": 390,
+          "height": 8189.25,
+          "top": 62,
+          "right": 390,
+          "bottom": 8251.25,
+          "left": 0
+        },
+        "composite": "native"
+      },
+      "afterGeometry": {
+        "scroll": 0,
+        "height": 8325,
+        "footerHeight": 74,
+        "motionHidden": true,
+        "rect": {
+          "x": 0,
+          "y": 62,
+          "width": 390,
+          "height": 8189.25,
+          "top": 62,
+          "right": 390,
+          "bottom": 8251.25,
+          "left": 0
+        },
+        "composite": "raster"
+      },
+      "composite": "raster",
+      "meanAbsolute": 3.13,
+      "exactPercent": 11.88,
+      "over12Percent": 4.08,
+      "max": 39
+    }
+  ],
+  "memory": [],
+  "interactions": [],
+  "errors": [],
+  "inventory": {
+    "before": {
+      "total": 5657653,
+      "js": 383421,
+      "assets": 266,
+      "homeHTML": 168449,
+      "homeHTMLGzip": 35578
+    },
+    "after": {
+      "total": 5218026,
+      "js": 140265,
+      "assets": 256,
+      "homeHTML": 168152,
+      "homeHTMLGzip": 35066
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "removed": [
+    "augmentAILogo.Dn-bbxPZ.webp",
+    "BMSlogo.BsNd04YZ.webp",
+    "client.FVv06Hs5.js",
+    "coforgeLogo.ICqckB3T.webp",
+    "gidaLogo.BmcemewP.webp",
+    "GuinnessLogo.CKZKfDzH.webp",
+    "HDFClogo.lV9BClrS.webp",
+    "HSBCLogo.HiexawOl.webp",
+    "KaggleLogo.QNmYYath.webp",
+    "metrics.Ci3ILu9u.js",
+    "prismforceLogo.DHMDLWvW.webp"
+  ],
+  "bytes": 450655,
+  "reachable": 48,
+  "entries": [
+    {
+      "name": "augmentAILogo.Dn-bbxPZ.webp",
+      "bytes": 4770
+    },
+    {
+      "name": "BMSlogo.BsNd04YZ.webp",
+      "bytes": 19068
+    },
+    {
+      "name": "client.FVv06Hs5.js",
+      "bytes": 220749
+    },
+    {
+      "name": "coforgeLogo.ICqckB3T.webp",
+      "bytes": 49138
+    },
+    {
+      "name": "gidaLogo.BmcemewP.webp",
+      "bytes": 14250
+    },
+    {
+      "name": "GuinnessLogo.CKZKfDzH.webp",
+      "bytes": 50890
+    },
+    {
+      "name": "HDFClogo.lV9BClrS.webp",
+      "bytes": 24326
+    },
+    {
+      "name": "HSBCLogo.HiexawOl.webp",
+      "bytes": 11368
+    },
+    {
+      "name": "KaggleLogo.QNmYYath.webp",
+      "bytes": 7654
+    },
+    {
+      "name": "metrics.Ci3ILu9u.js",
+      "bytes": 33512
+    },
+    {
+      "name": "prismforceLogo.DHMDLWvW.webp",
+      "bytes": 14930
+    }
+  ]
+}

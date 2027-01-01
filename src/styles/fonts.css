@@ -1,4 +1,7 @@
-/* Playfair Display - normal 800, italic 300 */
+/* Share the active local faces instead of shipping a second DM Mono URL. */
+@import "./portfolio-fonts.css";
+
+/* Playfair Display - legacy 800 and 400 italic */
 @import "@fontsource/playfair-display/800.css";
 @import "@fontsource/playfair-display/400-italic.css";
 
@@ -7,5 +10,3 @@
 @import "@fontsource/dm-sans/500.css";
 @import "@fontsource/dm-sans/600.css";
 
-/* DM Mono - 400 */
-@import "@fontsource/dm-mono/400.css";

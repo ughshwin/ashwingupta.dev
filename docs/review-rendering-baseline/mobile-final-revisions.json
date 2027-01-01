@@ -1,0 +1,35 @@
+{
+  "files": {
+    "src/styles/instruments.css": {
+      "previous": "769d70c144e9b3ba7dd3b108079fb76b25fcf8e3d20d270fd44fd85b05dc57b6",
+      "approved": "9b1ea508ec7ca5473bd43dfa78351b950c07208e0f7822a96bcabacbad155fdd",
+      "reason": "Phone composition, fluid hero balance, touch control targets, reader rhythm, comparison tables and phase disclosures; desktop geometry retained."
+    },
+    "src/lib/instruments/site.js": {
+      "previous": "2fd06364f8e48ad0770dfceaf3b6982406d3499c37dc4311b5da0e719f06906f",
+      "approved": "6a375e80067a10fcea83d464c230b09285c4a5153cecdf4bba0e43d399743c8b",
+      "reason": "Focus the paper reading landmark on entry, retaining keyboard navigation and modal return."
+    },
+    "src/lib/instruments/workbench.js": {
+      "previous": "c2f6db5689155e4c7a6ed7e29de433f889ef377009c02f1a351c7d450bce5e0d",
+      "approved": "027dd33d380e15799cdf8922a7215001862c33e86ee55f3f7a11c9e42fdaedf7",
+      "reason": "Invalidate the backing store for canvas height and enlargement-mode transitions."
+    },
+    "src/lib/instruments/workbench-render.js": {
+      "previous": "3711cdc0c73c8d88bc9329cf46beb04fe2922dfe377fcab5763d579519eca502",
+      "approved": "e89c3791da11cf5b80fdd97d0e429a51b6b83e26f23ca9e0146d8ebdc71908c0",
+      "reason": "Choose a compact inline phone scene and retain the full-width enlargement scene."
+    },
+    "src/lib/instruments/viewer.js": {
+      "previous": "37955137837bdb036ed9bbe7c9f67b712d4c2fd760e1c57d1897227b2f5ad40a",
+      "approved": "d214d2c23a9ec39e2953494fc17f308a9a28617da137a3824c33997732b8e3dd",
+      "reason": "Use available width for the compact assembled mobile group preview."
+    }
+  },
+  "additionalFiles": {
+    "src/lib/instruments/workbench-compact.js": {
+      "approved": "1c80c3edfff8680a216ee1fb5a030088338171ca21e9a39bec3c1232c8f41185",
+      "reason": "Fourteen state-aware portrait illustrations using the preserved case-study state and evidence contract; full-size wide inspection remains available."
+    }
+  }
+}

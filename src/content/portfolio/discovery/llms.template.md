@@ -7,8 +7,9 @@ This portfolio describes production AI systems, inference routing, concurrency a
 ## Profile
 - [{{profile.name}}]({{profile.siteUrl}}): Authoritative profile, experience, impact, and contact information. Section URLs such as /about and /projects are entry points into this same document.
 
-## Work
+## Projects
 - [{{projects.process-dashboard.displayName}}]({{origin}}{{projects.process-dashboard.href}}): Team-standard process workspace with single-command onboarding and all eight artefact phases.
+- [{{projects.process-execution.displayName}}]({{origin}}{{projects.process-execution.href}}): Internal replay reliability and performance engineering, validated on 547 cases. Distinguishes summed case time from elapsed time and worker capacity.
 - [{{projects.hsbc-voice.title}}]({{origin}}{{projects.hsbc-voice.href}}): Voice infrastructure, concurrency, observability, and cost engineering.
 - [{{projects.pageindexollama.shortName}}]({{origin}}{{projects.pageindexollama.href}}): Local-first tree-based retrieval and provider abstraction.
 - [{{projects.ashwingupta-dev.shortName}}]({{origin}}{{projects.ashwingupta-dev.href}}): Interface architecture and performance engineering for the original animated portfolio.
@@ -24,10 +25,8 @@ This portfolio describes production AI systems, inference routing, concurrency a
 - [{{projects.physclip.displayName}}]({{origin}}{{projects.physclip.href}}): Contrastive physics regime classification.
 
 ## Writing
-- [Articles]({{profile.siteUrl}}articles): Authored essays.
-- [What It Takes to Leave a System Alone]({{profile.siteUrl}}articles/what-it-takes-to-leave-a-system-alone): Shared state, audit convergence, and the recurring engineering cost of autonomous systems; why development of SyDaG stopped before an end-to-end proof of concept.
-- [The Space Between Stars]({{profile.siteUrl}}articles/the-space-between-stars): Design and the portfolio's visual language.
-- [The Layer Nobody Talks About]({{profile.siteUrl}}articles/the-layer-nobody-talks-about): Business strategy and infrastructure layers.
+- [Writing]({{profile.siteUrl}}articles): Authored essays.
+<!-- generated-article-links -->
 
 ## External profiles
 - [GitHub]({{profile.socials.github}})

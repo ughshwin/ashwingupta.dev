@@ -1,0 +1,6282 @@
+{
+  "checks": 48,
+  "records": [
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "light",
+      "tab": "before",
+      "index": 0,
+      "initial": {
+        "id": "hsbc-diagram-1",
+        "viewBox": "-8 -8 1159.5625 1157.875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Before",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-1",
+        "viewBox": "-8 -8 1159.5625 1157.875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          32,
+          1510,
+          1182
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          1506,
+          1123
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) -126.6px, rgba(0, 0, 0, 0.016) -107.4px, rgba(0, 0, 0, 0.106) -88.2px, rgba(0, 0, 0, 0.275) -69px, rgba(0, 0, 0, 0.5) -49.8px, rgba(0, 0, 0, 0.725) -30.6px, rgba(0, 0, 0, 0.894) -11.4px, rgba(0, 0, 0, 0.984) 7.8px, rgb(0, 0, 0) 27px, rgb(0, 0, 0) 1219px, rgba(0, 0, 0, 0.984) 1238.2px, rgba(0, 0, 0, 0.894) 1257.4px, rgba(0, 0, 0, 0.725) 1276.6px, rgba(0, 0, 0, 0.5) 1295.8px, rgba(0, 0, 0, 0.275) 1315px, rgba(0, 0, 0, 0.106) 1334.2px, rgba(0, 0, 0, 0.016) 1353.4px, rgba(0, 0, 0, 0) 1372.6px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 0,
+          "width": 1827.1875,
+          "height": 1246,
+          "top": 0,
+          "right": 1937.578125,
+          "bottom": 1246,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9256198347107438,
+        1,
+        0.9338842975206612
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "light",
+      "tab": "before",
+      "index": 1,
+      "initial": {
+        "id": "hsbc-diagram-2",
+        "viewBox": "-7.5 -8 1237.59375 326.78125",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-2",
+        "viewBox": "-7.5 -8 1237.59375 326.78125",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          378.21875,
+          1510,
+          489.5625
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          431,
+          431
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 653.163px, rgba(0, 0, 0, 0.984) 672.363px, rgba(0, 0, 0, 0.894) 691.563px, rgba(0, 0, 0, 0.725) 710.762px, rgba(0, 0, 0, 0.5) 729.963px, rgba(0, 0, 0, 0.275) 749.163px, rgba(0, 0, 0, 0.106) 768.363px, rgba(0, 0, 0, 0.016) 787.562px, rgba(0, 0, 0, 0) 806.762px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 219.609375,
+          "width": 1827.1875,
+          "height": 806.75,
+          "top": 219.609375,
+          "right": 1937.578125,
+          "bottom": 1026.359375,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9256198347107438,
+        1,
+        0.9338842975206612
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "light",
+      "tab": "before",
+      "index": 2,
+      "initial": {
+        "id": "hsbc-diagram-3",
+        "viewBox": "-50 -10 1447 923",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-3",
+        "viewBox": "-50 -10 1447 923",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          104.578125,
+          1510,
+          1036.84375
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          978,
+          978
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) -54.022px, rgba(0, 0, 0, 0.016) -34.822px, rgba(0, 0, 0, 0.106) -15.622px, rgba(0, 0, 0, 0.275) 3.578px, rgba(0, 0, 0, 0.5) 22.778px, rgba(0, 0, 0, 0.725) 41.978px, rgba(0, 0, 0, 0.894) 61.178px, rgba(0, 0, 0, 0.984) 80.378px, rgb(0, 0, 0) 99.578px, rgb(0, 0, 0) 1146.42px, rgba(0, 0, 0, 0.984) 1165.62px, rgba(0, 0, 0, 0.894) 1184.82px, rgba(0, 0, 0, 0.725) 1204.02px, rgba(0, 0, 0, 0.5) 1223.22px, rgba(0, 0, 0, 0.275) 1242.42px, rgba(0, 0, 0, 0.106) 1261.62px, rgba(0, 0, 0, 0.016) 1280.82px, rgba(0, 0, 0, 0) 1300.02px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 0,
+          "width": 1827.1875,
+          "height": 1246,
+          "top": 0,
+          "right": 1937.578125,
+          "bottom": 1246,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9338842975206612,
+        1,
+        0.9338842975206612
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "light",
+      "tab": "after",
+      "index": 0,
+      "initial": {
+        "id": "hsbc-diagram-4",
+        "viewBox": "-8 -8 1497.8046875 1055.6875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "After",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-4",
+        "viewBox": "-8 -8 1497.8046875 1055.6875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          55.5625,
+          1510,
+          1134.859375
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          1076,
+          1076
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) -103.037px, rgba(0, 0, 0, 0.016) -83.837px, rgba(0, 0, 0, 0.106) -64.637px, rgba(0, 0, 0, 0.275) -45.437px, rgba(0, 0, 0, 0.5) -26.237px, rgba(0, 0, 0, 0.725) -7.037px, rgba(0, 0, 0, 0.894) 12.162px, rgba(0, 0, 0, 0.984) 31.363px, rgb(0, 0, 0) 50.563px, rgb(0, 0, 0) 1195.42px, rgba(0, 0, 0, 0.984) 1214.62px, rgba(0, 0, 0, 0.894) 1233.82px, rgba(0, 0, 0, 0.725) 1253.02px, rgba(0, 0, 0, 0.5) 1272.22px, rgba(0, 0, 0, 0.275) 1291.42px, rgba(0, 0, 0, 0.106) 1310.62px, rgba(0, 0, 0, 0.016) 1329.82px, rgba(0, 0, 0, 0) 1349.02px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 0,
+          "width": 1827.1875,
+          "height": 1246,
+          "top": 0,
+          "right": 1937.578125,
+          "bottom": 1246,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9338842975206612,
+        1,
+        0.9338842975206612
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "light",
+      "tab": "after",
+      "index": 1,
+      "initial": {
+        "id": "hsbc-diagram-5",
+        "viewBox": "-7.5 -8 1381.265625 491.15625",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-5",
+        "viewBox": "-7.5 -8 1381.265625 491.15625",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          311.21875,
+          1510,
+          623.5625
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          565,
+          565
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 787.163px, rgba(0, 0, 0, 0.984) 806.363px, rgba(0, 0, 0, 0.894) 825.563px, rgba(0, 0, 0, 0.725) 844.762px, rgba(0, 0, 0, 0.5) 863.963px, rgba(0, 0, 0, 0.275) 883.163px, rgba(0, 0, 0, 0.106) 902.362px, rgba(0, 0, 0, 0.016) 921.562px, rgba(0, 0, 0, 0) 940.762px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 152.609375,
+          "width": 1827.1875,
+          "height": 940.75,
+          "top": 152.609375,
+          "right": 1937.578125,
+          "bottom": 1093.359375,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9338842975206612,
+        1,
+        0.9338842975206612
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "light",
+      "tab": "after",
+      "index": 2,
+      "initial": {
+        "id": "hsbc-diagram-6",
+        "viewBox": "-8 -8 502.9140625 582.71875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-6",
+        "viewBox": "-8 -8 502.9140625 582.71875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          178.171875,
+          1510,
+          889.65625
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          831,
+          831
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1053.26px, rgba(0, 0, 0, 0.984) 1072.46px, rgba(0, 0, 0, 0.894) 1091.66px, rgba(0, 0, 0, 0.725) 1110.86px, rgba(0, 0, 0, 0.5) 1130.06px, rgba(0, 0, 0, 0.275) 1149.26px, rgba(0, 0, 0, 0.106) 1168.46px, rgba(0, 0, 0, 0.016) 1187.66px, rgba(0, 0, 0, 0) 1206.86px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 19.5625,
+          "width": 1827.1875,
+          "height": 1206.84375,
+          "top": 19.5625,
+          "right": 1937.578125,
+          "bottom": 1226.40625,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9338842975206612,
+        1,
+        0.9338842975206612
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "light",
+      "tab": "after",
+      "index": 3,
+      "initial": {
+        "id": "hsbc-diagram-7",
+        "viewBox": "-7.5 -8 394.421875 1744.28125",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-7",
+        "viewBox": "-7.5 -8 394.421875 1744.28125",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          32,
+          1510,
+          1182
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          2399,
+          1123
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) -126.6px, rgba(0, 0, 0, 0.016) -107.4px, rgba(0, 0, 0, 0.106) -88.2px, rgba(0, 0, 0, 0.275) -69px, rgba(0, 0, 0, 0.5) -49.8px, rgba(0, 0, 0, 0.725) -30.6px, rgba(0, 0, 0, 0.894) -11.4px, rgba(0, 0, 0, 0.984) 7.8px, rgb(0, 0, 0) 27px, rgb(0, 0, 0) 1219px, rgba(0, 0, 0, 0.984) 1238.2px, rgba(0, 0, 0, 0.894) 1257.4px, rgba(0, 0, 0, 0.725) 1276.6px, rgba(0, 0, 0, 0.5) 1295.8px, rgba(0, 0, 0, 0.275) 1315px, rgba(0, 0, 0, 0.106) 1334.2px, rgba(0, 0, 0, 0.016) 1353.4px, rgba(0, 0, 0, 0) 1372.6px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 0,
+          "width": 1827.1875,
+          "height": 1246,
+          "top": 0,
+          "right": 1937.578125,
+          "bottom": 1246,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9338842975206612,
+        1,
+        0.9338842975206612
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "light",
+      "tab": "after",
+      "index": 4,
+      "initial": {
+        "id": "hsbc-diagram-8",
+        "viewBox": "-115 -10 1672 1076",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-8",
+        "viewBox": "-115 -10 1672 1076",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          100.421875,
+          1510,
+          1045.140625
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          986,
+          986
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) -58.178px, rgba(0, 0, 0, 0.016) -38.978px, rgba(0, 0, 0, 0.106) -19.778px, rgba(0, 0, 0, 0.275) -0.578px, rgba(0, 0, 0, 0.5) 18.622px, rgba(0, 0, 0, 0.725) 37.822px, rgba(0, 0, 0, 0.894) 57.022px, rgba(0, 0, 0, 0.984) 76.222px, rgb(0, 0, 0) 95.422px, rgb(0, 0, 0) 1150.56px, rgba(0, 0, 0, 0.984) 1169.76px, rgba(0, 0, 0, 0.894) 1188.96px, rgba(0, 0, 0, 0.725) 1208.16px, rgba(0, 0, 0, 0.5) 1227.36px, rgba(0, 0, 0, 0.275) 1246.56px, rgba(0, 0, 0, 0.106) 1265.76px, rgba(0, 0, 0, 0.016) 1284.96px, rgba(0, 0, 0, 0) 1304.16px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 0,
+          "width": 1827.1875,
+          "height": 1246,
+          "top": 0,
+          "right": 1937.578125,
+          "bottom": 1246,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9338842975206612,
+        1,
+        0.9338842975206612
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "dark",
+      "tab": "before",
+      "index": 0,
+      "initial": {
+        "id": "hsbc-diagram-1",
+        "viewBox": "-8 -8 1159.5625 1157.875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Before",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-1",
+        "viewBox": "-8 -8 1159.5625 1157.875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          32,
+          1510,
+          1182
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          1506,
+          1123
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) -126.6px, rgba(0, 0, 0, 0.016) -107.4px, rgba(0, 0, 0, 0.106) -88.2px, rgba(0, 0, 0, 0.275) -69px, rgba(0, 0, 0, 0.5) -49.8px, rgba(0, 0, 0, 0.725) -30.6px, rgba(0, 0, 0, 0.894) -11.4px, rgba(0, 0, 0, 0.984) 7.8px, rgb(0, 0, 0) 27px, rgb(0, 0, 0) 1219px, rgba(0, 0, 0, 0.984) 1238.2px, rgba(0, 0, 0, 0.894) 1257.4px, rgba(0, 0, 0, 0.725) 1276.6px, rgba(0, 0, 0, 0.5) 1295.8px, rgba(0, 0, 0, 0.275) 1315px, rgba(0, 0, 0, 0.106) 1334.2px, rgba(0, 0, 0, 0.016) 1353.4px, rgba(0, 0, 0, 0) 1372.6px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 0,
+          "width": 1827.1875,
+          "height": 1246,
+          "top": 0,
+          "right": 1937.578125,
+          "bottom": 1246,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9504132231404959,
+        1,
+        0.9586776859504132
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "dark",
+      "tab": "before",
+      "index": 1,
+      "initial": {
+        "id": "hsbc-diagram-2",
+        "viewBox": "-7.5 -8 1237.59375 326.78125",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-2",
+        "viewBox": "-7.5 -8 1237.59375 326.78125",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          378.21875,
+          1510,
+          489.5625
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          431,
+          431
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 653.163px, rgba(0, 0, 0, 0.984) 672.363px, rgba(0, 0, 0, 0.894) 691.563px, rgba(0, 0, 0, 0.725) 710.762px, rgba(0, 0, 0, 0.5) 729.963px, rgba(0, 0, 0, 0.275) 749.163px, rgba(0, 0, 0, 0.106) 768.363px, rgba(0, 0, 0, 0.016) 787.562px, rgba(0, 0, 0, 0) 806.762px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 219.609375,
+          "width": 1827.1875,
+          "height": 806.75,
+          "top": 219.609375,
+          "right": 1937.578125,
+          "bottom": 1026.359375,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9504132231404959,
+        1,
+        0.9586776859504132
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "dark",
+      "tab": "before",
+      "index": 2,
+      "initial": {
+        "id": "hsbc-diagram-3",
+        "viewBox": "-50 -10 1447 923",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-3",
+        "viewBox": "-50 -10 1447 923",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          104.578125,
+          1510,
+          1036.84375
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          978,
+          978
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) -54.022px, rgba(0, 0, 0, 0.016) -34.822px, rgba(0, 0, 0, 0.106) -15.622px, rgba(0, 0, 0, 0.275) 3.578px, rgba(0, 0, 0, 0.5) 22.778px, rgba(0, 0, 0, 0.725) 41.978px, rgba(0, 0, 0, 0.894) 61.178px, rgba(0, 0, 0, 0.984) 80.378px, rgb(0, 0, 0) 99.578px, rgb(0, 0, 0) 1146.42px, rgba(0, 0, 0, 0.984) 1165.62px, rgba(0, 0, 0, 0.894) 1184.82px, rgba(0, 0, 0, 0.725) 1204.02px, rgba(0, 0, 0, 0.5) 1223.22px, rgba(0, 0, 0, 0.275) 1242.42px, rgba(0, 0, 0, 0.106) 1261.62px, rgba(0, 0, 0, 0.016) 1280.82px, rgba(0, 0, 0, 0) 1300.02px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 0,
+          "width": 1827.1875,
+          "height": 1246,
+          "top": 0,
+          "right": 1937.578125,
+          "bottom": 1246,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9504132231404959,
+        1,
+        0.9338842975206612
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "dark",
+      "tab": "after",
+      "index": 0,
+      "initial": {
+        "id": "hsbc-diagram-4",
+        "viewBox": "-8 -8 1497.8046875 1055.6875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "After",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-4",
+        "viewBox": "-8 -8 1497.8046875 1055.6875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          55.5625,
+          1510,
+          1134.859375
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          1076,
+          1076
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) -103.037px, rgba(0, 0, 0, 0.016) -83.837px, rgba(0, 0, 0, 0.106) -64.637px, rgba(0, 0, 0, 0.275) -45.437px, rgba(0, 0, 0, 0.5) -26.237px, rgba(0, 0, 0, 0.725) -7.037px, rgba(0, 0, 0, 0.894) 12.162px, rgba(0, 0, 0, 0.984) 31.363px, rgb(0, 0, 0) 50.563px, rgb(0, 0, 0) 1195.42px, rgba(0, 0, 0, 0.984) 1214.62px, rgba(0, 0, 0, 0.894) 1233.82px, rgba(0, 0, 0, 0.725) 1253.02px, rgba(0, 0, 0, 0.5) 1272.22px, rgba(0, 0, 0, 0.275) 1291.42px, rgba(0, 0, 0, 0.106) 1310.62px, rgba(0, 0, 0, 0.016) 1329.82px, rgba(0, 0, 0, 0) 1349.02px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 0,
+          "width": 1827.1875,
+          "height": 1246,
+          "top": 0,
+          "right": 1937.578125,
+          "bottom": 1246,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9504132231404959,
+        1,
+        0.9338842975206612
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "dark",
+      "tab": "after",
+      "index": 1,
+      "initial": {
+        "id": "hsbc-diagram-5",
+        "viewBox": "-7.5 -8 1381.265625 491.15625",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-5",
+        "viewBox": "-7.5 -8 1381.265625 491.15625",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          311.21875,
+          1510,
+          623.5625
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          565,
+          565
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 787.163px, rgba(0, 0, 0, 0.984) 806.363px, rgba(0, 0, 0, 0.894) 825.563px, rgba(0, 0, 0, 0.725) 844.762px, rgba(0, 0, 0, 0.5) 863.963px, rgba(0, 0, 0, 0.275) 883.163px, rgba(0, 0, 0, 0.106) 902.362px, rgba(0, 0, 0, 0.016) 921.562px, rgba(0, 0, 0, 0) 940.762px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 152.609375,
+          "width": 1827.1875,
+          "height": 940.75,
+          "top": 152.609375,
+          "right": 1937.578125,
+          "bottom": 1093.359375,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9504132231404959,
+        1,
+        0.9338842975206612
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "dark",
+      "tab": "after",
+      "index": 2,
+      "initial": {
+        "id": "hsbc-diagram-6",
+        "viewBox": "-8 -8 502.9140625 582.71875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-6",
+        "viewBox": "-8 -8 502.9140625 582.71875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          178.171875,
+          1510,
+          889.65625
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          831,
+          831
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1053.26px, rgba(0, 0, 0, 0.984) 1072.46px, rgba(0, 0, 0, 0.894) 1091.66px, rgba(0, 0, 0, 0.725) 1110.86px, rgba(0, 0, 0, 0.5) 1130.06px, rgba(0, 0, 0, 0.275) 1149.26px, rgba(0, 0, 0, 0.106) 1168.46px, rgba(0, 0, 0, 0.016) 1187.66px, rgba(0, 0, 0, 0) 1206.86px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 19.5625,
+          "width": 1827.1875,
+          "height": 1206.84375,
+          "top": 19.5625,
+          "right": 1937.578125,
+          "bottom": 1226.40625,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9504132231404959,
+        1,
+        0.9338842975206612
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "dark",
+      "tab": "after",
+      "index": 3,
+      "initial": {
+        "id": "hsbc-diagram-7",
+        "viewBox": "-7.5 -8 394.421875 1744.28125",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-7",
+        "viewBox": "-7.5 -8 394.421875 1744.28125",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          32,
+          1510,
+          1182
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          2399,
+          1123
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) -126.6px, rgba(0, 0, 0, 0.016) -107.4px, rgba(0, 0, 0, 0.106) -88.2px, rgba(0, 0, 0, 0.275) -69px, rgba(0, 0, 0, 0.5) -49.8px, rgba(0, 0, 0, 0.725) -30.6px, rgba(0, 0, 0, 0.894) -11.4px, rgba(0, 0, 0, 0.984) 7.8px, rgb(0, 0, 0) 27px, rgb(0, 0, 0) 1219px, rgba(0, 0, 0, 0.984) 1238.2px, rgba(0, 0, 0, 0.894) 1257.4px, rgba(0, 0, 0, 0.725) 1276.6px, rgba(0, 0, 0, 0.5) 1295.8px, rgba(0, 0, 0, 0.275) 1315px, rgba(0, 0, 0, 0.106) 1334.2px, rgba(0, 0, 0, 0.016) 1353.4px, rgba(0, 0, 0, 0) 1372.6px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 0,
+          "width": 1827.1875,
+          "height": 1246,
+          "top": 0,
+          "right": 1937.578125,
+          "bottom": 1246,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9504132231404959,
+        1,
+        0.9338842975206612
+      ]
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "dark",
+      "tab": "after",
+      "index": 4,
+      "initial": {
+        "id": "hsbc-diagram-8",
+        "viewBox": "-115 -10 1672 1076",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-8",
+        "viewBox": "-115 -10 1672 1076",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          269,
+          100.421875,
+          1510,
+          1045.140625
+        ],
+        "viewport": [
+          2048,
+          1246
+        ],
+        "scroll": [
+          1508,
+          1508,
+          986,
+          986
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 19.2px, rgba(0, 0, 0, 0.106) 38.4px, rgba(0, 0, 0, 0.275) 57.6px, rgba(0, 0, 0, 0.5) 76.8px, rgba(0, 0, 0, 0.725) 96px, rgba(0, 0, 0, 0.894) 115.2px, rgba(0, 0, 0, 0.984) 134.4px, rgb(0, 0, 0) 153.6px, rgb(0, 0, 0) 1673.6px, rgba(0, 0, 0, 0.984) 1692.8px, rgba(0, 0, 0, 0.894) 1712px, rgba(0, 0, 0, 0.725) 1731.2px, rgba(0, 0, 0, 0.5) 1750.4px, rgba(0, 0, 0, 0.275) 1769.6px, rgba(0, 0, 0, 0.106) 1788.8px, rgba(0, 0, 0, 0.016) 1808px, rgba(0, 0, 0, 0) 1827.2px), linear-gradient(rgba(0, 0, 0, 0) -58.178px, rgba(0, 0, 0, 0.016) -38.978px, rgba(0, 0, 0, 0.106) -19.778px, rgba(0, 0, 0, 0.275) -0.578px, rgba(0, 0, 0, 0.5) 18.622px, rgba(0, 0, 0, 0.725) 37.822px, rgba(0, 0, 0, 0.894) 57.022px, rgba(0, 0, 0, 0.984) 76.222px, rgb(0, 0, 0) 95.422px, rgb(0, 0, 0) 1150.56px, rgba(0, 0, 0, 0.984) 1169.76px, rgba(0, 0, 0, 0.894) 1188.96px, rgba(0, 0, 0, 0.725) 1208.16px, rgba(0, 0, 0, 0.5) 1227.36px, rgba(0, 0, 0, 0.275) 1246.56px, rgba(0, 0, 0, 0.106) 1265.76px, rgba(0, 0, 0, 0.016) 1284.96px, rgba(0, 0, 0, 0) 1304.16px)",
+        "feather": 153.6,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 110.390625,
+          "y": 0,
+          "width": 1827.1875,
+          "height": 1246,
+          "top": 0,
+          "right": 1937.578125,
+          "bottom": 1246,
+          "left": 110.390625
+        }
+      },
+      "paletteMatches": [
+        0.9504132231404959,
+        1,
+        0.9338842975206612
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "light",
+      "tab": "before",
+      "index": 0,
+      "initial": {
+        "id": "hsbc-diagram-1",
+        "viewBox": "-8 -8 1159.5625 1157.875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Before",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-1",
+        "viewBox": "-8 -8 1159.5625 1157.875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          25.59375,
+          1228.796875,
+          768.796875
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          1225,
+          710
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 799.391px, rgba(0, 0, 0, 0.984) 811.391px, rgba(0, 0, 0, 0.894) 823.391px, rgba(0, 0, 0, 0.725) 835.391px, rgba(0, 0, 0, 0.5) 847.391px, rgba(0, 0, 0, 0.275) 859.391px, rgba(0, 0, 0, 0.106) 871.391px, rgba(0, 0, 0, 0.016) 883.391px, rgba(0, 0, 0, 0) 895.391px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 820,
+          "top": 0,
+          "right": 1280,
+          "bottom": 820,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8947368421052632,
+        1,
+        0.9210526315789473
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "light",
+      "tab": "before",
+      "index": 1,
+      "initial": {
+        "id": "hsbc-diagram-2",
+        "viewBox": "-7.5 -8 1237.59375 326.78125",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-2",
+        "viewBox": "-7.5 -8 1237.59375 326.78125",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          200.078125,
+          1228.796875,
+          419.84375
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          361,
+          361
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 12px, rgba(0, 0, 0, 0.106) 24px, rgba(0, 0, 0, 0.275) 36px, rgba(0, 0, 0, 0.5) 48px, rgba(0, 0, 0, 0.725) 60px, rgba(0, 0, 0, 0.894) 72px, rgba(0, 0, 0, 0.984) 84px, rgb(0, 0, 0) 96px, rgb(0, 0, 0) 525.844px, rgba(0, 0, 0, 0.984) 537.844px, rgba(0, 0, 0, 0.894) 549.844px, rgba(0, 0, 0, 0.725) 561.844px, rgba(0, 0, 0, 0.5) 573.844px, rgba(0, 0, 0, 0.275) 585.844px, rgba(0, 0, 0, 0.106) 597.844px, rgba(0, 0, 0, 0.016) 609.844px, rgba(0, 0, 0, 0) 621.844px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 99.078125,
+          "width": 1280,
+          "height": 621.84375,
+          "top": 99.078125,
+          "right": 1280,
+          "bottom": 720.921875,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8947368421052632,
+        1,
+        0.9210526315789473
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "light",
+      "tab": "before",
+      "index": 2,
+      "initial": {
+        "id": "hsbc-diagram-3",
+        "viewBox": "-50 -10 1447 923",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-3",
+        "viewBox": "-50 -10 1447 923",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          25.59375,
+          1228.796875,
+          768.796875
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          809,
+          710
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 799.391px, rgba(0, 0, 0, 0.984) 811.391px, rgba(0, 0, 0, 0.894) 823.391px, rgba(0, 0, 0, 0.725) 835.391px, rgba(0, 0, 0, 0.5) 847.391px, rgba(0, 0, 0, 0.275) 859.391px, rgba(0, 0, 0, 0.106) 871.391px, rgba(0, 0, 0, 0.016) 883.391px, rgba(0, 0, 0, 0) 895.391px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 820,
+          "top": 0,
+          "right": 1280,
+          "bottom": 820,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8947368421052632,
+        1,
+        0.9078947368421053
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "light",
+      "tab": "after",
+      "index": 0,
+      "initial": {
+        "id": "hsbc-diagram-4",
+        "viewBox": "-8 -8 1497.8046875 1055.6875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "After",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-4",
+        "viewBox": "-8 -8 1497.8046875 1055.6875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          25.59375,
+          1228.796875,
+          768.796875
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          890,
+          710
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 799.391px, rgba(0, 0, 0, 0.984) 811.391px, rgba(0, 0, 0, 0.894) 823.391px, rgba(0, 0, 0, 0.725) 835.391px, rgba(0, 0, 0, 0.5) 847.391px, rgba(0, 0, 0, 0.275) 859.391px, rgba(0, 0, 0, 0.106) 871.391px, rgba(0, 0, 0, 0.016) 883.391px, rgba(0, 0, 0, 0) 895.391px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 820,
+          "top": 0,
+          "right": 1280,
+          "bottom": 820,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8947368421052632,
+        1,
+        0.9078947368421053
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "light",
+      "tab": "after",
+      "index": 1,
+      "initial": {
+        "id": "hsbc-diagram-5",
+        "viewBox": "-7.5 -8 1381.265625 491.15625",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-5",
+        "viewBox": "-7.5 -8 1381.265625 491.15625",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          145.15625,
+          1228.796875,
+          529.6875
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          471,
+          471
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 12px, rgba(0, 0, 0, 0.106) 24px, rgba(0, 0, 0, 0.275) 36px, rgba(0, 0, 0, 0.5) 48px, rgba(0, 0, 0, 0.725) 60px, rgba(0, 0, 0, 0.894) 72px, rgba(0, 0, 0, 0.984) 84px, rgb(0, 0, 0) 96px, rgb(0, 0, 0) 635.688px, rgba(0, 0, 0, 0.984) 647.688px, rgba(0, 0, 0, 0.894) 659.688px, rgba(0, 0, 0, 0.725) 671.688px, rgba(0, 0, 0, 0.5) 683.688px, rgba(0, 0, 0, 0.275) 695.688px, rgba(0, 0, 0, 0.106) 707.688px, rgba(0, 0, 0, 0.016) 719.688px, rgba(0, 0, 0, 0) 731.688px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 44.15625,
+          "width": 1280,
+          "height": 731.6875,
+          "top": 44.15625,
+          "right": 1280,
+          "bottom": 775.84375,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8947368421052632,
+        1,
+        0.9078947368421053
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "light",
+      "tab": "after",
+      "index": 2,
+      "initial": {
+        "id": "hsbc-diagram-6",
+        "viewBox": "-8 -8 502.9140625 582.71875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-6",
+        "viewBox": "-8 -8 502.9140625 582.71875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          25.59375,
+          1228.796875,
+          768.796875
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          831,
+          710
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 799.391px, rgba(0, 0, 0, 0.984) 811.391px, rgba(0, 0, 0, 0.894) 823.391px, rgba(0, 0, 0, 0.725) 835.391px, rgba(0, 0, 0, 0.5) 847.391px, rgba(0, 0, 0, 0.275) 859.391px, rgba(0, 0, 0, 0.106) 871.391px, rgba(0, 0, 0, 0.016) 883.391px, rgba(0, 0, 0, 0) 895.391px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 820,
+          "top": 0,
+          "right": 1280,
+          "bottom": 820,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8947368421052632,
+        1,
+        0.9078947368421053
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "light",
+      "tab": "after",
+      "index": 3,
+      "initial": {
+        "id": "hsbc-diagram-7",
+        "viewBox": "-7.5 -8 394.421875 1744.28125",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-7",
+        "viewBox": "-7.5 -8 394.421875 1744.28125",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          25.59375,
+          1228.796875,
+          768.796875
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          2399,
+          710
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 799.391px, rgba(0, 0, 0, 0.984) 811.391px, rgba(0, 0, 0, 0.894) 823.391px, rgba(0, 0, 0, 0.725) 835.391px, rgba(0, 0, 0, 0.5) 847.391px, rgba(0, 0, 0, 0.275) 859.391px, rgba(0, 0, 0, 0.106) 871.391px, rgba(0, 0, 0, 0.016) 883.391px, rgba(0, 0, 0, 0) 895.391px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 820,
+          "top": 0,
+          "right": 1280,
+          "bottom": 820,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8947368421052632,
+        1,
+        0.9078947368421053
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "light",
+      "tab": "after",
+      "index": 4,
+      "initial": {
+        "id": "hsbc-diagram-8",
+        "viewBox": "-115 -10 1672 1076",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-8",
+        "viewBox": "-115 -10 1672 1076",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          25.59375,
+          1228.796875,
+          768.796875
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          816,
+          710
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 799.391px, rgba(0, 0, 0, 0.984) 811.391px, rgba(0, 0, 0, 0.894) 823.391px, rgba(0, 0, 0, 0.725) 835.391px, rgba(0, 0, 0, 0.5) 847.391px, rgba(0, 0, 0, 0.275) 859.391px, rgba(0, 0, 0, 0.106) 871.391px, rgba(0, 0, 0, 0.016) 883.391px, rgba(0, 0, 0, 0) 895.391px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 820,
+          "top": 0,
+          "right": 1280,
+          "bottom": 820,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8947368421052632,
+        1,
+        0.9078947368421053
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "dark",
+      "tab": "before",
+      "index": 0,
+      "initial": {
+        "id": "hsbc-diagram-1",
+        "viewBox": "-8 -8 1159.5625 1157.875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Before",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-1",
+        "viewBox": "-8 -8 1159.5625 1157.875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          25.59375,
+          1228.796875,
+          768.796875
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          1225,
+          710
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 799.391px, rgba(0, 0, 0, 0.984) 811.391px, rgba(0, 0, 0, 0.894) 823.391px, rgba(0, 0, 0, 0.725) 835.391px, rgba(0, 0, 0, 0.5) 847.391px, rgba(0, 0, 0, 0.275) 859.391px, rgba(0, 0, 0, 0.106) 871.391px, rgba(0, 0, 0, 0.016) 883.391px, rgba(0, 0, 0, 0) 895.391px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 820,
+          "top": 0,
+          "right": 1280,
+          "bottom": 820,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.9605263157894737,
+        1,
+        0.9605263157894737
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "dark",
+      "tab": "before",
+      "index": 1,
+      "initial": {
+        "id": "hsbc-diagram-2",
+        "viewBox": "-7.5 -8 1237.59375 326.78125",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-2",
+        "viewBox": "-7.5 -8 1237.59375 326.78125",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          200.078125,
+          1228.796875,
+          419.84375
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          361,
+          361
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 12px, rgba(0, 0, 0, 0.106) 24px, rgba(0, 0, 0, 0.275) 36px, rgba(0, 0, 0, 0.5) 48px, rgba(0, 0, 0, 0.725) 60px, rgba(0, 0, 0, 0.894) 72px, rgba(0, 0, 0, 0.984) 84px, rgb(0, 0, 0) 96px, rgb(0, 0, 0) 525.844px, rgba(0, 0, 0, 0.984) 537.844px, rgba(0, 0, 0, 0.894) 549.844px, rgba(0, 0, 0, 0.725) 561.844px, rgba(0, 0, 0, 0.5) 573.844px, rgba(0, 0, 0, 0.275) 585.844px, rgba(0, 0, 0, 0.106) 597.844px, rgba(0, 0, 0, 0.016) 609.844px, rgba(0, 0, 0, 0) 621.844px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 99.078125,
+          "width": 1280,
+          "height": 621.84375,
+          "top": 99.078125,
+          "right": 1280,
+          "bottom": 720.921875,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.9605263157894737,
+        1,
+        0.9605263157894737
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "dark",
+      "tab": "before",
+      "index": 2,
+      "initial": {
+        "id": "hsbc-diagram-3",
+        "viewBox": "-50 -10 1447 923",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-3",
+        "viewBox": "-50 -10 1447 923",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          25.59375,
+          1228.796875,
+          768.796875
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          809,
+          710
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 799.391px, rgba(0, 0, 0, 0.984) 811.391px, rgba(0, 0, 0, 0.894) 823.391px, rgba(0, 0, 0, 0.725) 835.391px, rgba(0, 0, 0, 0.5) 847.391px, rgba(0, 0, 0, 0.275) 859.391px, rgba(0, 0, 0, 0.106) 871.391px, rgba(0, 0, 0, 0.016) 883.391px, rgba(0, 0, 0, 0) 895.391px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 820,
+          "top": 0,
+          "right": 1280,
+          "bottom": 820,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.9736842105263158,
+        1,
+        0.9342105263157895
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "dark",
+      "tab": "after",
+      "index": 0,
+      "initial": {
+        "id": "hsbc-diagram-4",
+        "viewBox": "-8 -8 1497.8046875 1055.6875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "After",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-4",
+        "viewBox": "-8 -8 1497.8046875 1055.6875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          25.59375,
+          1228.796875,
+          768.796875
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          890,
+          710
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 799.391px, rgba(0, 0, 0, 0.984) 811.391px, rgba(0, 0, 0, 0.894) 823.391px, rgba(0, 0, 0, 0.725) 835.391px, rgba(0, 0, 0, 0.5) 847.391px, rgba(0, 0, 0, 0.275) 859.391px, rgba(0, 0, 0, 0.106) 871.391px, rgba(0, 0, 0, 0.016) 883.391px, rgba(0, 0, 0, 0) 895.391px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 820,
+          "top": 0,
+          "right": 1280,
+          "bottom": 820,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.9736842105263158,
+        1,
+        0.9342105263157895
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "dark",
+      "tab": "after",
+      "index": 1,
+      "initial": {
+        "id": "hsbc-diagram-5",
+        "viewBox": "-7.5 -8 1381.265625 491.15625",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-5",
+        "viewBox": "-7.5 -8 1381.265625 491.15625",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          145.15625,
+          1228.796875,
+          529.6875
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          471,
+          471
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 12px, rgba(0, 0, 0, 0.106) 24px, rgba(0, 0, 0, 0.275) 36px, rgba(0, 0, 0, 0.5) 48px, rgba(0, 0, 0, 0.725) 60px, rgba(0, 0, 0, 0.894) 72px, rgba(0, 0, 0, 0.984) 84px, rgb(0, 0, 0) 96px, rgb(0, 0, 0) 635.688px, rgba(0, 0, 0, 0.984) 647.688px, rgba(0, 0, 0, 0.894) 659.688px, rgba(0, 0, 0, 0.725) 671.688px, rgba(0, 0, 0, 0.5) 683.688px, rgba(0, 0, 0, 0.275) 695.688px, rgba(0, 0, 0, 0.106) 707.688px, rgba(0, 0, 0, 0.016) 719.688px, rgba(0, 0, 0, 0) 731.688px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 44.15625,
+          "width": 1280,
+          "height": 731.6875,
+          "top": 44.15625,
+          "right": 1280,
+          "bottom": 775.84375,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.9736842105263158,
+        1,
+        0.9342105263157895
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "dark",
+      "tab": "after",
+      "index": 2,
+      "initial": {
+        "id": "hsbc-diagram-6",
+        "viewBox": "-8 -8 502.9140625 582.71875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-6",
+        "viewBox": "-8 -8 502.9140625 582.71875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          25.59375,
+          1228.796875,
+          768.796875
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          831,
+          710
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 799.391px, rgba(0, 0, 0, 0.984) 811.391px, rgba(0, 0, 0, 0.894) 823.391px, rgba(0, 0, 0, 0.725) 835.391px, rgba(0, 0, 0, 0.5) 847.391px, rgba(0, 0, 0, 0.275) 859.391px, rgba(0, 0, 0, 0.106) 871.391px, rgba(0, 0, 0, 0.016) 883.391px, rgba(0, 0, 0, 0) 895.391px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 820,
+          "top": 0,
+          "right": 1280,
+          "bottom": 820,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.9736842105263158,
+        1,
+        0.9342105263157895
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "dark",
+      "tab": "after",
+      "index": 3,
+      "initial": {
+        "id": "hsbc-diagram-7",
+        "viewBox": "-7.5 -8 394.421875 1744.28125",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-7",
+        "viewBox": "-7.5 -8 394.421875 1744.28125",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          25.59375,
+          1228.796875,
+          768.796875
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          2399,
+          710
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 799.391px, rgba(0, 0, 0, 0.984) 811.391px, rgba(0, 0, 0, 0.894) 823.391px, rgba(0, 0, 0, 0.725) 835.391px, rgba(0, 0, 0, 0.5) 847.391px, rgba(0, 0, 0, 0.275) 859.391px, rgba(0, 0, 0, 0.106) 871.391px, rgba(0, 0, 0, 0.016) 883.391px, rgba(0, 0, 0, 0) 895.391px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 820,
+          "top": 0,
+          "right": 1280,
+          "bottom": 820,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.9736842105263158,
+        1,
+        0.9342105263157895
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "dark",
+      "tab": "after",
+      "index": 4,
+      "initial": {
+        "id": "hsbc-diagram-8",
+        "viewBox": "-115 -10 1672 1076",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-8",
+        "viewBox": "-115 -10 1672 1076",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          25.59375,
+          25.59375,
+          1228.796875,
+          768.796875
+        ],
+        "viewport": [
+          1280,
+          820
+        ],
+        "scroll": [
+          1227,
+          1227,
+          816,
+          710
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 1259.39px, rgba(0, 0, 0, 0.984) 1271.39px, rgba(0, 0, 0, 0.894) 1283.39px, rgba(0, 0, 0, 0.725) 1295.39px, rgba(0, 0, 0, 0.5) 1307.39px, rgba(0, 0, 0, 0.275) 1319.39px, rgba(0, 0, 0, 0.106) 1331.39px, rgba(0, 0, 0, 0.016) 1343.39px, rgba(0, 0, 0, 0) 1355.39px), linear-gradient(rgba(0, 0, 0, 0) -75.406px, rgba(0, 0, 0, 0.016) -63.406px, rgba(0, 0, 0, 0.106) -51.406px, rgba(0, 0, 0, 0.275) -39.406px, rgba(0, 0, 0, 0.5) -27.406px, rgba(0, 0, 0, 0.725) -15.406px, rgba(0, 0, 0, 0.894) -3.406px, rgba(0, 0, 0, 0.984) 8.594px, rgb(0, 0, 0) 20.594px, rgb(0, 0, 0) 799.391px, rgba(0, 0, 0, 0.984) 811.391px, rgba(0, 0, 0, 0.894) 823.391px, rgba(0, 0, 0, 0.725) 835.391px, rgba(0, 0, 0, 0.5) 847.391px, rgba(0, 0, 0, 0.275) 859.391px, rgba(0, 0, 0, 0.106) 871.391px, rgba(0, 0, 0, 0.016) 883.391px, rgba(0, 0, 0, 0) 895.391px)",
+        "feather": 96,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 820,
+          "top": 0,
+          "right": 1280,
+          "bottom": 820,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.9736842105263158,
+        1,
+        0.9342105263157895
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "tab": "before",
+      "index": 0,
+      "initial": {
+        "id": "hsbc-diagram-1",
+        "viewBox": "-8 -8 1159.5625 1157.875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Before",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-1",
+        "viewBox": "-8 -8 1159.5625 1157.875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          12,
+          366,
+          820
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          1172,
+          364,
+          1182,
+          761
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 837px, rgba(0, 0, 0, 0.984) 845px, rgba(0, 0, 0, 0.894) 853px, rgba(0, 0, 0, 0.725) 861px, rgba(0, 0, 0, 0.5) 869px, rgba(0, 0, 0, 0.275) 877px, rgba(0, 0, 0, 0.106) 885px, rgba(0, 0, 0, 0.016) 893px, rgba(0, 0, 0, 0) 901px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.9130434782608695,
+        1,
+        0.9130434782608695
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "tab": "before",
+      "index": 1,
+      "initial": {
+        "id": "hsbc-diagram-2",
+        "viewBox": "-7.5 -8 1237.59375 326.78125",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-2",
+        "viewBox": "-7.5 -8 1237.59375 326.78125",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          222.078125,
+          366,
+          399.84375
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          1212,
+          364,
+          341,
+          341
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 8px, rgba(0, 0, 0, 0.106) 16px, rgba(0, 0, 0, 0.275) 24px, rgba(0, 0, 0, 0.5) 32px, rgba(0, 0, 0, 0.725) 40px, rgba(0, 0, 0, 0.894) 48px, rgba(0, 0, 0, 0.984) 56px, rgb(0, 0, 0) 64px, rgb(0, 0, 0) 473.844px, rgba(0, 0, 0, 0.984) 481.844px, rgba(0, 0, 0, 0.894) 489.844px, rgba(0, 0, 0, 0.725) 497.844px, rgba(0, 0, 0, 0.5) 505.844px, rgba(0, 0, 0, 0.275) 513.844px, rgba(0, 0, 0, 0.106) 521.844px, rgba(0, 0, 0, 0.016) 529.844px, rgba(0, 0, 0, 0) 537.844px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 153.078125,
+          "width": 390,
+          "height": 537.84375,
+          "top": 153.078125,
+          "right": 390,
+          "bottom": 690.921875,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.9130434782608695,
+        1,
+        0.9130434782608695
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "tab": "before",
+      "index": 2,
+      "initial": {
+        "id": "hsbc-diagram-3",
+        "viewBox": "-50 -10 1447 923",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-3",
+        "viewBox": "-50 -10 1447 923",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          12,
+          366,
+          820
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          1212,
+          364,
+          789,
+          761
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 837px, rgba(0, 0, 0, 0.984) 845px, rgba(0, 0, 0, 0.894) 853px, rgba(0, 0, 0, 0.725) 861px, rgba(0, 0, 0, 0.5) 869px, rgba(0, 0, 0, 0.275) 877px, rgba(0, 0, 0, 0.106) 885px, rgba(0, 0, 0, 0.016) 893px, rgba(0, 0, 0, 0) 901px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8695652173913043,
+        1,
+        0.9130434782608695
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "tab": "after",
+      "index": 0,
+      "initial": {
+        "id": "hsbc-diagram-4",
+        "viewBox": "-8 -8 1497.8046875 1055.6875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "After",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-4",
+        "viewBox": "-8 -8 1497.8046875 1055.6875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          12,
+          366,
+          820
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          1212,
+          364,
+          870,
+          761
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 837px, rgba(0, 0, 0, 0.984) 845px, rgba(0, 0, 0, 0.894) 853px, rgba(0, 0, 0, 0.725) 861px, rgba(0, 0, 0, 0.5) 869px, rgba(0, 0, 0, 0.275) 877px, rgba(0, 0, 0, 0.106) 885px, rgba(0, 0, 0, 0.016) 893px, rgba(0, 0, 0, 0) 901px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8695652173913043,
+        1,
+        0.9130434782608695
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "tab": "after",
+      "index": 1,
+      "initial": {
+        "id": "hsbc-diagram-5",
+        "viewBox": "-7.5 -8 1381.265625 491.15625",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-5",
+        "viewBox": "-7.5 -8 1381.265625 491.15625",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          167.15625,
+          366,
+          509.6875
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          1212,
+          364,
+          451,
+          451
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 8px, rgba(0, 0, 0, 0.106) 16px, rgba(0, 0, 0, 0.275) 24px, rgba(0, 0, 0, 0.5) 32px, rgba(0, 0, 0, 0.725) 40px, rgba(0, 0, 0, 0.894) 48px, rgba(0, 0, 0, 0.984) 56px, rgb(0, 0, 0) 64px, rgb(0, 0, 0) 583.688px, rgba(0, 0, 0, 0.984) 591.688px, rgba(0, 0, 0, 0.894) 599.688px, rgba(0, 0, 0, 0.725) 607.688px, rgba(0, 0, 0, 0.5) 615.688px, rgba(0, 0, 0, 0.275) 623.688px, rgba(0, 0, 0, 0.106) 631.688px, rgba(0, 0, 0, 0.016) 639.688px, rgba(0, 0, 0, 0) 647.688px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 98.15625,
+          "width": 390,
+          "height": 647.6875,
+          "top": 98.15625,
+          "right": 390,
+          "bottom": 745.84375,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8695652173913043,
+        1,
+        0.9130434782608695
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "tab": "after",
+      "index": 2,
+      "initial": {
+        "id": "hsbc-diagram-6",
+        "viewBox": "-8 -8 502.9140625 582.71875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-6",
+        "viewBox": "-8 -8 502.9140625 582.71875",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          89.140625,
+          366,
+          665.703125
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          515,
+          364,
+          607,
+          607
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 8px, rgba(0, 0, 0, 0.106) 16px, rgba(0, 0, 0, 0.275) 24px, rgba(0, 0, 0, 0.5) 32px, rgba(0, 0, 0, 0.725) 40px, rgba(0, 0, 0, 0.894) 48px, rgba(0, 0, 0, 0.984) 56px, rgb(0, 0, 0) 64px, rgb(0, 0, 0) 739.703px, rgba(0, 0, 0, 0.984) 747.703px, rgba(0, 0, 0, 0.894) 755.703px, rgba(0, 0, 0, 0.725) 763.703px, rgba(0, 0, 0, 0.5) 771.703px, rgba(0, 0, 0, 0.275) 779.703px, rgba(0, 0, 0, 0.106) 787.703px, rgba(0, 0, 0, 0.016) 795.703px, rgba(0, 0, 0, 0) 803.703px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 20.140625,
+          "width": 390,
+          "height": 803.703125,
+          "top": 20.140625,
+          "right": 390,
+          "bottom": 823.84375,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8695652173913043,
+        1,
+        0.9130434782608695
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "tab": "after",
+      "index": 3,
+      "initial": {
+        "id": "hsbc-diagram-7",
+        "viewBox": "-7.5 -8 394.421875 1744.28125",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-7",
+        "viewBox": "-7.5 -8 394.421875 1744.28125",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          12,
+          366,
+          820
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          406,
+          364,
+          1768,
+          761
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 837px, rgba(0, 0, 0, 0.984) 845px, rgba(0, 0, 0, 0.894) 853px, rgba(0, 0, 0, 0.725) 861px, rgba(0, 0, 0, 0.5) 869px, rgba(0, 0, 0, 0.275) 877px, rgba(0, 0, 0, 0.106) 885px, rgba(0, 0, 0, 0.016) 893px, rgba(0, 0, 0, 0) 901px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8695652173913043,
+        1,
+        0.9130434782608695
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "tab": "after",
+      "index": 4,
+      "initial": {
+        "id": "hsbc-diagram-8",
+        "viewBox": "-115 -10 1672 1076",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-8",
+        "viewBox": "-115 -10 1672 1076",
+        "paper": "rgb(214, 217, 214)",
+        "ink": "rgb(20, 23, 20)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(20, 23, 20)"
+        ],
+        "lines": [
+          "color(srgb 0.268627 0.280392 0.268627)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          12,
+          366,
+          820
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          1212,
+          364,
+          796,
+          761
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 837px, rgba(0, 0, 0, 0.984) 845px, rgba(0, 0, 0, 0.894) 853px, rgba(0, 0, 0, 0.725) 861px, rgba(0, 0, 0, 0.5) 869px, rgba(0, 0, 0, 0.275) 877px, rgba(0, 0, 0, 0.106) 885px, rgba(0, 0, 0, 0.016) 893px, rgba(0, 0, 0, 0) 901px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8695652173913043,
+        1,
+        0.9130434782608695
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "tab": "before",
+      "index": 0,
+      "initial": {
+        "id": "hsbc-diagram-1",
+        "viewBox": "-8 -8 1159.5625 1157.875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Before",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-1",
+        "viewBox": "-8 -8 1159.5625 1157.875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          12,
+          366,
+          820
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          1172,
+          364,
+          1182,
+          761
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 837px, rgba(0, 0, 0, 0.984) 845px, rgba(0, 0, 0, 0.894) 853px, rgba(0, 0, 0, 0.725) 861px, rgba(0, 0, 0, 0.5) 869px, rgba(0, 0, 0, 0.275) 877px, rgba(0, 0, 0, 0.106) 885px, rgba(0, 0, 0, 0.016) 893px, rgba(0, 0, 0, 0) 901px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.9565217391304348,
+        1,
+        1
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "tab": "before",
+      "index": 1,
+      "initial": {
+        "id": "hsbc-diagram-2",
+        "viewBox": "-7.5 -8 1237.59375 326.78125",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-2",
+        "viewBox": "-7.5 -8 1237.59375 326.78125",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          222.078125,
+          366,
+          399.84375
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          1212,
+          364,
+          341,
+          341
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 8px, rgba(0, 0, 0, 0.106) 16px, rgba(0, 0, 0, 0.275) 24px, rgba(0, 0, 0, 0.5) 32px, rgba(0, 0, 0, 0.725) 40px, rgba(0, 0, 0, 0.894) 48px, rgba(0, 0, 0, 0.984) 56px, rgb(0, 0, 0) 64px, rgb(0, 0, 0) 473.844px, rgba(0, 0, 0, 0.984) 481.844px, rgba(0, 0, 0, 0.894) 489.844px, rgba(0, 0, 0, 0.725) 497.844px, rgba(0, 0, 0, 0.5) 505.844px, rgba(0, 0, 0, 0.275) 513.844px, rgba(0, 0, 0, 0.106) 521.844px, rgba(0, 0, 0, 0.016) 529.844px, rgba(0, 0, 0, 0) 537.844px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 153.078125,
+          "width": 390,
+          "height": 537.84375,
+          "top": 153.078125,
+          "right": 390,
+          "bottom": 690.921875,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.9565217391304348,
+        1,
+        1
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "tab": "before",
+      "index": 2,
+      "initial": {
+        "id": "hsbc-diagram-3",
+        "viewBox": "-50 -10 1447 923",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-3",
+        "viewBox": "-50 -10 1447 923",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          12,
+          366,
+          820
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          1212,
+          364,
+          789,
+          761
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 837px, rgba(0, 0, 0, 0.984) 845px, rgba(0, 0, 0, 0.894) 853px, rgba(0, 0, 0, 0.725) 861px, rgba(0, 0, 0, 0.5) 869px, rgba(0, 0, 0, 0.275) 877px, rgba(0, 0, 0, 0.106) 885px, rgba(0, 0, 0, 0.016) 893px, rgba(0, 0, 0, 0) 901px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8695652173913043,
+        1,
+        0.9130434782608695
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "tab": "after",
+      "index": 0,
+      "initial": {
+        "id": "hsbc-diagram-4",
+        "viewBox": "-8 -8 1497.8046875 1055.6875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "After",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-4",
+        "viewBox": "-8 -8 1497.8046875 1055.6875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          12,
+          366,
+          820
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          1212,
+          364,
+          870,
+          761
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 837px, rgba(0, 0, 0, 0.984) 845px, rgba(0, 0, 0, 0.894) 853px, rgba(0, 0, 0, 0.725) 861px, rgba(0, 0, 0, 0.5) 869px, rgba(0, 0, 0, 0.275) 877px, rgba(0, 0, 0, 0.106) 885px, rgba(0, 0, 0, 0.016) 893px, rgba(0, 0, 0, 0) 901px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8695652173913043,
+        1,
+        0.9130434782608695
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "tab": "after",
+      "index": 1,
+      "initial": {
+        "id": "hsbc-diagram-5",
+        "viewBox": "-7.5 -8 1381.265625 491.15625",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-5",
+        "viewBox": "-7.5 -8 1381.265625 491.15625",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          167.15625,
+          366,
+          509.6875
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          1212,
+          364,
+          451,
+          451
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 8px, rgba(0, 0, 0, 0.106) 16px, rgba(0, 0, 0, 0.275) 24px, rgba(0, 0, 0, 0.5) 32px, rgba(0, 0, 0, 0.725) 40px, rgba(0, 0, 0, 0.894) 48px, rgba(0, 0, 0, 0.984) 56px, rgb(0, 0, 0) 64px, rgb(0, 0, 0) 583.688px, rgba(0, 0, 0, 0.984) 591.688px, rgba(0, 0, 0, 0.894) 599.688px, rgba(0, 0, 0, 0.725) 607.688px, rgba(0, 0, 0, 0.5) 615.688px, rgba(0, 0, 0, 0.275) 623.688px, rgba(0, 0, 0, 0.106) 631.688px, rgba(0, 0, 0, 0.016) 639.688px, rgba(0, 0, 0, 0) 647.688px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 98.15625,
+          "width": 390,
+          "height": 647.6875,
+          "top": 98.15625,
+          "right": 390,
+          "bottom": 745.84375,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8695652173913043,
+        1,
+        0.9130434782608695
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "tab": "after",
+      "index": 2,
+      "initial": {
+        "id": "hsbc-diagram-6",
+        "viewBox": "-8 -8 502.9140625 582.71875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-6",
+        "viewBox": "-8 -8 502.9140625 582.71875",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          89.140625,
+          366,
+          665.703125
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          515,
+          364,
+          607,
+          607
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0.016) 8px, rgba(0, 0, 0, 0.106) 16px, rgba(0, 0, 0, 0.275) 24px, rgba(0, 0, 0, 0.5) 32px, rgba(0, 0, 0, 0.725) 40px, rgba(0, 0, 0, 0.894) 48px, rgba(0, 0, 0, 0.984) 56px, rgb(0, 0, 0) 64px, rgb(0, 0, 0) 739.703px, rgba(0, 0, 0, 0.984) 747.703px, rgba(0, 0, 0, 0.894) 755.703px, rgba(0, 0, 0, 0.725) 763.703px, rgba(0, 0, 0, 0.5) 771.703px, rgba(0, 0, 0, 0.275) 779.703px, rgba(0, 0, 0, 0.106) 787.703px, rgba(0, 0, 0, 0.016) 795.703px, rgba(0, 0, 0, 0) 803.703px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 20.140625,
+          "width": 390,
+          "height": 803.703125,
+          "top": 20.140625,
+          "right": 390,
+          "bottom": 823.84375,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8695652173913043,
+        1,
+        0.9130434782608695
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "tab": "after",
+      "index": 3,
+      "initial": {
+        "id": "hsbc-diagram-7",
+        "viewBox": "-7.5 -8 394.421875 1744.28125",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-7",
+        "viewBox": "-7.5 -8 394.421875 1744.28125",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          12,
+          366,
+          820
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          406,
+          364,
+          1768,
+          761
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 837px, rgba(0, 0, 0, 0.984) 845px, rgba(0, 0, 0, 0.894) 853px, rgba(0, 0, 0, 0.725) 861px, rgba(0, 0, 0, 0.5) 869px, rgba(0, 0, 0, 0.275) 877px, rgba(0, 0, 0, 0.106) 885px, rgba(0, 0, 0, 0.016) 893px, rgba(0, 0, 0, 0) 901px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8695652173913043,
+        1,
+        0.9130434782608695
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "tab": "after",
+      "index": 4,
+      "initial": {
+        "id": "hsbc-diagram-8",
+        "viewBox": "-115 -10 1672 1076",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": false,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "focus": "Enlarge diagram",
+        "bodyOverflow": "clip visible",
+        "pageOverflow": 0
+      },
+      "enlarged": {
+        "id": "hsbc-diagram-8",
+        "viewBox": "-115 -10 1672 1076",
+        "paper": "rgb(16, 18, 16)",
+        "ink": "rgb(244, 244, 236)",
+        "markerRefs": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "labels": [
+          "rgb(244, 244, 236)"
+        ],
+        "lines": [
+          "color(srgb 0.733333 0.735294 0.709804)"
+        ],
+        "chart": "rgba(0, 0, 0, 0)",
+        "mask": "none",
+        "backdropFilter": "none",
+        "svg": "rgba(0, 0, 0, 0)",
+        "dialog": "rgba(0, 0, 0, 0)",
+        "space": "rgba(0, 0, 0, 0)",
+        "foregroundHidden": true,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "rect": [
+          12,
+          12,
+          366,
+          820
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "scroll": [
+          1212,
+          364,
+          796,
+          761
+        ],
+        "focus": "Close diagram",
+        "bodyOverflow": "hidden",
+        "pageOverflow": 0
+      },
+      "focusBlur": {
+        "background": "rgba(0, 0, 0, 0)",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 383px, rgba(0, 0, 0, 0.984) 391px, rgba(0, 0, 0, 0.894) 399px, rgba(0, 0, 0, 0.725) 407px, rgba(0, 0, 0, 0.5) 415px, rgba(0, 0, 0, 0.275) 423px, rgba(0, 0, 0, 0.106) 431px, rgba(0, 0, 0, 0.016) 439px, rgba(0, 0, 0, 0) 447px), linear-gradient(rgba(0, 0, 0, 0) -57px, rgba(0, 0, 0, 0.016) -49px, rgba(0, 0, 0, 0.106) -41px, rgba(0, 0, 0, 0.275) -33px, rgba(0, 0, 0, 0.5) -25px, rgba(0, 0, 0, 0.725) -17px, rgba(0, 0, 0, 0.894) -9px, rgba(0, 0, 0, 0.984) -1px, rgb(0, 0, 0) 7px, rgb(0, 0, 0) 837px, rgba(0, 0, 0, 0.984) 845px, rgba(0, 0, 0, 0.894) 853px, rgba(0, 0, 0, 0.725) 861px, rgba(0, 0, 0, 0.5) 869px, rgba(0, 0, 0, 0.275) 877px, rgba(0, 0, 0, 0.106) 885px, rgba(0, 0, 0, 0.016) 893px, rgba(0, 0, 0, 0) 901px)",
+        "feather": 64,
+        "radius": "blur(3.1px)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        }
+      },
+      "paletteMatches": [
+        0.8695652173913043,
+        1,
+        0.9130434782608695
+      ]
+    }
+  ],
+  "errors": []
+}

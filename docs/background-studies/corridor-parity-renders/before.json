@@ -1,0 +1,24 @@
+{
+  "dark": {
+    "paper": "#171917",
+    "paperLightness": 8.48,
+    "gridRms": 3.23,
+    "gridP95": 9.7,
+    "normalParticlePeak": 23.57,
+    "brightParticlePeak": 38.57,
+    "brightParticleEnergy": 197.59,
+    "normalCount": 381,
+    "brightCount": 124
+  },
+  "light": {
+    "paper": "#f6f5ef",
+    "paperLightness": 96.46,
+    "gridRms": 2.82,
+    "gridP95": 8.5,
+    "normalParticlePeak": 15.01,
+    "brightParticlePeak": 23.26,
+    "brightParticleEnergy": 84.2,
+    "normalCount": 381,
+    "brightCount": 124
+  }
+}

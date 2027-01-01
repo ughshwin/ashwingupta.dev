@@ -20,7 +20,7 @@ try {
   for(const [label,mutate] of [
     ['missing landmark',s=>s.replace(/<main\b/g,'<div').replace(/<\/main>/g,'</div>')],
     ['duplicate primary heading',s=>s.replace('<h1','<h1>Extra heading</h1><h1')],
-    ['missing analytics coverage',s=>s.replace(/component-url="[^"]*\/SiteAnalytics\.[^"]*"/,'component-url="/missing.js"')],
+    ['missing analytics coverage',s=>s.replace('<vercel-analytics','<missing-analytics').replace('</vercel-analytics>','</missing-analytics>')],
     ['broken link',s=>s.replace('href="/work/hsbc"','href="/work/missing"')],
     ['missing experience',s=>s.replaceAll('OutLawed','Removed employer')],
     ['missing anchor',s=>s.replace('href="/work/hsbc"','href="/work/hsbc#missing"')],

@@ -7,7 +7,7 @@
   },
   "blocks": {
     "intro_back_link": "← Back to projects",
-    "intro_th_badge": "Client Delivery • Prismforce",
+    "intro_th_badge": "Client Delivery / {{experience.gida.company}} / Prismforce",
     "graph_based_skill_recommendation_engine_th_title": "{{projects.skill-recommendation-engine.displayName}}",
     "graph_based_skill_recommendation_engine_th_subtitle": "{{projects.skill-recommendation-engine.metrics.recommendationRelevance}} relevance, sub-50ms inference. Weighted directed graph over multi-level skill hierarchies - dynamic node updates without batch retraining, deterministic traversal under production load.",
     "the_problem_th_section_title": "The Problem",
@@ -27,7 +27,7 @@
     "outcomes_span": "© 2026 {{profile.name}} • {{profile.headline}} • {{profile.location.city}}, {{profile.location.country}}"
   },
   "links": {
-    "back_to_section": "/#projects"
+    "back_to_section": "/#project-skill-recommendation-engine"
   },
   "diagrams": {},
   "data": {

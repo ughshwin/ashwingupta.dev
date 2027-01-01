@@ -7,8 +7,8 @@
     "schema_name": "{{projects.physclip.displayName}} - Contrastive Regime Classification"
   },
   "blocks": {
-    "intro_back_link": "← Back to featured",
-    "intro_th_badge": "Open Source • Personal",
+    "intro_back_link": "← Back to projects",
+    "intro_th_badge": "Open Source / Personal",
     "header_title": "{{projects.physclip.displayName}} - Contrastive Regime Classification for Physics-Informed Models",
     "header_subtitle": "Regime recognition from cross-modal alignment between symbolic physics and observed fields - the perception layer upstream of physics-constrained solving.",
     "the_upstream_problem_th_section_title": "The Upstream Problem",
@@ -24,7 +24,7 @@
     "position_in_the_pipeline_span": "© 2026 {{profile.name}} • {{profile.headline}} • {{profile.location.city}}, {{profile.location.country}}"
   },
   "links": {
-    "back_to_section": "/#featured"
+    "back_to_section": "/#project-physclip"
   },
   "diagrams": {},
   "data": {}

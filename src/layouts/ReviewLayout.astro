@@ -17,7 +17,8 @@ import { presentReview } from '../lib/review-document.mjs';
 import { editionHref, originalPath } from '../lib/edition-routes';
 import { personSchema, websiteSchema } from '../lib/structured-data';
 import { portfolioAsset } from '../lib/portfolio/assets';
-import SiteAnalytics from '../app/SiteAnalytics';
+import Analytics from '@vercel/analytics/astro';
+import SpeedInsights from '@vercel/speed-insights/astro';
 import { ChevronUp, Mail } from 'lucide-react';
 import { Github, Linkedin } from '../lib/social-icons';
 import { ClockWidget } from '../app/components/ClockWidget';
@@ -127,7 +128,8 @@ const article = jsonLd.find(s => ['Article','ScholarlyArticle'].includes(s['@typ
         <div class="rv-readouts"><span data-session></span><span data-coords></span></div>
       </div>
     </div>
-    <SiteAnalytics client:idle />
+    <Analytics />
+    <SpeedInsights />
     <script src="../lib/review-client.ts"></script>
   </body>
 </html>

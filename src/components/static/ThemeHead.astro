@@ -1,65 +1,55 @@
 ---
 import '../../styles/portfolio-theme.css';
+const {lightColor='#f5f2ed',darkColor='#111111'} = Astro.props;
 ---
 
 <meta name="color-scheme" content="light dark" />
-<meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)" />
-<meta name="theme-color" content="#f5f2ed" />
+<meta name="theme-color" content={darkColor} media="(prefers-color-scheme: dark)" />
+<meta name="theme-color" content={lightColor} />
 <script is:inline>
   (() => {
-    const root = document.documentElement;
+    if (window.__portfolioTheme) return;
+    window.__portfolioTheme = true;
     const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
     const storageKey = 'portfolio-theme';
-    const themeMeta = document.querySelectorAll('meta[name="theme-color"]');
-    const colors = { dark: themeMeta[0].content, light: themeMeta[1].content };
-
+    const initialMeta = document.querySelectorAll('meta[name="theme-color"]');
+    const colors = { dark: initialMeta[0].content, light: initialMeta[1].content };
     function storedTheme() {
       try {
         const value = localStorage.getItem(storageKey);
         if (value === 'light' || value === 'dark') return value;
-      } catch {
-        // The device setting still works when storage is unavailable.
-      }
+      } catch {}
       return null;
     }
-
     let preference = storedTheme();
-    let toggle;
-    let logoSources = [];
-
-    function applyTheme() {
+    function applyTheme(doc = document) {
       const theme = preference ?? (systemTheme.matches ? 'dark' : 'light');
-      root.dataset.theme = theme;
-      for (const meta of themeMeta) meta.content = colors[theme];
-      for (const source of logoSources) source.media = theme === 'dark' ? 'screen' : 'not all';
-      toggle?.setAttribute('aria-pressed', String(theme === 'dark'));
+      doc.documentElement.dataset.theme = theme;
+      // Reserve the fully enhanced layout before the first render and any SPA swap.
+      doc.documentElement.classList.add('enhanced');
+      for (const meta of doc.querySelectorAll('meta[name="theme-color"]')) meta.content = colors[theme];
+      for (const source of doc.querySelectorAll('source[data-dark-logo]')) source.media = theme === 'dark' ? 'screen' : 'not all';
+      for (const toggle of doc.querySelectorAll('[data-theme-toggle]')) {
+        toggle.setAttribute('aria-pressed', String(theme === 'dark'));
+        toggle.hidden = false;
+      }
     }
-
     applyTheme();
-    systemTheme.addEventListener('change', applyTheme);
+    systemTheme.addEventListener('change', () => applyTheme());
     window.addEventListener('storage', event => {
       if (event.key !== storageKey && event.key !== null) return;
-      preference = storedTheme();
+      preference = storedTheme();applyTheme();
+    });
+    // Apply the current theme to the next static document before the swap,
+    // not after its first paint. One listener handles every replacement toggle.
+    document.addEventListener('astro:before-swap', event => applyTheme(event.newDocument));
+    document.addEventListener('astro:after-swap', () => applyTheme());
+    document.addEventListener('DOMContentLoaded', () => applyTheme(), { once: true });
+    document.addEventListener('click', event => {
+      if (!event.target.closest?.('[data-theme-toggle]')) return;
+      preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      try {localStorage.setItem(storageKey, preference);} catch {}
       applyTheme();
     });
-
-    document.addEventListener('DOMContentLoaded', () => {
-      toggle = document.querySelector('[data-theme-toggle]');
-      logoSources = document.querySelectorAll('source[data-dark-logo]');
-      if (!toggle) return;
-
-      toggle.addEventListener('click', () => {
-        preference = root.dataset.theme === 'dark' ? 'light' : 'dark';
-        try {
-          localStorage.setItem(storageKey, preference);
-        } catch {
-          // Keep the current page switchable even without storage.
-        }
-        applyTheme();
-      });
-
-      applyTheme();
-      toggle.hidden = false;
-    }, { once: true });
   })();
 </script>

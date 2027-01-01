@@ -1,0 +1,34 @@
+---
+import { resolveCopy } from '../../content/portfolio/copy';
+import source from '../../content/portfolio/documents/work--process-execution.json';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { contentSchemas } from '../../lib/structured-data';
+
+const { metadata, blocks, links, data } = resolveCopy(source);
+const { title, description, canonical } = metadata;
+---
+<BaseLayout {title} {description} {canonical}
+  jsonLd={contentSchemas({ type: 'CreativeWork', name: blocks.title, url: canonical, description })}>
+  <main class="thinking-body">
+    <a href={links.back} class="back-link">Back to projects</a>
+    <header class="th-header">
+      <img class="th-logo" src={links.logo} alt={blocks.company} width="24" height="24" decoding="async" />
+      <div class="th-badge">{blocks.context}</div>
+      <h1 class="th-title">{blocks.title}</h1>
+      <p class="th-subtitle">{blocks.subtitle}</p>
+    </header>
+    {data.sections.map(section => (
+      <section class="th-section" aria-labelledby={section.id}>
+        <h2 id={section.id} class="th-section-title">{section.title}</h2>
+        {section.paragraphs.map(paragraph => <p class="th-body">{paragraph}</p>)}
+        {section.comparisons && <div class="comparison-scroll" tabindex="0" role="region" aria-label="Measured process execution comparison">
+          <table class="comparison-table">
+            <caption>Observed measurements from the documented replay walks</caption>
+            <thead><tr><th scope="col">Measure</th><th scope="col">Before</th><th scope="col">After (run 19)</th></tr></thead>
+            <tbody>{section.comparisons.map(([measure,before,after])=><tr><th scope="row">{measure}</th><td>{before}</td><td>{after}</td></tr>)}</tbody>
+          </table>
+        </div>}
+      </section>
+    ))}
+  </main>
+</BaseLayout>

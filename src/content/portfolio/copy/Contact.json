@@ -1,8 +1,8 @@
 {
   "contact": "Contact",
-  "hard_problems_welcome": "Hard problems welcome.",
-  "heads_down_building_right_now_not_looking": "I’d love to hear from teams working on real-time AI, inference infrastructure, or reliable backend systems. I’m based in Bangalore and open to remote roles.",
-  "vision_design_by_ashwin_gupta": "🎨 Vision & design by {{profile.name}} • ⚡ Engineered with Claude Code and Codex • 🚀 Deployed on Vercel",
+  "hard_problems_welcome": "Have an AI system to scale or a digital experience to design?",
+  "heads_down_building_right_now_not_looking": "I'm always open to discussing AI systems engineering opportunities, design projects, and remote collaborations. If our work overlaps, I'd be glad to hear what you're exploring.",
+  "vision_design_by_ashwin_gupta": "🎨 Vision & design by {{profile.name}} • ⚡ Engineered with Astra and Sol • 🚀 Deployed on Vercel",
   "feedback": {
     "email_copied": "Email copied to clipboard!",
     "email_copy_failed": "Could not copy email",
@@ -49,5 +49,6 @@
       "value": "{{profile.location.city}}, {{profile.location.country}}",
       "href": "{{profile.mapsUrl}}"
     }
-  ]
+  ],
+  "email_action": "Start a conversation"
 }

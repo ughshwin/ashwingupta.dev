@@ -187,6 +187,7 @@ const publicationUrl = documentContent.metadata.publicationurl;
 </BaseLayout>
 
 <script is:inline>
+(() => {
   function switchTab(tabName) {
     document.querySelectorAll('.th-tab-btn').forEach(function(b) { b.classList.remove('active'); });
     document.querySelectorAll('.th-tab-panel').forEach(function(p) { p.classList.remove('active'); });
@@ -196,8 +197,12 @@ const publicationUrl = documentContent.metadata.publicationurl;
     if (panel) panel.classList.add('active');
   }
 
+  const initialized = new WeakSet();
   function initTabs() {
-    document.querySelectorAll('.th-tab-btn').forEach(function(btn) {
+    const root = document.querySelector('.thinking-body');
+    if (!root || document.body.dataset.route !== '/research/pinns' || initialized.has(root)) return;
+    initialized.add(root);
+    root.querySelectorAll('.th-tab-btn').forEach(function(btn) {
       btn.addEventListener('click', function() { switchTab(btn.dataset.tab); });
     });
     document.querySelector('.thinking-body')?.classList.add('th-tabs-ready');
@@ -205,6 +210,7 @@ const publicationUrl = documentContent.metadata.publicationurl;
 
   document.addEventListener('astro:page-load', initTabs);
   initTabs();
+})();
 </script>
 
 <style>

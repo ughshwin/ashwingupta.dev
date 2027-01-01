@@ -19,3 +19,8 @@ export function projectById(id: string): ProjectIdentity {
   if (!project) throw new Error(`Unknown portfolio project: ${id}`);
   return project;
 }
+
+/** Compact identity shown everywhere a project is named in a list or result. */
+export function projectLabel(project: ProjectIdentity): string {
+  return project.shortName ?? project.displayName;
+}

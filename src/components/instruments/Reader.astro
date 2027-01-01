@@ -1,0 +1,47 @@
+---
+import { parseFragment, serializeOuter } from 'parse5';
+import { work, studyIndex } from '../../content/portfolio/instruments';
+import ThemeToggle from '../static/ThemeToggle.astro';
+import Workbench from './Workbench.astro';
+import StudyContents from './StudyContents.astro';
+
+interface Props { path: string; html: string; contents: {id:string;title:string}[] }
+const {path,html,contents} = Astro.props;
+const studies=work;
+const index=studies.findIndex(item=>item.href===path);
+const current=studies[index];
+const prev=studies.at(index-1)!;
+const next=studies[(index+1)%studies.length];
+// Keep the project identity first in the actual reading order, followed by its
+// interactive overview and the original longform source (not duplicated copy).
+let intro='', body=html;
+if(current){
+  const fragment=parseFragment(html);
+  const source=fragment.childNodes.find(n=>'tagName' in n && n.tagName==='div');
+  if(source){
+    const header=source.childNodes.find(n=>'tagName' in n && n.tagName==='header');
+    if(header){intro=serializeOuter(header);source.childNodes=source.childNodes.filter(n=>n!==header);body=serializeOuter(source);}
+  }
+}
+---
+{current && <div class="readnav" role="navigation" aria-label="Project navigation" data-index={JSON.stringify(studyIndex)} data-current={current.id}>
+  <div class="shell">
+    <a href={'/#project-'+current.id} id="back">Back to projects</a>
+    <span id="position">{index+1} / {studies.length}</span>
+    <a class="arrow" rel="prev" href={prev.href} aria-label={'Previous project, '+prev.title}>←</a>
+    <a class="arrow" rel="next" href={next.href} aria-label={'Next project, '+next.title}>→</a>
+    <ThemeToggle/>
+  </div>
+</div>}
+<div class:list={['shell',current?'reading study-reader':'writing-page']}>
+  {intro && <div class="study-intro rv-document" id="study-overview" set:html={intro}/>}
+  {current && <div class="model-pane">
+    <Workbench id="case-view" item={current}/>
+
+  </div>}
+  {current && <StudyContents items={contents}/>}
+  <div class="document" set:html={body}/>
+</div>
+{path==='/work/hsbc' && <dialog id="enlarged" data-corridor-focus aria-label="Architecture diagram">
+  <form method="dialog"><button>Close diagram</button></form><div class="space"></div>
+</dialog>}

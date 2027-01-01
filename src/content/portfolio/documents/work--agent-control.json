@@ -5,13 +5,13 @@
     "description": "A local Go supervisor for AI agents. Task-scoped policies, exact human approvals, isolated Linux execution, and a durable audit journal for managed actions."
   },
   "blocks": {
-    "backLink": "← Back to featured",
+    "backLink": "← Back to projects",
     "badge": "Personal Project • In Development",
     "title": "{{projects.agent-control.displayName}}",
     "subtitle": "A local supervisor that checks what an AI agent is about to do before it writes a file, calls an API, or publishes a response."
   },
   "links": {
-    "back": "/#featured"
+    "back": "/#project-agent-control"
   },
   "data": {
     "sections": [

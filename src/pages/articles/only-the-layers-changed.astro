@@ -1,0 +1,53 @@
+---
+import { resolveCopy } from '../../content/portfolio/copy';
+import documentContentSource from '../../content/portfolio/documents/articles--only-the-layers-changed.json';
+import { articlePublication as publication } from '../../content/portfolio/articles';
+import { contentSchemas } from '../../lib/structured-data';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const documentContent = resolveCopy(documentContentSource);
+const {metadata,blocks,links,data} = documentContent;
+const canonical = metadata.canonical;
+const metricTables: Record<string, typeof data.resource_metrics> = {
+  'the-problem-i-could-not-design-away': data.resource_metrics,
+  'the-number-that-lied': data.motion_metrics,
+};
+---
+<BaseLayout
+  title={metadata.baselayout_title}
+  description={metadata.baselayout_description}
+  canonical={canonical}
+  jsonLd={contentSchemas({
+    type: 'Article',
+    datePublished: publication['only-the-layers-changed'].datePublished,
+    name: metadata.schema_name,
+    url: canonical,
+    description: metadata.baselayout_description,
+  })}
+>
+  <div class="thinking-body" role="main">
+    <a href={links.back} class="back-link">{blocks.back_link}</a>
+    <header class="th-header">
+      <div class="th-badge">{blocks.badge}</div>
+      <h1 class="th-title">{blocks.title}</h1>
+      <p class="th-subtitle">{blocks.subtitle}</p>
+      <p class="th-byline">{blocks.byline}</p>
+    </header>
+    <p class="th-body">{blocks.opening_before}<a href={links.space_between_stars}>{blocks.opening_link}</a>{blocks.opening_after}</p>
+    {blocks.opening.map(paragraph => <p class="th-body">{paragraph}</p>)}
+    {blocks.sections.map(section => {
+      const metrics = metricTables[section.id];
+      return <section class="th-section">
+        <h2 class="th-section-title" id={section.id}>{section.title}</h2>
+        {section.paragraphs.map(paragraph => <p class="th-body">{paragraph}</p>)}
+        {metrics && <table>
+          <caption>{metrics.caption}</caption>
+          <thead><tr>{metrics.headings.map(heading => <th scope="col">{heading}</th>)}</tr></thead>
+          <tbody>{metrics.rows.map(row => <tr>{row.map((cell,index) => <td data-caption={metrics.headings[index]}>{cell}</td>)}</tr>)}</tbody>
+        </table>}
+        {'tail' in section && section.tail?.map(paragraph => <p class="th-body">{paragraph}</p>)}
+      </section>;
+    })}
+    <div class="th-footer"><span>{blocks.footer}</span></div>
+  </div>
+</BaseLayout>

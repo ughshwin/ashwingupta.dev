@@ -6,8 +6,8 @@
     "schema_name": "{{articles.the-space-between-stars.title}}"
   },
   "blocks": {
-    "intro_back_link": "← Back to articles",
-    "intro_th_badge": "Article • {{articles.the-space-between-stars.date}}",
+    "intro_back_link": "← Back to writing",
+    "intro_th_badge": "Article / {{articles.the-space-between-stars.date}}",
     "the_space_between_stars_th_title": "{{articles.the-space-between-stars.title}}",
     "the_space_between_stars_th_subtitle": "{{articles.the-space-between-stars.subtitle}}",
     "the_space_between_stars_th_byline": "by {{profile.name}}",

@@ -1,6 +1,6 @@
 ---
 import { profile, siteTitle, siteDescription, socialImage } from "../content/portfolio/profile";
-import ReviewLayout from './ReviewLayout.astro';
+import InstrumentsLayout from './InstrumentsLayout.astro';
 
 const {
   title = siteTitle,
@@ -13,7 +13,7 @@ const {
 } = Astro.props;
 const schemas = jsonLd.map(schema => ({...schema,...(schema.url === canonical && ['Article','ScholarlyArticle','WebPage','ProfilePage','CollectionPage'].includes(schema['@type']) ? {image} : {})}));
 ---
-<ReviewLayout {title} {description} {canonical} {image} jsonLd={schemas} {nativeHome} {contents}>
+<InstrumentsLayout {title} {description} {canonical} {image} jsonLd={schemas} {nativeHome} {contents}>
   <slot />
   <slot name="head" slot="head" />
-</ReviewLayout>
+</InstrumentsLayout>

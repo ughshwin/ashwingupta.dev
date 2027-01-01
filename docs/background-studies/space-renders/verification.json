@@ -1,0 +1,65 @@
+{
+  "checks": [
+    {
+      "theme": "dark",
+      "id": "diamond-space",
+      "contrast": {
+        "#hero h1": 11.86,
+        "#hero .role": 11.37,
+        "#hero .dek": 7.56
+      }
+    },
+    {
+      "theme": "dark",
+      "id": "dual-space",
+      "contrast": {
+        "#hero h1": 10.23,
+        "#hero .role": 11.88,
+        "#hero .dek": 6.92
+      }
+    },
+    {
+      "theme": "dark",
+      "id": "enclosed-space",
+      "contrast": {
+        "#hero h1": 11.49,
+        "#hero .role": 11.66,
+        "#hero .dek": 7.13
+      }
+    },
+    {
+      "theme": "light",
+      "id": "diamond-space",
+      "contrast": {
+        "#hero h1": 13.3,
+        "#hero .role": 12.93,
+        "#hero .dek": 6.2
+      }
+    },
+    {
+      "theme": "light",
+      "id": "dual-space",
+      "contrast": {
+        "#hero h1": 12.33,
+        "#hero .role": 13.19,
+        "#hero .dek": 5.75
+      }
+    },
+    {
+      "theme": "light",
+      "id": "enclosed-space",
+      "contrast": {
+        "#hero h1": 13.06,
+        "#hero .role": 13.28,
+        "#hero .dek": 6.02
+      }
+    }
+  ],
+  "scroll": true,
+  "mobile": true,
+  "wide": true,
+  "case": true,
+  "standalone": true,
+  "network": [],
+  "errors": []
+}

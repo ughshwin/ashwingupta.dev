@@ -1,0 +1,5 @@
+/* One immutable source per active font, including on legacy article/study
+   stylesheets. Keep only the Latin faces and weights used by the live design. */
+@font-face{font-family:Geist;font-style:normal;font-weight:100 900;font-display:swap;src:url('/fonts/geist-latin-wght-normal.woff2') format('woff2')}
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/playfair-display-latin-400-1fe9ad5d.woff2') format('woff2')}
+@font-face{font-family:"DM Mono";font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/dm-mono-latin-400-e1896b13.woff2') format('woff2')}

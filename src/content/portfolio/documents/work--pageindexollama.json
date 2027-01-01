@@ -8,7 +8,7 @@
   },
   "blocks": {
     "intro_back_link": "← Back to projects",
-    "intro_th_badge": "Shipped • Open Source",
+    "intro_th_badge": "Shipped / Open Source",
     "pageindexollama_local_first_fork_of_pageindex_th_title": "{{projects.pageindexollama.displayName}}",
     "pageindexollama_local_first_fork_of_pageindex_th_subtitle": "Tree-RAG freed from provider lock-in. Offline execution across Ollama, llama.cpp, and vLLM - finish-reason normalization makes traversal correctness independent of which runtime answers.",
     "the_problem_th_section_title": "The Problem",
@@ -27,7 +27,7 @@
     "outcomes_span": "© 2026 {{profile.name}} • {{profile.headline}} • {{profile.location.city}}, {{profile.location.country}}"
   },
   "links": {
-    "back_to_section": "/#projects"
+    "back_to_section": "/#project-pageindexollama"
   },
   "diagrams": {},
   "data": {}

@@ -1,0 +1,12 @@
+{
+  "src/pages/work/hsbc.astro": {
+    "previous": "2e8a9a5f0c766e5a2d8160953e08309e35553f37c7741a5b72b97f0ff951aa71",
+    "approved": "422cf0496ed763e5b6c2cf7a896c400d5f0cf678b2db1a0c4671afb58536f5b0",
+    "reason": "Scope the existing tab/diagram initialization to its own page and one DOM root during persistent Astro navigation; preserve diagram inputs and stylesheet."
+  },
+  "src/pages/research/pinns.astro": {
+    "previous": "7d8c8ef1a42442293bf8016258a41881434f25ee2fb7b4dd113e26e1851f94d7",
+    "approved": "9529142fe41333a7d66ed69fd909627b52dac93b6045aad8f2ce0f356fc95291",
+    "reason": "Scope the existing tab/diagram initialization to its own page and one DOM root during persistent Astro navigation; preserve diagram inputs and stylesheet."
+  }
+}

@@ -1,0 +1,1156 @@
+{
+  "mode": "isolate",
+  "date": "2026-12-28T20:47:19.245Z",
+  "notes": "matched loopback gzip; platform telemetry stubs; single browser per profile; rAF callbacks, not presented frames; baseline unchanged artifact",
+  "runs": [
+    {
+      "label": "after",
+      "route": "/",
+      "profile": "software-4x",
+      "rate": 4,
+      "variant": "no-blur",
+      "initial": {
+        "lcp": 248,
+        "cls": 0.006929671704769135,
+        "groups": {
+          "js": {
+            "requests": 10,
+            "encoded": 56073,
+            "decoded": 133378
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 2,
+            "encoded": 13902,
+            "decoded": 59756
+          },
+          "image": {
+            "requests": 9,
+            "encoded": 30400,
+            "decoded": 76375
+          }
+        },
+        "fonts": [
+          "http://127.0.0.1:64667/fonts/geist-latin-wght-normal.woff2"
+        ],
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "encoded": 4771,
+            "decoded": 13983
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "encoded": 29400,
+            "decoded": 29400
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "encoded": 12425,
+            "decoded": 55361
+          },
+          {
+            "path": "/_astro/instruments._2PIlTJ3.css",
+            "encoded": 1477,
+            "decoded": 4395
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "encoded": 67,
+            "decoded": 47
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.DHMC2Blw.js",
+            "encoded": 7143,
+            "decoded": 15574
+          },
+          {
+            "path": "/review-assets/logos/vector/guinness.svg",
+            "encoded": 11621,
+            "decoded": 27567
+          },
+          {
+            "path": "/review-assets/logos/hsbc-black.svg",
+            "encoded": 199,
+            "decoded": 292
+          },
+          {
+            "path": "/review-assets/logos/vector/coforge.svg",
+            "encoded": 1176,
+            "decoded": 2362
+          },
+          {
+            "path": "/logos/spring.svg",
+            "encoded": 496,
+            "decoded": 834
+          },
+          {
+            "path": "/review-assets/logos/vector/bmsce.svg",
+            "encoded": 12020,
+            "decoded": 34994
+          },
+          {
+            "path": "/review-assets/logos/vector/augment-ai.svg",
+            "encoded": 2132,
+            "decoded": 4630
+          },
+          {
+            "path": "/review-assets/logos/vector/kaggle.svg",
+            "encoded": 1136,
+            "decoded": 2215
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "encoded": 1124,
+            "decoded": 2493
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "encoded": 880,
+            "decoded": 1761
+          },
+          {
+            "path": "/review-assets/logos/dark/kaggle.svg",
+            "encoded": 1135,
+            "decoded": 2215
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.E5MtrlUp.js",
+            "encoded": 23234,
+            "decoded": 60038
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "encoded": 29,
+            "decoded": 29
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "encoded": 29,
+            "decoded": 29
+          },
+          {
+            "path": "/_astro/render-worker-Br9ic0RV.js",
+            "encoded": 4024,
+            "decoded": 8060
+          },
+          {
+            "path": "/_astro/viewer.YY6w7aGX.js",
+            "encoded": 14772,
+            "decoded": 31364
+          },
+          {
+            "path": "/favicon.svg",
+            "encoded": 485,
+            "decoded": 1266
+          }
+        ],
+        "backend": "worker",
+        "canvases": [
+          {
+            "id": "corridor-canvas",
+            "width": 1280,
+            "height": 800
+          },
+          {
+            "id": "corridor-particles",
+            "width": 1280,
+            "height": 800
+          },
+          {
+            "id": "home",
+            "width": 969,
+            "height": 766
+          },
+          {
+            "id": "experience-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "inspect",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "paper-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "stack-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "writing-view",
+            "width": 1,
+            "height": 1
+          }
+        ],
+        "csp": [],
+        "dom": 1986
+      },
+      "idle": {
+        "count": 108,
+        "fps": 60,
+        "p95": 16.8,
+        "max": 16.8,
+        "taskPct": 10.52,
+        "scriptMs": 34.33,
+        "layoutMs": 0,
+        "longTasks": 0,
+        "maxTask": 0,
+        "elapsed": 1828.95,
+        "intervals": [
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8
+        ]
+      },
+      "scroll": {
+        "count": 106,
+        "fps": 58.89,
+        "p95": 16.8,
+        "max": 33.3,
+        "taskPct": 42.26,
+        "scriptMs": 260.68,
+        "layoutMs": 14.14,
+        "longTasks": 0,
+        "maxTask": 0,
+        "elapsed": 1813.97,
+        "intervals": [
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          33.3,
+          33.3
+        ]
+      },
+      "post": {
+        "lcp": 248,
+        "cls": 0.006929671704769135,
+        "groups": {
+          "js": {
+            "requests": 10,
+            "encoded": 56073,
+            "decoded": 133378
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 2,
+            "encoded": 13902,
+            "decoded": 59756
+          },
+          "image": {
+            "requests": 10,
+            "encoded": 30885,
+            "decoded": 77641
+          }
+        },
+        "fonts": [
+          "http://127.0.0.1:64667/fonts/geist-latin-wght-normal.woff2"
+        ],
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "encoded": 4771,
+            "decoded": 13983
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "encoded": 29400,
+            "decoded": 29400
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "encoded": 12425,
+            "decoded": 55361
+          },
+          {
+            "path": "/_astro/instruments._2PIlTJ3.css",
+            "encoded": 1477,
+            "decoded": 4395
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "encoded": 67,
+            "decoded": 47
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.DHMC2Blw.js",
+            "encoded": 7143,
+            "decoded": 15574
+          },
+          {
+            "path": "/review-assets/logos/vector/guinness.svg",
+            "encoded": 11621,
+            "decoded": 27567
+          },
+          {
+            "path": "/review-assets/logos/hsbc-black.svg",
+            "encoded": 199,
+            "decoded": 292
+          },
+          {
+            "path": "/review-assets/logos/vector/coforge.svg",
+            "encoded": 1176,
+            "decoded": 2362
+          },
+          {
+            "path": "/logos/spring.svg",
+            "encoded": 496,
+            "decoded": 834
+          },
+          {
+            "path": "/review-assets/logos/vector/bmsce.svg",
+            "encoded": 12020,
+            "decoded": 34994
+          },
+          {
+            "path": "/review-assets/logos/vector/augment-ai.svg",
+            "encoded": 2132,
+            "decoded": 4630
+          },
+          {
+            "path": "/review-assets/logos/vector/kaggle.svg",
+            "encoded": 1136,
+            "decoded": 2215
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "encoded": 1124,
+            "decoded": 2493
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "encoded": 880,
+            "decoded": 1761
+          },
+          {
+            "path": "/review-assets/logos/dark/kaggle.svg",
+            "encoded": 1135,
+            "decoded": 2215
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.E5MtrlUp.js",
+            "encoded": 23234,
+            "decoded": 60038
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "encoded": 29,
+            "decoded": 29
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "encoded": 29,
+            "decoded": 29
+          },
+          {
+            "path": "/_astro/render-worker-Br9ic0RV.js",
+            "encoded": 4024,
+            "decoded": 8060
+          },
+          {
+            "path": "/_astro/viewer.YY6w7aGX.js",
+            "encoded": 14772,
+            "decoded": 31364
+          },
+          {
+            "path": "/favicon.svg",
+            "encoded": 485,
+            "decoded": 1266
+          },
+          {
+            "path": "/favicon.svg",
+            "encoded": 485,
+            "decoded": 1266
+          }
+        ],
+        "backend": "worker",
+        "canvases": [
+          {
+            "id": "corridor-canvas",
+            "width": 1280,
+            "height": 800
+          },
+          {
+            "id": "corridor-particles",
+            "width": 1280,
+            "height": 800
+          },
+          {
+            "id": "home",
+            "width": 969,
+            "height": 766
+          },
+          {
+            "id": "experience-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "inspect",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "paper-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "stack-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "writing-view",
+            "width": 1,
+            "height": 1
+          }
+        ],
+        "csp": [],
+        "dom": 1991
+      },
+      "errors": []
+    },
+    {
+      "label": "after",
+      "route": "/work/hsbc",
+      "profile": "software-4x",
+      "rate": 4,
+      "variant": "no-blur",
+      "initial": {
+        "lcp": 268,
+        "cls": 0.002884637451171875,
+        "groups": {
+          "js": {
+            "requests": 9,
+            "encoded": 41301,
+            "decoded": 102014
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 4,
+            "encoded": 19922,
+            "decoded": 86731
+          },
+          "image": {
+            "requests": 1,
+            "encoded": 485,
+            "decoded": 1266
+          }
+        },
+        "fonts": [
+          "http://127.0.0.1:64667/fonts/geist-latin-wght-normal.woff2"
+        ],
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "encoded": 4771,
+            "decoded": 13983
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "encoded": 29400,
+            "decoded": 29400
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "encoded": 12425,
+            "decoded": 55361
+          },
+          {
+            "path": "/_astro/styles.ciFbMbTF.css",
+            "encoded": 4774,
+            "decoded": 22738
+          },
+          {
+            "path": "/_astro/hsbc.CrZcb9pQ.css",
+            "encoded": 1246,
+            "decoded": 4237
+          },
+          {
+            "path": "/_astro/instruments._2PIlTJ3.css",
+            "encoded": 1477,
+            "decoded": 4395
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "encoded": 67,
+            "decoded": 47
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.DHMC2Blw.js",
+            "encoded": 7143,
+            "decoded": 15574
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "encoded": 1124,
+            "decoded": 2493
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "encoded": 880,
+            "decoded": 1761
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.E5MtrlUp.js",
+            "encoded": 23234,
+            "decoded": 60038
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "encoded": 29,
+            "decoded": 29
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "encoded": 29,
+            "decoded": 29
+          },
+          {
+            "path": "/_astro/render-worker-Br9ic0RV.js",
+            "encoded": 4024,
+            "decoded": 8060
+          },
+          {
+            "path": "/favicon.svg",
+            "encoded": 485,
+            "decoded": 1266
+          }
+        ],
+        "backend": "worker",
+        "canvases": [
+          {
+            "id": "corridor-canvas",
+            "width": 1280,
+            "height": 800
+          },
+          {
+            "id": "corridor-particles",
+            "width": 1280,
+            "height": 800
+          },
+          {
+            "id": "case-view",
+            "width": 900,
+            "height": 390
+          }
+        ],
+        "csp": [],
+        "dom": 1731
+      },
+      "idle": {
+        "count": 108,
+        "fps": 60,
+        "p95": 16.7,
+        "max": 16.8,
+        "taskPct": 9.73,
+        "scriptMs": 24.07,
+        "layoutMs": 0,
+        "longTasks": 0,
+        "maxTask": 0,
+        "elapsed": 1814.84,
+        "intervals": [
+          16.5,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8
+        ]
+      },
+      "scroll": {
+        "count": 107,
+        "fps": 59.45,
+        "p95": 16.7,
+        "max": 33.4,
+        "taskPct": 36.48,
+        "scriptMs": 242.94,
+        "layoutMs": 0.59,
+        "longTasks": 0,
+        "maxTask": 0,
+        "elapsed": 1816.53,
+        "intervals": [
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.8,
+          33.4
+        ]
+      },
+      "post": {
+        "lcp": 268,
+        "cls": 0.002884637451171875,
+        "groups": {
+          "js": {
+            "requests": 9,
+            "encoded": 41301,
+            "decoded": 102014
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 4,
+            "encoded": 19922,
+            "decoded": 86731
+          },
+          "image": {
+            "requests": 1,
+            "encoded": 485,
+            "decoded": 1266
+          }
+        },
+        "fonts": [
+          "http://127.0.0.1:64667/fonts/geist-latin-wght-normal.woff2"
+        ],
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "encoded": 4771,
+            "decoded": 13983
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "encoded": 29400,
+            "decoded": 29400
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "encoded": 12425,
+            "decoded": 55361
+          },
+          {
+            "path": "/_astro/styles.ciFbMbTF.css",
+            "encoded": 4774,
+            "decoded": 22738
+          },
+          {
+            "path": "/_astro/hsbc.CrZcb9pQ.css",
+            "encoded": 1246,
+            "decoded": 4237
+          },
+          {
+            "path": "/_astro/instruments._2PIlTJ3.css",
+            "encoded": 1477,
+            "decoded": 4395
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "encoded": 67,
+            "decoded": 47
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.DHMC2Blw.js",
+            "encoded": 7143,
+            "decoded": 15574
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "encoded": 1124,
+            "decoded": 2493
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "encoded": 880,
+            "decoded": 1761
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.E5MtrlUp.js",
+            "encoded": 23234,
+            "decoded": 60038
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "encoded": 29,
+            "decoded": 29
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "encoded": 29,
+            "decoded": 29
+          },
+          {
+            "path": "/_astro/render-worker-Br9ic0RV.js",
+            "encoded": 4024,
+            "decoded": 8060
+          },
+          {
+            "path": "/favicon.svg",
+            "encoded": 485,
+            "decoded": 1266
+          }
+        ],
+        "backend": "worker",
+        "canvases": [
+          {
+            "id": "corridor-canvas",
+            "width": 1280,
+            "height": 800
+          },
+          {
+            "id": "corridor-particles",
+            "width": 1280,
+            "height": 800
+          },
+          {
+            "id": "case-view",
+            "width": 900,
+            "height": 390
+          }
+        ],
+        "csp": [],
+        "dom": 1732
+      },
+      "errors": []
+    }
+  ],
+  "visual": [],
+  "memory": [],
+  "errors": [],
+  "inventory": {
+    "before": {
+      "total": 5657653,
+      "js": 383421,
+      "assets": 266,
+      "homeHTML": 168449,
+      "homeHTMLGzip": 35578
+    },
+    "after": {
+      "total": 5216097,
+      "js": 135583,
+      "assets": 256,
+      "homeHTML": 168472,
+      "homeHTMLGzip": 35086
+    }
+  }
+}

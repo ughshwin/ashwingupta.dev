@@ -1,0 +1,44 @@
+{
+  "files": {
+    "src/styles/instruments.css": {
+      "previous": "b646a42b4cfc54057507dec88ac2408c4af79d5f83049c00d87f8e5d645ef09a",
+      "approved": "769d70c144e9b3ba7dd3b108079fb76b25fcf8e3d20d270fd44fd85b05dc57b6",
+      "reason": "Semantic editorial, technical and body type roles; contrast-tested copper text and display accents; existing responsive geometry retained. About narrative intro and practice share one grid row; desktop top alignment and unchanged mobile stack verified. Preserve the full-width caption in the existing enhanced mobile stacked-table layout; verified all study readers.",
+      "priorApproved": "fd7128d86f12a768f6a20b76569bb2289482fdf47e00b187e0baf5ddbf7100e5",
+      "priorApprovals": [
+        "5ae10614875d032463d6a048e5454e3ea65bd725e2a821e542b30c3a9b421742",
+        "fd7128d86f12a768f6a20b76569bb2289482fdf47e00b187e0baf5ddbf7100e5"
+      ]
+    },
+    "src/layouts/InstrumentsLayout.astro": {
+      "previous": "ef21ffec70feb61f9904a40c290498c6cfe3f7aa92f9cb4687321b16bd06f609",
+      "approved": "ec12bcf1c7bc3e6cbd6097fc61de9828b06084282b3fb7fed1e96e9b0c0a894c",
+      "reason": "Preload the upright Latin editorial face only on the article routes."
+    },
+    "src/components/static/PortfolioHome.astro": {
+      "previous": "1d1c360ea99bab0bf7b3ad24550d43fa0cc7e266c24436a672939d58f01658e3",
+      "approved": "814d377b7765534579ee5af24ab7b09cd6f95590f12673e45a27b2a9e0db5930",
+      "reason": "Accent the surname without changing the heading text, order or display face. About narrative intro and practice share one grid row; desktop top alignment and unchanged mobile stack verified. Experience disclosures start collapsed with the corresponding assembled model. Skills categories and Writing previews now share the compact, assembled initial mode without changing existing interactions.",
+      "priorApproved": "283db6dc89f179ed88357b477e0384f9508891432b50a0449690d521ea4fec56",
+      "priorApprovals": [
+        "b5888be25f058e43b52f2b31be41b8e582638afa0c4b239fbdd65058f5006194",
+        "2c9cb9cf121bb61883e071f3ac8d97355909ee145ad2443f2b147292e00f68c9",
+        "283db6dc89f179ed88357b477e0384f9508891432b50a0449690d521ea4fec56"
+      ]
+    }
+  },
+  "additionalFiles": {
+    "src/styles/portfolio-fonts.css": {
+      "approved": "5a0ceb91022a04b20af5af7899c97dd5c30f225b328dc7d8c8cb9dddef9be28e",
+      "reason": "Single immutable local source for the active typefaces, including legacy article and study stylesheets."
+    },
+    "src/styles/fonts.css": {
+      "approved": "5091eb2a633fb0a248be7979081a9c4b55a72ed0a968a819e7bc021c493050e5",
+      "reason": "Single immutable local source for the active typefaces, including legacy article and study stylesheets."
+    },
+    "src/components/instruments/Viewer.astro": {
+      "approved": "2bc3cf932ab4769a954be3c4dfc291b9bbe2f42259ed53ca00d68212004911f3",
+      "reason": "Server-rendered initial model mode, accessible button label and range value agree with the native disclosure defaults."
+    }
+  }
+}

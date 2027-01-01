@@ -1,0 +1,196 @@
+{
+  "mode": "memory",
+  "date": "2026-12-28T21:20:14.105Z",
+  "notes": "matched loopback gzip; platform telemetry stubs; single browser per profile; rAF callbacks, not presented frames; baseline unchanged artifact",
+  "runs": [],
+  "visual": [],
+  "memory": [
+    {
+      "label": "before",
+      "cycle": 0,
+      "heap": 3,
+      "documents": 9,
+      "nodes": 3854,
+      "jsEventListeners": 455,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492814502.1,
+      "route": "/"
+    },
+    {
+      "label": "before",
+      "cycle": 1,
+      "heap": 3.6,
+      "documents": 9,
+      "nodes": 3860,
+      "jsEventListeners": 454,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492814502.1,
+      "route": "/"
+    },
+    {
+      "label": "before",
+      "cycle": 2,
+      "heap": 3.84,
+      "documents": 9,
+      "nodes": 3860,
+      "jsEventListeners": 454,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492814502.1,
+      "route": "/"
+    },
+    {
+      "label": "before",
+      "cycle": 3,
+      "heap": 3.87,
+      "documents": 9,
+      "nodes": 3860,
+      "jsEventListeners": 454,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492814502.1,
+      "route": "/"
+    },
+    {
+      "label": "before",
+      "cycle": 4,
+      "heap": 3.94,
+      "documents": 9,
+      "nodes": 3860,
+      "jsEventListeners": 454,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492814502.1,
+      "route": "/"
+    },
+    {
+      "label": "before",
+      "detached": [
+        {
+          "root": "CANVAS",
+          "childCount": 0,
+          "retained": 1,
+          "attributes": [
+            "width",
+            "969",
+            "height",
+            "766"
+          ]
+        },
+        {
+          "root": "DIV",
+          "childCount": 0,
+          "retained": 1,
+          "attributes": []
+        },
+        {
+          "root": "CANVAS",
+          "childCount": 0,
+          "retained": 1,
+          "attributes": [
+            "height",
+            "48",
+            "width",
+            "48"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "after",
+      "cycle": 0,
+      "heap": 2.31,
+      "documents": 9,
+      "nodes": 3851,
+      "jsEventListeners": 311,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492821887.1,
+      "route": "/"
+    },
+    {
+      "label": "after",
+      "cycle": 1,
+      "heap": 2.65,
+      "documents": 9,
+      "nodes": 3857,
+      "jsEventListeners": 312,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492821887.1,
+      "route": "/"
+    },
+    {
+      "label": "after",
+      "cycle": 2,
+      "heap": 2.84,
+      "documents": 9,
+      "nodes": 3857,
+      "jsEventListeners": 312,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492821887.1,
+      "route": "/"
+    },
+    {
+      "label": "after",
+      "cycle": 3,
+      "heap": 2.91,
+      "documents": 9,
+      "nodes": 3857,
+      "jsEventListeners": 312,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492821887.1,
+      "route": "/"
+    },
+    {
+      "label": "after",
+      "cycle": 4,
+      "heap": 2.92,
+      "documents": 9,
+      "nodes": 3857,
+      "jsEventListeners": 312,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492821887.1,
+      "route": "/"
+    },
+    {
+      "label": "after",
+      "detached": [
+        {
+          "root": "CANVAS",
+          "childCount": 0,
+          "retained": 1,
+          "attributes": [
+            "width",
+            "969",
+            "height",
+            "766"
+          ]
+        }
+      ]
+    }
+  ],
+  "interactions": [],
+  "errors": [],
+  "inventory": {
+    "before": {
+      "total": 5657653,
+      "js": 383421,
+      "assets": 266,
+      "homeHTML": 168449,
+      "homeHTMLGzip": 35578
+    },
+    "after": {
+      "total": 5217824,
+      "js": 140190,
+      "assets": 256,
+      "homeHTML": 168152,
+      "homeHTMLGzip": 35065
+    }
+  }
+}

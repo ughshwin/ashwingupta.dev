@@ -1,4 +1,18 @@
 {
+  "only-the-layers-changed": {
+    "slug": "only-the-layers-changed",
+    "title": "Only the Layers Changed",
+    "subtitle": "On design, systems engineering, and making a website feel like me again.",
+    "tags": [
+      "Design",
+      "Engineering",
+      "Portfolio"
+    ],
+    "excerpt": "From the cosmos to a static technical review and back to a design with character. On the instinct that connects human–system interaction to systems engineering, and the cost of keeping the experience intact.",
+    "datePublished": "2026-12-29",
+    "source": "Written and added to the portfolio on 29 December 2026 at the site owner’s request.",
+    "descriptionTemplate": "Ashwin Gupta on the continuity between design and backend systems engineering, rebuilding his portfolio with engineering renders, and measuring performance without sacrificing motion."
+  },
   "what-it-takes-to-leave-a-system-alone": {
     "slug": "what-it-takes-to-leave-a-system-alone",
     "title": "What It Takes to Leave a System Alone",

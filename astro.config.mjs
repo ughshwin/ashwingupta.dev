@@ -12,8 +12,6 @@ export default defineConfig({
   integrations: [
     react(),
     sitemap({
-      changefreq: "weekly",
-      priority: 0.7,
       // Include only authoritative documents, never section aliases or redirects.
       filter: (page) => {
         const pathname = new URL(page).pathname.replace(/\/$/, "") || "/";
@@ -21,7 +19,7 @@ export default defineConfig({
       },
       serialize(item) {
         if (item.url === "https://www.ashwingupta.dev/") {
-          return { ...item, priority: 1.0, changefreq: "weekly" };
+          return item;
         }
         return { ...item, url: item.url.replace(/\/$/, "") };
       },

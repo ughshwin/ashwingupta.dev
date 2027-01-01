@@ -1,0 +1,79 @@
+/* Applied only by the local preview server. Baseline CSS remains untouched. */
+/* Match the dark corridor's surface lightness in the opposite direction. The
+   root token drives the canvas, masthead and controls together. */
+@media screen {
+  html:not([data-theme="dark"]):has(body[data-background-study="dual-space"]) {
+    --paper:#e5e6e4; --wash:#dcdfdc; --line:#bfc2bd; --muted:#353934;
+  }
+}
+body[data-background-study]:not([data-background-study="baseline"]) {
+  isolation: isolate;
+}
+body[data-background-study]:not([data-background-study="baseline"]) > main,
+body[data-background-study]:not([data-background-study="baseline"]) #static-home,
+body[data-background-study]:not([data-background-study="baseline"]) #main .chapter.inked,
+body[data-background-study]:not([data-background-study="baseline"]) > footer.inked {
+  background-color: transparent;
+}
+#background-study-canvas {
+  position: fixed; inset: 0; width: 100%; height: 100%;
+  pointer-events: none; z-index: -1;
+}
+/* Preview-only: the corridor's localized canvas blur replaces the flat
+   label backing and tinted model-floor halo, not meaningful controls. */
+body[data-background-study="dual-space"] .main-view .pins > * {background:transparent;}
+body[data-background-study="dual-space"] .viewer .floor {background:none;}
+#background-study-blur {position:fixed;inset:0;pointer-events:none;z-index:-1;display:none;}
+body[data-background-study="dual-space"] #background-study-blur {display:block;}
+#background-study-blur .background-blur-zone {
+  position:absolute;
+  background:transparent;
+  -webkit-backdrop-filter:blur(var(--blur-radius));backdrop-filter:blur(var(--blur-radius));
+  mask-image:linear-gradient(90deg,transparent,#000 var(--feather-x),#000 calc(100% - var(--feather-x)),transparent),linear-gradient(0deg,transparent,#000 var(--feather-y),#000 calc(100% - var(--feather-y)),transparent);
+  mask-composite:intersect;
+}
+#background-study-blur .background-blur-zone[hidden] {display:none!important;}
+#background-studio {
+  position: fixed; bottom: 18px; left: 18px; z-index: 30;
+  width: min(394px, calc(100vw - 36px));
+  border: 1px solid #85867d; border-radius: 10px;
+  background: var(--paper); color: var(--ink);
+  font: 400 14px/1.4 Geist, Arial, sans-serif;
+  box-shadow: 0 8px 28px #15170d24; overflow: hidden;
+}
+#background-studio [hidden] { display: none!important; }
+#background-studio .studio-top, #background-studio .studio-row {
+  display: flex; align-items: center; gap: 8px;
+}
+#background-studio .studio-top {
+  padding: 9px 12px; justify-content: space-between; border-bottom: 1px solid var(--line);
+}
+#background-studio .studio-title {font-size: 14px; font-weight: 600;}
+#background-studio .studio-body {padding: 11px 12px 13px; display: grid; gap: 10px;}
+#background-studio .studio-row {width: 100%;}
+#background-studio select {
+  flex: 1; min-width: 0; height: 40px; border-radius: 4px;
+  padding: 0 8px; border: 1px solid var(--strong);
+  color: var(--ink); background: var(--paper); font: 500 14px Geist,Arial,sans-serif;
+}
+#background-studio button {
+  min-height: 36px; min-width: 36px; padding: 5px 10px;
+  border: 1px solid var(--strong); border-radius: 4px;
+  color: var(--ink); font-weight: 500; background: var(--paper);
+}
+#background-studio button:hover {color:var(--accent); border-color:var(--accent);}
+#background-studio :is(button,select,input):focus-visible {outline: 2px solid var(--focus); outline-offset: 2px;}
+#background-studio p {margin:0;color:var(--muted);font-size:13px;min-height:36px;}
+#background-studio input[type=range] {min-width:0; flex:1; accent-color:var(--accent);}
+#background-studio label {font-size:13px; white-space:nowrap;}
+#background-studio .studio-output {width: 39px; text-align: right; font-variant-numeric: tabular-nums;}
+#background-studio[data-minimized] {width:auto;}
+#background-studio[data-minimized] .studio-top {border:0; gap: 12px;}
+@media(max-width:680px) {
+  #background-studio {left:9px;bottom:9px;width:calc(100vw - 18px);}
+  #background-studio[data-minimized] {width:auto;max-width:calc(100vw - 74px);}
+}
+@media print { #background-studio,#background-study-canvas,#background-study-blur {display:none!important;} }
+
+
+

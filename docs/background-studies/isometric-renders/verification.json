@@ -1,0 +1,55 @@
+{
+  "results": [
+    {
+      "theme": "light",
+      "staticContrast": {
+        "#hero h1": 12.09,
+        "#hero .role": 12.33,
+        "#hero .dek": 5.68
+      },
+      "pointerContrast": {
+        "#hero h1": 11.84,
+        "#hero .role": 11.61,
+        "#hero .dek": 5.73
+      },
+      "timing": {
+        "paintCount": 40,
+        "medianIntervalMs": 16.7,
+        "spanMs": 732.9,
+        "scrollY": 540
+      },
+      "layout": true,
+      "phone": true,
+      "pause": true,
+      "depthSwitch": true
+    },
+    {
+      "theme": "dark",
+      "staticContrast": {
+        "#hero h1": 11.69,
+        "#hero .role": 11.88,
+        "#hero .dek": 7.67
+      },
+      "pointerContrast": {
+        "#hero h1": 11.2,
+        "#hero .role": 10.88,
+        "#hero .dek": 7.78
+      },
+      "timing": {
+        "paintCount": 32,
+        "medianIntervalMs": 21.6,
+        "spanMs": 745.7,
+        "scrollY": 540
+      },
+      "layout": true,
+      "phone": true,
+      "pause": true,
+      "depthSwitch": true
+    }
+  ],
+  "wide": true,
+  "case": true,
+  "offline": true,
+  "network": [],
+  "errors": []
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "theme": "light",
+    "id": "voxel-relief",
+    "meanInkDelta": 14.194,
+    "strongPixelPercent": 17.231,
+    "offNeutralAxisPercent": 0,
+    "contrasts": {
+      "#hero h1": 11.05,
+      "#hero .role": 13.94,
+      "#hero .dek": 6.32
+    }
+  },
+  {
+    "theme": "light",
+    "id": "routing-space",
+    "meanInkDelta": 3.469,
+    "strongPixelPercent": 5.284,
+    "offNeutralAxisPercent": 0,
+    "contrasts": {
+      "#hero h1": 9.9,
+      "#hero .role": 9.9,
+      "#hero .dek": 6.25
+    }
+  },
+  {
+    "theme": "dark",
+    "id": "voxel-relief",
+    "meanInkDelta": 12.098,
+    "strongPixelPercent": 16.254,
+    "offNeutralAxisPercent": 0,
+    "contrasts": {
+      "#hero h1": 10.36,
+      "#hero .role": 14.14,
+      "#hero .dek": 8.89
+    }
+  },
+  {
+    "theme": "dark",
+    "id": "routing-space",
+    "meanInkDelta": 2.956,
+    "strongPixelPercent": 3.159,
+    "offNeutralAxisPercent": 0,
+    "contrasts": {
+      "#hero h1": 8.46,
+      "#hero .role": 8.46,
+      "#hero .dek": 8.69
+    }
+  }
+]

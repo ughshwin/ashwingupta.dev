@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "theme": "dark",
+      "contrast": {
+        "#hero h1": 5.5,
+        "#hero .role": 12.73,
+        "#hero .dek": 7.92
+      },
+      "mobileContrast": {
+        "#hero h1": 10.19,
+        "#hero .role": 7.58,
+        "#hero .dek": 5.16
+      },
+      "blur": [
+        {
+          "selector": "#hero .bio",
+          "energyBefore": 532328,
+          "energyRatio": 0.9680460167415579,
+          "edgeRatio": 0.30954624349119764
+        },
+        {
+          "selector": "#hero .viewer .viewport",
+          "energyBefore": 470276,
+          "energyRatio": 0.9962086094123451,
+          "edgeRatio": 0.5563797413324638
+        }
+      ],
+      "duration": {
+        "count": 64,
+        "medianMs": 4.2
+      },
+      "scroll": true,
+      "pause": true,
+      "reducedMotion": true,
+      "mobile": true,
+      "unchangedLayout": true,
+      "themeToggle": true,
+      "paletteIsolation": true
+    },
+    {
+      "theme": "light",
+      "contrast": {
+        "#hero h1": 5.3,
+        "#hero .role": 10.72,
+        "#hero .dek": 7.15
+      },
+      "mobileContrast": {
+        "#hero h1": 8.97,
+        "#hero .role": 6.83,
+        "#hero .dek": 5.08
+      },
+      "blur": [
+        {
+          "selector": "#hero .bio",
+          "energyBefore": 778052,
+          "energyRatio": 1.0156274901934574,
+          "edgeRatio": 0.2857271531768478
+        },
+        {
+          "selector": "#hero .viewer .viewport",
+          "energyBefore": 686547,
+          "energyRatio": 0.9950374846878655,
+          "edgeRatio": 0.569018696178907
+        }
+      ],
+      "duration": {
+        "count": 64,
+        "medianMs": 4.2
+      },
+      "scroll": true,
+      "pause": true,
+      "reducedMotion": true,
+      "mobile": true,
+      "unchangedLayout": true,
+      "themeToggle": true,
+      "paletteIsolation": true
+    }
+  ],
+  "wide": true,
+  "case": true,
+  "offline": true,
+  "network": [],
+  "errors": []
+}

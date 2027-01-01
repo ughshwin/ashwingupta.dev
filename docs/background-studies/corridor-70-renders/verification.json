@@ -1,0 +1,71 @@
+{
+  "checks": [
+    {
+      "theme": "dark",
+      "contrast": {
+        "#hero h1": 5.5,
+        "#hero .role": 12.73,
+        "#hero .dek": 7.92
+      },
+      "blur": [
+        {
+          "selector": "#hero .bio",
+          "energyBefore": 532328,
+          "energyRatio": 0.9680460167415579,
+          "edgeRatio": 0.30954624349119764
+        },
+        {
+          "selector": "#hero .viewer .viewport",
+          "energyBefore": 470276,
+          "energyRatio": 0.9962086094123451,
+          "edgeRatio": 0.5563797413324638
+        }
+      ],
+      "duration": {
+        "count": 64,
+        "medianMs": 4.2
+      },
+      "scroll": true,
+      "pause": true,
+      "reducedMotion": true,
+      "mobile": true,
+      "unchangedLayout": true
+    },
+    {
+      "theme": "light",
+      "contrast": {
+        "#hero h1": 9.2,
+        "#hero .role": 13.31,
+        "#hero .dek": 5.9
+      },
+      "blur": [
+        {
+          "selector": "#hero .bio",
+          "energyBefore": 682718,
+          "energyRatio": 1.009557386798063,
+          "edgeRatio": 0.2696994806087185
+        },
+        {
+          "selector": "#hero .viewer .viewport",
+          "energyBefore": 593051,
+          "energyRatio": 0.9888879708490501,
+          "edgeRatio": 0.5683517843532333
+        }
+      ],
+      "duration": {
+        "count": 64,
+        "medianMs": 4.2
+      },
+      "scroll": true,
+      "pause": true,
+      "reducedMotion": true,
+      "mobile": true,
+      "unchangedLayout": true
+    }
+  ],
+  "wide": true,
+  "case": true,
+  "offline": true,
+  "network": [],
+  "errors": []
+}

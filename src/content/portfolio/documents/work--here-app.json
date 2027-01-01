@@ -1,14 +1,14 @@
 {
   "metadata": {
     "canonical": "{{origin}}{{projects.here-app.href}}",
-    "baselayout_title": "{{projects.here-app.metrics.languagesSupported}}-Language Vehicle Intelligence - HDFC ERGO | {{profile.name}}",
+    "baselayout_title": "{{projects.here-app.displayName}} - {{projects.here-app.metrics.languagesSupported}}-Language Vehicle Intelligence - HDFC ERGO | {{profile.name}}",
     "baselayout_description": "Multilingual RAG for vehicle intelligence at HDFC ERGO. {{projects.here-app.metrics.factualAccuracy}} factual accuracy across {{projects.here-app.metrics.languagesSupported}} languages. Case study.",
-    "schema_name": "{{projects.here-app.metrics.languagesSupported}}-Language Vehicle Intelligence - HDFC ERGO"
+    "schema_name": "{{projects.here-app.displayName}} - {{projects.here-app.metrics.languagesSupported}}-Language Vehicle Intelligence - HDFC ERGO"
   },
   "blocks": {
-    "intro_back_link": "← Back to featured",
-    "intro_cs_context_badge": "Client Delivery • {{experience.gida.company}} / HDFC ERGO",
-    "header_title": "{{projects.here-app.metrics.languagesSupported}}-Language Vehicle Intelligence - Multilingual RAG at Enterprise Scale",
+    "intro_back_link": "← Back to projects",
+    "intro_cs_context_badge": "Client Delivery / {{experience.gida.company}} / HDFC ERGO",
+    "header_title": "{{projects.here-app.displayName}} - {{projects.here-app.metrics.languagesSupported}}-Language Vehicle Intelligence - Multilingual RAG at Enterprise Scale",
     "header_subtitle": "Vehicle specification queries answered accurately across {{projects.here-app.metrics.languagesSupported}} languages. QA-gated retrieval grounded in a single structured source of truth.",
     "the_problem_cs_section_title": "The Problem",
     "the_problem_cs_body": "HDFC ERGO needed vehicle intelligence that could answer precise specification queries across their entire product catalogue - and answer them correctly, in the user's language, every time. Standard chatbot approaches failed: the same query in different languages returned contradictory results, creating a trust problem at scale.",
@@ -32,7 +32,7 @@
     "outcomes_span": "© 2026 {{profile.name}} • {{profile.headline}} • {{profile.location.city}}, {{profile.location.country}}"
   },
   "links": {
-    "back_to_section": "/#featured"
+    "back_to_section": "/#project-here-app"
   },
   "diagrams": {},
   "data": {

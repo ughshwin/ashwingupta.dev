@@ -168,6 +168,7 @@ scripts
 .cursorrules
 verify_shots*
 AGENTS.md
+!/AGENTS.md
 CLAUDE.md
 GEMINI.md
 PROJECT_EVOLUTION.md
@@ -216,7 +217,58 @@ ruvector.db-*
 !/scripts/sync-discovery.mjs
 
 !/scripts/test-content-render.mjs
+!/scripts/test-instruments.mjs
+!/scripts/test-corridor-geometry.mjs
+!/scripts/test-corridor-browser.mjs
+!/scripts/test-diagram-viewer.mjs
+!/scripts/test-home-refinements.mjs
+!/scripts/test-layer-handoff.mjs
+!/scripts/test-workbenches.mjs
+!/scripts/test-consistency.mjs
+!/scripts/test-study-reader.mjs
+!/scripts/test-typography.mjs
+
+# Reproducible browser screenshots; keep the interactive source and test record.
+/docs/instruments/workbench-renders/*.png
+/docs/whole-site/consistency-audit/*.png
+/docs/whole-site/study-overview-renders/*.png
+/docs/whole-site/study-persistence-preview.png
+/docs/whole-site/impact-instrument-renders/*.png
 
 # The portfolio catalogue replaces the legacy JSON maps in src/data.
 !/src/content/
 !/src/content/portfolio/
+
+# Local recoverable snapshots of discarded work (never ship or commit)
+/.portfolio-backups/
+
+
+!/scripts/test-url-pinning.mjs
+
+!/scripts/check-static-diagrams.mjs
+!/scripts/generate-static-diagrams.mjs
+!/scripts/discovery-contract.mjs
+!/scripts/verify-release.mjs
+!/scripts/test-release.mjs
+!/scripts/verify-release-live.mjs
+!/scripts/test-release-browser.mjs
+!/scripts/check-external-live.mjs
+!/scripts/sync-csp.mjs
+!/scripts/verify-preview-live.mjs
+!/scripts/audit-performance.mjs
+
+!/scripts/compare-performance.mjs
+!/scripts/prune-build-assets.mjs
+
+!/scripts/summarize-performance.mjs
+!/scripts/test-prune-build-assets.mjs
+
+!/scripts/test-corridor-cadence.mjs
+!/scripts/impact-instrument-scenes.mjs
+!/scripts/generate-impact-instruments.mjs
+!/scripts/test-impact-instruments.mjs
+
+!/scripts/audit-mobile-rendering.mjs
+
+# Astro generates local build and dev state.
+/.astro/

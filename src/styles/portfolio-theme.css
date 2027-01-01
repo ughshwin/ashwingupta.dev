@@ -50,6 +50,8 @@ body.review-edition .rv-rail nav a[aria-current="location"] > span:is(:first-chi
 }
 
 .portfolio-logo { display: contents; }
+/* A picture source selects the image asset; it is not a visual flex/grid item. */
+.portfolio-logo > source { display: none; }
 
 .site-masthead-actions {
   display: flex;

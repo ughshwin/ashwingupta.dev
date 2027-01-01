@@ -1,0 +1,732 @@
+[
+  {
+    "id": "hsbc-voice",
+    "model": 0,
+    "category": "Production",
+    "by": "{{experience.coforge.company}} / HSBC",
+    "description": "I rebuilt the voice AI infrastructure for HSBC’s conversational AI platform.",
+    "outcome": "{{projects.hsbc-voice.metrics.concurrentSessions}} concurrent sessions",
+    "parts": [
+      {
+        "name": "Capsule",
+        "topic": "Call limit",
+        "section": "reading-2",
+        "note": "A single saturated core limited the original VM. The other cores sat idle.",
+        "metrics": [
+          {
+            "value": "20",
+            "label": "Concurrent calls per VM before scaling"
+          },
+          {
+            "value": "1 of 32",
+            "label": "CPU cores fully used"
+          }
+        ]
+      },
+      {
+        "name": "Yoke",
+        "topic": "Scaling",
+        "section": "reading-4",
+        "note": "Pinning processes to separate cores freed each event loop to run calls as coroutines.",
+        "metrics": [
+          {
+            "value": "{{projects.hsbc-voice.metrics.sessionCapacityMultiplier}}",
+            "label": "Session capacity per VM"
+          },
+          {
+            "value": "{{projects.hsbc-voice.metrics.concurrentSessions}}",
+            "label": "Concurrent sessions across the platform"
+          }
+        ]
+      },
+      {
+        "name": "Stand",
+        "topic": "Tracing",
+        "section": "reading-5",
+        "note": "The correlator joins logs across services so the operator can trace where a call failed.",
+        "metrics": [
+          {
+            "value": "{{projects.hsbc-voice.metrics.correlatedLogLines}}",
+            "label": "Log lines correlated"
+          },
+          {
+            "value": "{{projects.hsbc-voice.metrics.logCorrelationTime}}",
+            "label": "Time to build the trace dashboard"
+          }
+        ]
+      }
+    ],
+    "symbol": "M15 9a5 5 0 0 1 10 0v10a5 5 0 0 1-10 0z M10 15v4a10 10 0 0 0 20 0v-4 M20 29v6M14 35h12M16 11h8M16 15h8M16 19h8"
+  },
+  {
+    "id": "controla",
+    "model": 1,
+    "category": "Tools",
+    "by": "Local inference",
+    "description": "I’m building a router that learns from previous inference requests.",
+    "outcome": "19 backends",
+    "parts": [
+      {
+        "name": "Enclosure",
+        "topic": "Routing",
+        "section": "reading-1",
+        "note": "The router classifies each request by task and complexity before it chooses a backend.",
+        "metrics": [
+          {
+            "value": "10",
+            "label": "Task categories"
+          },
+          {
+            "value": "3",
+            "label": "Complexity levels"
+          }
+        ]
+      },
+      {
+        "name": "Switch",
+        "topic": "Scoring",
+        "section": "reading-2",
+        "note": "Scores are deterministic. The routing policy learns from latency, failures and throughput.",
+        "metrics": [
+          {
+            "value": "6",
+            "label": "Scoring dimensions"
+          },
+          {
+            "value": "3",
+            "label": "Signals in the routing policy"
+          }
+        ]
+      },
+      {
+        "name": "Connections",
+        "topic": "Backends",
+        "section": "reading-3",
+        "note": "One API handles text, speech, images, embeddings, vision and reasoning on local hardware.",
+        "metrics": [
+          {
+            "value": "19",
+            "label": "Local backends"
+          },
+          {
+            "value": "7",
+            "label": "Supported modalities"
+          }
+        ]
+      }
+    ],
+    "symbol": "M4 11h32v16H4z M4 11l6-5h20l6 5 M9 18h5v5H9zM18 18h5v5h-5zM27 18h5v5h-5zM11 23v10m18-10v10"
+  },
+  {
+    "id": "pinns",
+    "model": 2,
+    "category": "Research",
+    "by": "BMSCE / CellStrat",
+    "description": "I combined observed data with physical constraints to model heat, flow and bending.",
+    "outcome": "6 benchmarks",
+    "parts": [
+      {
+        "name": "Clamp",
+        "topic": "Constraints",
+        "section": "reading-1",
+        "note": "Fluid dynamics, structural mechanics and heat transfer each impose different physical constraints.",
+        "metrics": [
+          {
+            "value": "3",
+            "label": "Physics domains tested"
+          }
+        ]
+      },
+      {
+        "name": "Beam",
+        "topic": "Training",
+        "section": "reading-2",
+        "note": "One term fits the observations. The other penalizes violations of the governing equation.",
+        "metrics": [
+          {
+            "value": "2",
+            "label": "Loss terms per training step"
+          }
+        ]
+      },
+      {
+        "name": "Load",
+        "topic": "Benchmarks",
+        "section": "reading-3",
+        "note": "Tests covered fluid flow, column and beam deflection, and heat transfer.",
+        "metrics": [
+          {
+            "value": "6",
+            "label": "Validation benchmarks"
+          }
+        ]
+      }
+    ],
+    "symbol": "M5 32V7h6v25H5z M11 10h25M28 10v9M23 19h10v5H23z M22 27h12M22 30h12 M3 35h14"
+  },
+  {
+    "id": "scholaros",
+    "model": 3,
+    "category": "Tools",
+    "by": "Research software",
+    "description": "I built a research workflow that traces claims back to their sources.",
+    "outcome": "{{projects.scholaros.metrics.deterministicServices}} deterministic services",
+    "parts": [
+      {
+        "name": "Sources",
+        "topic": "Sources",
+        "section": "reading-1",
+        "note": "The March 2026 validation run linked extracted claims to the evidence in the source documents.",
+        "metrics": [
+          {
+            "value": "{{projects.scholaros.metrics.validationChunks}}",
+            "label": "Source chunks processed in validation"
+          }
+        ]
+      },
+      {
+        "name": "Pages",
+        "topic": "Workflow",
+        "section": "reading-3",
+        "note": "The pipeline produced identical outputs for identical inputs during validation.",
+        "metrics": [
+          {
+            "value": "{{projects.scholaros.metrics.deterministicServices}}",
+            "label": "Deterministic services"
+          },
+          {
+            "value": "{{projects.scholaros.metrics.determinismRate}}",
+            "label": "Repeatability in validation"
+          }
+        ]
+      },
+      {
+        "name": "Lens",
+        "topic": "Findings",
+        "section": "reading-4",
+        "note": "The March 2026 run extracted claims and flagged contradictions for review.",
+        "metrics": [
+          {
+            "value": "{{projects.scholaros.metrics.validationClaims}}",
+            "label": "Claims extracted"
+          },
+          {
+            "value": "{{projects.scholaros.metrics.validationContradictions}}",
+            "label": "Contradictions detected"
+          }
+        ]
+      }
+    ],
+    "symbol": "M3 10c5-3 12-2 16 1 4-3 10-4 16-1v13M3 10v21c6-2 12-2 16 1V11M7 15h8M7 20h8M7 25h5 M29 24a6 6 0 1 1 0-12 6 6 0 0 1 0 12M33 23l5 6"
+  },
+  {
+    "id": "process-dashboard",
+    "model": 4,
+    "category": "Production",
+    "by": "{{experience.skan.company}}",
+    "description": "I built a reusable workspace for starting process studies.",
+    "outcome": "{{projects.process-dashboard.metrics.kickoffTime}} to start a study",
+    "parts": [
+      {
+        "name": "Frame",
+        "topic": "Workspace",
+        "section": "system",
+        "note": "One onboarding command sets up the workspace for a new study.",
+        "metrics": [
+          {
+            "value": "{{projects.process-dashboard.metrics.kickoffTime}}",
+            "label": "Study kickoff"
+          },
+          {
+            "value": "3–4 hrs",
+            "label": "Previous kickoff time"
+          }
+        ]
+      },
+      {
+        "name": "Rollers",
+        "topic": "Phases",
+        "section": "lifecycle",
+        "note": "The dashboard keeps the same process record from study through simulation and dataset delivery.",
+        "metrics": [
+          {
+            "value": "8",
+            "label": "Live process phases"
+          }
+        ]
+      },
+      {
+        "name": "Parcels",
+        "topic": "Evidence",
+        "section": "review",
+        "note": "The split view pairs case summaries with captured frames. A citation opens the supporting frames.",
+        "metrics": [
+          {
+            "value": "2",
+            "label": "Linked review panes"
+          }
+        ]
+      }
+    ],
+    "symbol": "M7 21h26a4 4 0 0 1 0 8H7a4 4 0 0 1 0-8 M8 29v5m24-5v5 M6 9h11v12H6zM23 9h11v12H23zM11 9v5M28 9v5M9 25h1m6 0h1m6 0h1m6 0h1"
+  },
+  {
+    "id": "process-execution",
+    "model": 13,
+    "category": "Tools",
+    "by": "{{experience.skan.company}}",
+    "description": "I removed hidden stalls and bounded failure modes in a 547-case process execution workload.",
+    "outcome": "{{projects.process-execution.metrics.firstAttempt}} first-attempt passes",
+    "parts": [
+      {
+        "name": "Action boundary",
+        "topic": "Hidden stalls",
+        "section": "stalls",
+        "note": "An optional focus operation waited on controls that had already been removed. Guarding their existence and enforcing bounded waits removed the hidden delay.",
+        "metrics": [
+          {
+            "value": "{{projects.process-execution.metrics.gapCountBefore}}",
+            "label": "Run 16: inter-step gaps over 15 s"
+          },
+          {
+            "value": "{{projects.process-execution.metrics.gapCountAfter}}",
+            "label": "Run 19: inter-step gaps over 15 s"
+          }
+        ]
+      },
+      {
+        "name": "Browser startup",
+        "topic": "Startup latency",
+        "section": "startup",
+        "note": "Local assets, one identity hash and output-indexing isolation removed launch and host-contention stalls.",
+        "metrics": [
+          {
+            "value": "{{projects.process-execution.metrics.maxStartupBefore}}",
+            "label": "Run 17: longest start wait"
+          },
+          {
+            "value": "{{projects.process-execution.metrics.maxStartupAfter}}",
+            "label": "Run 19: longest start wait"
+          }
+        ]
+      },
+      {
+        "name": "Worker pool",
+        "topic": "Execution throughput",
+        "section": "outcomes",
+        "note": "Summed case time measures execution independently of worker count; elapsed time benefited from both quicker cases and more admitted workers.",
+        "metrics": [
+          {
+            "value": "{{projects.process-execution.metrics.caseTimeBefore}}",
+            "label": "Run 16: summed case time"
+          },
+          {
+            "value": "{{projects.process-execution.metrics.caseTimeAfter}}",
+            "label": "Run 19: summed case time"
+          }
+        ]
+      }
+    ],
+    "symbol": "M5 9h30M5 17h30M5 25h30M5 33h30 M9 6v30 M15 9h8v8h6v8h4 M17 25v8 M26 17v16"
+  },
+  {
+    "id": "physclip",
+    "model": 5,
+    "category": "Research",
+    "by": "Scientific ML",
+    "description": "I paired symbolic equations with observed fields to identify physical regimes.",
+    "outcome": "Physics regime classification",
+    "parts": [
+      {
+        "name": "Emitter",
+        "topic": "Input",
+        "section": "reading-1",
+        "note": "The model pairs symbolic equations with measured or simulated fields.",
+        "metrics": [
+          {
+            "value": "2",
+            "label": "Input modalities"
+          }
+        ]
+      },
+      {
+        "name": "Prism",
+        "topic": "Alignment",
+        "section": "reading-2",
+        "note": "The encoders bring matching descriptions and observations closer together.",
+        "metrics": [
+          {
+            "value": "2",
+            "label": "Encoders"
+          },
+          {
+            "value": "1",
+            "label": "Shared latent space"
+          }
+        ]
+      },
+      {
+        "name": "Detector",
+        "topic": "Handoff",
+        "section": "reading-3",
+        "note": "The proposed pipeline observes a field, identifies its regime and passes the equation to a PINN.",
+        "metrics": [
+          {
+            "value": "3",
+            "label": "Proposed pipeline stages"
+          }
+        ]
+      }
+    ],
+    "symbol": "M20 6 8 30h24zM2 17h18l17-7M20 17l17 2M20 17l17 10"
+  },
+  {
+    "id": "agent-control",
+    "model": 6,
+    "category": "Tools",
+    "by": "Agent supervision",
+    "description": "I built a local supervisor that checks permissions before an agent acts.",
+    "outcome": "{{projects.agent-control.metrics.liveWorkflows}} live workflows passed",
+    "parts": [
+      {
+        "name": "Shackle",
+        "topic": "SDKs",
+        "section": "system",
+        "note": "Go, JavaScript or TypeScript, and Python clients share the same task policy.",
+        "metrics": [
+          {
+            "value": "3",
+            "label": "Client SDKs under one supervisor"
+          }
+        ]
+      },
+      {
+        "name": "Cylinder",
+        "topic": "Approval",
+        "section": "approach",
+        "note": "An approval applies to the action, target and payload. Changing any of them requires a fresh decision.",
+        "metrics": [
+          {
+            "value": "3",
+            "label": "Fields bound to each approval"
+          }
+        ]
+      },
+      {
+        "name": "Key",
+        "topic": "Recovery",
+        "section": "outcomes",
+        "note": "The live tests covered an approved repair and recovery after a denied deletion.",
+        "metrics": [
+          {
+            "value": "{{projects.agent-control.metrics.liveWorkflows}}",
+            "label": "Live workflows passed"
+          },
+          {
+            "value": "{{projects.agent-control.metrics.modelFreeTestFamilies}}",
+            "label": "Model-free test families passed"
+          }
+        ]
+      }
+    ],
+    "symbol": "M8 17h24v18H8zM12 17V12a8 8 0 0 1 16 0v5 M20 26a3 3 0 1 1 0-6 3 3 0 0 1 0 6v4"
+  },
+  {
+    "id": "here-app",
+    "model": 7,
+    "category": "Production",
+    "by": "{{experience.gida.shortCompany}} / HDFC ERGO",
+    "description": "I grounded multilingual vehicle answers in structured specifications.",
+    "outcome": "{{projects.here-app.metrics.languagesSupported}} languages",
+    "parts": [
+      {
+        "name": "Cabin",
+        "topic": "Language",
+        "section": "reading-2",
+        "note": "Each language uses the same vehicle data to avoid changing the meaning during translation.",
+        "metrics": [
+          {
+            "value": "{{projects.here-app.metrics.languagesSupported}}",
+            "label": "Supported languages"
+          }
+        ]
+      },
+      {
+        "name": "Body",
+        "topic": "Retrieval",
+        "section": "reading-3",
+        "note": "The assistant checks the retrieved specification before it generates a response.",
+        "metrics": [
+          {
+            "value": "{{projects.here-app.metrics.structuredSources}}",
+            "label": "Shared specification database"
+          }
+        ]
+      },
+      {
+        "name": "Wheels",
+        "topic": "Accuracy",
+        "section": "reading-4",
+        "note": "The accuracy figure covers vehicle specifications across the supported languages.",
+        "metrics": [
+          {
+            "value": "{{projects.here-app.metrics.factualAccuracy}}",
+            "label": "Factual accuracy on specification queries"
+          }
+        ]
+      }
+    ],
+    "symbol": "M3 26v-7l6-2 6-7h11l6 8 5 2v6h-4 M25 26H15M9 17h22M20 11v6M14 26a4 4 0 1 1-8 0 4 4 0 0 1 8 0 M33 26a4 4 0 1 1-8 0 4 4 0 0 1 8 0"
+  },
+  {
+    "id": "skill-recommendation-engine",
+    "model": 8,
+    "category": "Production",
+    "by": "{{experience.gida.shortCompany}} / Prismforce",
+    "description": "I used a weighted graph to match related skills without retraining for taxonomy changes.",
+    "outcome": "{{projects.skill-recommendation-engine.metrics.inferenceLatency}} inference",
+    "parts": [
+      {
+        "name": "Origins",
+        "topic": "Skills",
+        "section": "reading-1",
+        "note": "Adding a skill updates its connections while preserving existing paths.",
+        "metrics": [
+          {
+            "value": "{{projects.skill-recommendation-engine.metrics.taxonomyBatchRetraining}}",
+            "label": "Batch retraining runs per new skill"
+          }
+        ]
+      },
+      {
+        "name": "Links",
+        "topic": "Graph",
+        "section": "reading-2",
+        "note": "The team measured the 99th percentile under concurrent load on a single GPU.",
+        "metrics": [
+          {
+            "value": "{{projects.skill-recommendation-engine.metrics.inferenceLatency}}",
+            "label": "P99 inference latency"
+          },
+          {
+            "value": "1",
+            "label": "NVIDIA T4 in the load test"
+          }
+        ]
+      },
+      {
+        "name": "Matches",
+        "topic": "Relevance",
+        "section": "reading-3",
+        "note": "Weighting the relationships between skills improved how closely recommendations matched profiles.",
+        "metrics": [
+          {
+            "value": "{{projects.skill-recommendation-engine.metrics.recommendationRelevance}}",
+            "label": "Recommendation relevance"
+          }
+        ]
+      }
+    ],
+    "symbol": "M9 10l8 8m6 4 7 7m-7-11 7-7M9 30l8-8 M24 20a4 4 0 1 1-8 0 4 4 0 0 1 8 0M11 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0M35 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0M35 32a3 3 0 1 1-6 0 3 3 0 0 1 6 0M11 32a3 3 0 1 1-6 0 3 3 0 0 1 6 0"
+  },
+  {
+    "id": "azure-infra-docs",
+    "model": 9,
+    "category": "Production",
+    "by": "{{experience.coforge.company}}",
+    "description": "I turned live cloud inventory into infrastructure documentation.",
+    "outcome": "{{projects.azure-infra-docs.metrics.documentationTurnaround}} per project",
+    "parts": [
+      {
+        "name": "Rack A",
+        "topic": "Exports",
+        "section": "reading-1",
+        "note": "Engineers previously extracted details from subscription exports and drew diagrams by hand.",
+        "metrics": [
+          {
+            "value": "2–3 days",
+            "label": "Manual documentation per project"
+          }
+        ]
+      },
+      {
+        "name": "Network",
+        "topic": "Live state",
+        "section": "reading-2",
+        "note": "The pipeline reads live Azure resources using a subscription ID.",
+        "metrics": [
+          {
+            "value": "{{projects.azure-infra-docs.metrics.resourceGroupsPerEngagement}}",
+            "label": "Resource groups per engagement on average"
+          }
+        ]
+      },
+      {
+        "name": "Rack B",
+        "topic": "Turnaround",
+        "section": "reading-3",
+        "note": "The generated documents describe the deployed resources and include architecture diagrams.",
+        "metrics": [
+          {
+            "value": "{{projects.azure-infra-docs.metrics.documentationTurnaround}}",
+            "label": "Documentation per project"
+          },
+          {
+            "value": "{{projects.azure-infra-docs.metrics.fabricatedComponents}}",
+            "label": "Fabricated components"
+          }
+        ]
+      }
+    ],
+    "symbol": "M6 5h28v30H6zM6 15h28M6 25h28M10 10h10m-10 10h10m-10 10h10m9-20h1m-1 10h1m-1 10h1"
+  },
+  {
+    "id": "pageindexollama",
+    "model": 10,
+    "category": "Tools",
+    "by": "Local retrieval",
+    "description": "I decoupled document indexing from a single provider so it can run offline.",
+    "outcome": "Offline indexing",
+    "parts": [
+      {
+        "name": "Cabinet",
+        "topic": "Dependency",
+        "section": "reading-1",
+        "note": "PageIndex originally expected OpenAI’s completion format at every step of tree traversal.",
+        "metrics": [
+          {
+            "value": "1",
+            "label": "Required provider before the fork"
+          }
+        ]
+      },
+      {
+        "name": "Drawer",
+        "topic": "Providers",
+        "section": "reading-2",
+        "note": "The router normalizes completion signals across Ollama, llama.cpp and vLLM.",
+        "metrics": [
+          {
+            "value": "3",
+            "label": "Supported local runtimes"
+          }
+        ]
+      },
+      {
+        "name": "Documents",
+        "topic": "Offline use",
+        "section": "reading-3",
+        "note": "Ollama can build the document tree locally without a cloud credential.",
+        "metrics": [
+          {
+            "value": "0",
+            "label": "API keys for offline indexing"
+          }
+        ]
+      }
+    ],
+    "symbol": "M6 25V6h28v19M5 22h30v13H5zM10 22V11h10l3 4h7v7M16 28h8"
+  },
+  {
+    "id": "ashwingupta-dev",
+    "model": 11,
+    "category": "Tools",
+    "by": "Design and engineering",
+    "description": "I moved hundreds of animated elements to a single canvas.",
+    "outcome": "{{projects.ashwingupta-dev.metrics.javascriptReduction}} less JavaScript",
+    "parts": [
+      {
+        "name": "Display",
+        "topic": "Rendering",
+        "section": "reading-1",
+        "note": "The earlier portfolio moved individual CSS animations into a shared canvas.",
+        "metrics": [
+          {
+            "value": "{{projects.ashwingupta-dev.metrics.animatedNodesEliminated}}",
+            "label": "Animated DOM nodes removed"
+          }
+        ]
+      },
+      {
+        "name": "Stand",
+        "topic": "Layers",
+        "section": "reading-2",
+        "note": "One animation loop drives the effects between the environment and the interface.",
+        "metrics": [
+          {
+            "value": "3",
+            "label": "Rendering layers"
+          },
+          {
+            "value": "1",
+            "label": "Canvas animation loop"
+          }
+        ]
+      },
+      {
+        "name": "Input",
+        "topic": "Frame time",
+        "section": "reading-3",
+        "note": "These timings compare the original portfolio animation with its canvas rewrite.",
+        "metrics": [
+          {
+            "value": "{{projects.ashwingupta-dev.metrics.canvasFrameTime}}",
+            "label": "Canvas frame time"
+          },
+          {
+            "value": "18–25 ms",
+            "label": "Previous frame time"
+          }
+        ]
+      }
+    ],
+    "symbol": "M4 6h32v22H4zM20 28v6m-8 0h16 M15 12l-5 5 5 5m10-10 5 5-5 5m-4-11-3 12"
+  },
+  {
+    "id": "ncisct-2022",
+    "model": 12,
+    "category": "Research",
+    "by": "IJISET / NCISCT 2022",
+    "description": "I explored how to generate plausible alternatives for multiple-choice questions.",
+    "outcome": "Published paper",
+    "parts": [
+      {
+        "name": "Page",
+        "topic": "Passage",
+        "section": null,
+        "note": "BERT summarized the passage before the system picked nouns to build questions around.",
+        "metrics": [
+          {
+            "value": "~1,000",
+            "label": "Words in the test essay"
+          }
+        ]
+      },
+      {
+        "name": "Choices",
+        "topic": "Choices",
+        "section": null,
+        "note": "The system used WordNet and ConceptNet to find plausible alternatives to the correct answer.",
+        "metrics": [
+          {
+            "value": "2",
+            "label": "Sources for answer choices"
+          }
+        ]
+      },
+      {
+        "name": "Pencil",
+        "topic": "Questions",
+        "section": null,
+        "note": "Teachers reviewed the questions generated in this example after parameter tuning.",
+        "metrics": [
+          {
+            "value": "~20",
+            "label": "Questions generated from the essay"
+          }
+        ]
+      }
+    ],
+    "symbol": "M9 7H5v29h26V25M24 7h6v5M13 4h10v6H13zM11 16h8M11 21h5M10 27h2M18 30l2-6L33 11l4 4-13 13z"
+  }
+]

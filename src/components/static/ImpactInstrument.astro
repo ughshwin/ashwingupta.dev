@@ -1,0 +1,24 @@
+---
+import type { ImpactCategory } from '../../content/portfolio/impact';
+
+interface Props { area: ImpactCategory | 'overview' }
+const { area } = Astro.props;
+const instruments = {
+  overview: { title: 'Precision measurement bench', description: 'Open a result area to inspect its measurement head.', alt: 'A metal instrument chassis with seven interchangeable head connections.' },
+  scale: { title: 'Parallel flow manifold', description: 'Capacity, throughput and response time.', alt: 'Parallel metal flow channels and an analogue gauge mounted on the bench.' },
+  cost: { title: 'Resource balance', description: 'Work delivered against time and resources consumed.', alt: 'A beam balance with resource blocks on one tray and an output block on the other.' },
+  accuracy: { title: 'Calibration target', description: 'Precision, relevance and validation.', alt: 'A probe aligned with a concentric calibration target.' },
+  reliability: { title: 'Redundant signal paths', description: 'Operational resilience, recovery and repeatability.', alt: 'Two separate relay and signal routes on the same chassis.' },
+  reach: { title: 'Distribution hub', description: 'Languages, audiences and channels served.', alt: 'A central hub connected by radial branches to surrounding terminals.' },
+  systems: { title: 'Modular interface bay', description: 'Different capabilities brought together through common interfaces.', alt: 'Three interoperable modules with different physical connectors.' },
+  research: { title: 'Optical inspection bench', description: 'Investigation, validation and published evidence.', alt: 'An optical instrument focused on a specimen beside a stack of research papers.' },
+} satisfies Record<ImpactCategory | 'overview', { title: string; description: string; alt: string }>;
+const instrument = instruments[area];
+---
+<figure class="impact-instrument-view" data-impact-visual={area}>
+  <img src={`/instruments/impact/${area}.webp`} width="960" height="740" loading="lazy" decoding="async" alt={instrument.alt} />
+  <figcaption>
+    <strong>{instrument.title}</strong>
+    <span>{instrument.description}</span>
+  </figcaption>
+</figure>

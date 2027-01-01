@@ -41,13 +41,19 @@ export function verifyPortfolioData(root='src/content/portfolio') {
     if(p.publicationUrl)assert.equal(new URL(p.publicationUrl).protocol,'https:');
     for(const[key,value]of Object.entries(p.metrics??{}))nonempty(resolveReferences(value,facts),'Project metric '+id+'.'+key);
   }
+  const instrumentRecords=read('instruments');
+  unique(instrumentRecords.map(item=>item.id),'Complete project catalogue IDs');
+  assert.deepEqual(instrumentRecords.map(item=>item.id).sort(),Object.keys(projects.entries).sort(),'The complete instrument catalogue covers all project identities');
+  for(const item of instrumentRecords) {
+    assert.ok(!Object.hasOwn(item,'title'),'Do not duplicate canonical project names in the instrument catalogue: '+item.id);
+  }
   const projectCopy=read('copy/Projects');
   for(const tone of ['award','client','completed','development'])nonempty(projectCopy.statusLabels[tone],'Project status label '+tone);
   for(const id of projects.cardOrder){
     projectRef(id);const d=details[id];
     assert.equal(d.summary.length,projectCopy.summaryLabels.length,id+' summary has one item per narrative stage');
     assert.ok(d.bullets.length,id+' complete account');nonempty(d.logo,id+' logo');
-    assert.ok(['award','client','completed','development','team'].includes(d.statusTone),'Unknown project status '+id);
+    assert.ok(Object.hasOwn(projectCopy.statusLabels,d.statusTone),'Unknown project status '+id);
     for(const duplicate of ['github','status','devStatus'])assert.ok(!(duplicate in d),'Duplicate project field '+duplicate+' in '+id);
   }
   for(const section of ['featured','research']){
@@ -68,6 +74,7 @@ export function verifyPortfolioData(root='src/content/portfolio') {
     if(entry.liveStat)assert.ok(entry.liveStat in kaggle.recordedCounts,'Unknown live statistic');else nonempty(entry.value,'Impact value');
   }
   for(const count of Object.values(kaggle.recordedCounts))assert.ok(Number.isSafeInteger(count)&&count>=0,'Recorded Kaggle count');
+  assert.equal(typeof kaggle.liveEnabled,'boolean','Kaggle live integration requires explicit enablement');
   assert.match(kaggle.datasetRef,/^[\w-]+\/[\w-]+$/,'Kaggle identity');
   for(const[id,a]of Object.entries(articles)){
     assert.equal(id,a.slug);nonempty(a.title,'Article title');nonempty(a.source,'Publication provenance');
@@ -80,6 +87,7 @@ export function verifyPortfolioData(root='src/content/portfolio') {
   for(const token of ['{downloads}','{views}'])assert.ok(achievementCopy.kaggleMetricsTemplate.includes(token),'Achievement metric template needs '+token);
   for(const item of achievements){
     for(const field of ['id','icon','time'])nonempty(item[field],'Achievement '+field);
+    if(item.additionalIcons){assert.ok(Array.isArray(item.additionalIcons));for(const icon of item.additionalIcons)nonempty(icon,'Additional achievement icon');unique([item.icon,...item.additionalIcons],'Achievement icons');}
     if(item.live){assert.equal(item.live,'kaggle');nonempty(kaggle.datasetName,'Kaggle dataset display name');}
     else {nonempty(item.title,'Achievement title');nonempty(item.sub,'Achievement subtitle');}
   }

@@ -1,0 +1,2250 @@
+{
+  "mode": "stress",
+  "date": "2026-12-29T07:48:19.824Z",
+  "notes": "matched loopback gzip; platform telemetry stubs; single browser per profile; rAF callbacks, not presented frames; baseline unchanged artifact",
+  "runs": [
+    {
+      "label": "after",
+      "route": "/",
+      "profile": "stress",
+      "rate": 6,
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "initial": {
+        "navigation": {
+          "ttfb": 7.099999964237213,
+          "domInteractive": 206.39999997615814,
+          "dcl": 728.5999999642372,
+          "load": 782.0999999642372,
+          "htmlEncoded": 35065
+        },
+        "fcp": 620,
+        "lcp": 620,
+        "loadLongTasks": 4,
+        "loadBlockingEstimate": 444,
+        "cls": 0.0061440113671889784,
+        "groups": {
+          "js": {
+            "requests": 8,
+            "encoded": 57049,
+            "decoded": 136248
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 2,
+            "encoded": 13925,
+            "decoded": 59883
+          },
+          "image": {
+            "requests": 8,
+            "encoded": 29254,
+            "decoded": 74160
+          },
+          "platform-stub": {
+            "requests": 2,
+            "encoded": 58,
+            "decoded": 58
+          }
+        },
+        "fonts": [
+          "http://127.0.0.1:62534/fonts/geist-latin-wght-normal.woff2"
+        ],
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "encoded": 4771,
+            "decoded": 13983,
+            "transfer": 5071,
+            "delivery": ""
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "encoded": 29400,
+            "decoded": 29400,
+            "transfer": 29700,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "encoded": 12425,
+            "decoded": 55361,
+            "transfer": 12725,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/instruments.VueVJvgo.css",
+            "encoded": 1500,
+            "decoded": 4522,
+            "transfer": 1800,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "encoded": 67,
+            "decoded": 47,
+            "transfer": 367,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.D8iuzAXq.js",
+            "encoded": 7446,
+            "decoded": 16395,
+            "transfer": 7746,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/vector/guinness.svg",
+            "encoded": 11621,
+            "decoded": 27567,
+            "transfer": 11921,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/hsbc.svg",
+            "encoded": 200,
+            "decoded": 292,
+            "transfer": 500,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/coforge.svg",
+            "encoded": 1176,
+            "decoded": 2362,
+            "transfer": 1476,
+            "delivery": ""
+          },
+          {
+            "path": "/logos/spring.svg",
+            "encoded": 496,
+            "decoded": 834,
+            "transfer": 796,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/bmsce.svg",
+            "encoded": 12010,
+            "decoded": 34994,
+            "transfer": 12310,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/augment-ai.svg",
+            "encoded": 2131,
+            "decoded": 4630,
+            "transfer": 2431,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/kaggle.svg",
+            "encoded": 1135,
+            "decoded": 2215,
+            "transfer": 1435,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "encoded": 1124,
+            "decoded": 2493,
+            "transfer": 1424,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "encoded": 880,
+            "decoded": 1761,
+            "transfer": 1180,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.Bhatd29m.js",
+            "encoded": 23284,
+            "decoded": 60283,
+            "transfer": 23584,
+            "delivery": ""
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "encoded": 29,
+            "decoded": 29,
+            "transfer": 329,
+            "delivery": ""
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "encoded": 29,
+            "decoded": 29,
+            "transfer": 329,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/render-worker-IRVemczI.js",
+            "encoded": 4705,
+            "decoded": 9922,
+            "transfer": 5005,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/viewer.YY6w7aGX.js",
+            "encoded": 14772,
+            "decoded": 31364,
+            "transfer": 15072,
+            "delivery": ""
+          },
+          {
+            "path": "/favicon.svg",
+            "encoded": 485,
+            "decoded": 1266,
+            "transfer": 785,
+            "delivery": ""
+          }
+        ],
+        "backend": "worker",
+        "composite": "raster",
+        "canvases": [
+          {
+            "id": "corridor-canvas",
+            "width": 1366,
+            "height": 768
+          },
+          {
+            "id": "corridor-particles",
+            "width": 1366,
+            "height": 768
+          },
+          {
+            "id": "home",
+            "width": 929,
+            "height": 735
+          },
+          {
+            "id": "experience-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "inspect",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "paper-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "stack-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "writing-view",
+            "width": 1,
+            "height": 1
+          }
+        ],
+        "csp": [],
+        "dom": 1981
+      },
+      "idle": {
+        "count": 108,
+        "fps": 60,
+        "p95": 16.7,
+        "max": 16.8,
+        "taskPct": 8.56,
+        "scriptMs": 32.42,
+        "layoutMs": 0,
+        "longTasks": 0,
+        "maxTask": 0,
+        "elapsed": 1808.93,
+        "intervals": [
+          16.5,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.8,
+          16.8,
+          16.8,
+          16.8
+        ]
+      },
+      "scroll": {
+        "count": 108,
+        "fps": 60,
+        "p95": 16.8,
+        "max": 16.8,
+        "taskPct": 41.45,
+        "scriptMs": 292.39,
+        "layoutMs": 4.41,
+        "longTasks": 0,
+        "maxTask": 0,
+        "elapsed": 1817.7,
+        "intervals": [
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8
+        ]
+      },
+      "post": {
+        "navigation": {
+          "ttfb": 7.099999964237213,
+          "domInteractive": 206.39999997615814,
+          "dcl": 728.5999999642372,
+          "load": 782.0999999642372,
+          "htmlEncoded": 35065
+        },
+        "fcp": 620,
+        "lcp": 620,
+        "loadLongTasks": 4,
+        "loadBlockingEstimate": 444,
+        "cls": 0.0061440113671889784,
+        "groups": {
+          "js": {
+            "requests": 8,
+            "encoded": 57049,
+            "decoded": 136248
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 2,
+            "encoded": 13925,
+            "decoded": 59883
+          },
+          "image": {
+            "requests": 9,
+            "encoded": 29739,
+            "decoded": 75426
+          },
+          "platform-stub": {
+            "requests": 2,
+            "encoded": 58,
+            "decoded": 58
+          }
+        },
+        "fonts": [
+          "http://127.0.0.1:62534/fonts/geist-latin-wght-normal.woff2"
+        ],
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "encoded": 4771,
+            "decoded": 13983,
+            "transfer": 5071,
+            "delivery": ""
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "encoded": 29400,
+            "decoded": 29400,
+            "transfer": 29700,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "encoded": 12425,
+            "decoded": 55361,
+            "transfer": 12725,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/instruments.VueVJvgo.css",
+            "encoded": 1500,
+            "decoded": 4522,
+            "transfer": 1800,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "encoded": 67,
+            "decoded": 47,
+            "transfer": 367,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.D8iuzAXq.js",
+            "encoded": 7446,
+            "decoded": 16395,
+            "transfer": 7746,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/vector/guinness.svg",
+            "encoded": 11621,
+            "decoded": 27567,
+            "transfer": 11921,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/hsbc.svg",
+            "encoded": 200,
+            "decoded": 292,
+            "transfer": 500,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/coforge.svg",
+            "encoded": 1176,
+            "decoded": 2362,
+            "transfer": 1476,
+            "delivery": ""
+          },
+          {
+            "path": "/logos/spring.svg",
+            "encoded": 496,
+            "decoded": 834,
+            "transfer": 796,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/bmsce.svg",
+            "encoded": 12010,
+            "decoded": 34994,
+            "transfer": 12310,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/augment-ai.svg",
+            "encoded": 2131,
+            "decoded": 4630,
+            "transfer": 2431,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/kaggle.svg",
+            "encoded": 1135,
+            "decoded": 2215,
+            "transfer": 1435,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "encoded": 1124,
+            "decoded": 2493,
+            "transfer": 1424,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "encoded": 880,
+            "decoded": 1761,
+            "transfer": 1180,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.Bhatd29m.js",
+            "encoded": 23284,
+            "decoded": 60283,
+            "transfer": 23584,
+            "delivery": ""
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "encoded": 29,
+            "decoded": 29,
+            "transfer": 329,
+            "delivery": ""
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "encoded": 29,
+            "decoded": 29,
+            "transfer": 329,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/render-worker-IRVemczI.js",
+            "encoded": 4705,
+            "decoded": 9922,
+            "transfer": 5005,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/viewer.YY6w7aGX.js",
+            "encoded": 14772,
+            "decoded": 31364,
+            "transfer": 15072,
+            "delivery": ""
+          },
+          {
+            "path": "/favicon.svg",
+            "encoded": 485,
+            "decoded": 1266,
+            "transfer": 785,
+            "delivery": ""
+          },
+          {
+            "path": "/favicon.svg",
+            "encoded": 485,
+            "decoded": 1266,
+            "transfer": 785,
+            "delivery": ""
+          }
+        ],
+        "backend": "worker",
+        "composite": "raster",
+        "canvases": [
+          {
+            "id": "corridor-canvas",
+            "width": 1366,
+            "height": 768
+          },
+          {
+            "id": "corridor-particles",
+            "width": 1366,
+            "height": 768
+          },
+          {
+            "id": "home",
+            "width": 929,
+            "height": 735
+          },
+          {
+            "id": "experience-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "inspect",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "paper-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "stack-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "writing-view",
+            "width": 1,
+            "height": 1
+          }
+        ],
+        "csp": [],
+        "dom": 1981
+      },
+      "errors": []
+    },
+    {
+      "label": "after",
+      "route": "/",
+      "profile": "stress",
+      "rate": 4,
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "theme": "dark",
+      "initial": {
+        "navigation": {
+          "ttfb": 2.099999964237213,
+          "domInteractive": 208.89999997615814,
+          "dcl": 377.5,
+          "load": 501.5999999642372,
+          "htmlEncoded": 35065
+        },
+        "fcp": 208,
+        "lcp": 208,
+        "loadLongTasks": 2,
+        "loadBlockingEstimate": 35,
+        "cls": 0.016522096840535926,
+        "groups": {
+          "js": {
+            "requests": 8,
+            "encoded": 57049,
+            "decoded": 136248
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 2,
+            "encoded": 13925,
+            "decoded": 59883
+          },
+          "image": {
+            "requests": 8,
+            "encoded": 29254,
+            "decoded": 74160
+          },
+          "platform-stub": {
+            "requests": 2,
+            "encoded": 58,
+            "decoded": 58
+          }
+        },
+        "fonts": [
+          "http://127.0.0.1:62534/fonts/geist-latin-wght-normal.woff2"
+        ],
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "encoded": 4771,
+            "decoded": 13983,
+            "transfer": 5071,
+            "delivery": ""
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "encoded": 29400,
+            "decoded": 29400,
+            "transfer": 29700,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "encoded": 12425,
+            "decoded": 55361,
+            "transfer": 12725,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/instruments.VueVJvgo.css",
+            "encoded": 1500,
+            "decoded": 4522,
+            "transfer": 1800,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "encoded": 67,
+            "decoded": 47,
+            "transfer": 367,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.D8iuzAXq.js",
+            "encoded": 7446,
+            "decoded": 16395,
+            "transfer": 7746,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/vector/guinness.svg",
+            "encoded": 11621,
+            "decoded": 27567,
+            "transfer": 11921,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/hsbc.svg",
+            "encoded": 200,
+            "decoded": 292,
+            "transfer": 500,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/coforge.svg",
+            "encoded": 1176,
+            "decoded": 2362,
+            "transfer": 1476,
+            "delivery": ""
+          },
+          {
+            "path": "/logos/spring.svg",
+            "encoded": 496,
+            "decoded": 834,
+            "transfer": 796,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/bmsce.svg",
+            "encoded": 12010,
+            "decoded": 34994,
+            "transfer": 12310,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/augment-ai.svg",
+            "encoded": 2131,
+            "decoded": 4630,
+            "transfer": 2431,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/kaggle.svg",
+            "encoded": 1135,
+            "decoded": 2215,
+            "transfer": 1435,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.Bhatd29m.js",
+            "encoded": 23284,
+            "decoded": 60283,
+            "transfer": 23584,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "encoded": 1124,
+            "decoded": 2493,
+            "transfer": 1424,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "encoded": 880,
+            "decoded": 1761,
+            "transfer": 1180,
+            "delivery": ""
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "encoded": 29,
+            "decoded": 29,
+            "transfer": 329,
+            "delivery": ""
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "encoded": 29,
+            "decoded": 29,
+            "transfer": 329,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/viewer.YY6w7aGX.js",
+            "encoded": 14772,
+            "decoded": 31364,
+            "transfer": 15072,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/render-worker-IRVemczI.js",
+            "encoded": 4705,
+            "decoded": 9922,
+            "transfer": 5005,
+            "delivery": ""
+          },
+          {
+            "path": "/favicon.svg",
+            "encoded": 485,
+            "decoded": 1266,
+            "transfer": 785,
+            "delivery": ""
+          }
+        ],
+        "backend": "worker",
+        "composite": "native",
+        "canvases": [
+          {
+            "id": "corridor-canvas",
+            "width": 488,
+            "height": 1055
+          },
+          {
+            "id": "corridor-particles",
+            "width": 488,
+            "height": 1055
+          },
+          {
+            "id": "home",
+            "width": 808,
+            "height": 697
+          },
+          {
+            "id": "experience-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "inspect",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "paper-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "stack-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "writing-view",
+            "width": 1,
+            "height": 1
+          }
+        ],
+        "csp": [],
+        "dom": 1986
+      },
+      "idle": {
+        "count": 108,
+        "fps": 60,
+        "p95": 16.8,
+        "max": 16.8,
+        "taskPct": 6.36,
+        "scriptMs": 26.84,
+        "layoutMs": 0,
+        "longTasks": 0,
+        "maxTask": 0,
+        "elapsed": 1813.75,
+        "intervals": [
+          16.5,
+          16.5,
+          16.5,
+          16.5,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8
+        ]
+      },
+      "scroll": {
+        "count": 105,
+        "fps": 58.34,
+        "p95": 16.8,
+        "max": 33.4,
+        "taskPct": 65.36,
+        "scriptMs": 318.89,
+        "layoutMs": 25.88,
+        "longTasks": 0,
+        "maxTask": 0,
+        "elapsed": 1820.09,
+        "intervals": [
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          33.2,
+          33.4,
+          33.4
+        ]
+      },
+      "post": {
+        "navigation": {
+          "ttfb": 2.099999964237213,
+          "domInteractive": 208.89999997615814,
+          "dcl": 377.5,
+          "load": 501.5999999642372,
+          "htmlEncoded": 35065
+        },
+        "fcp": 208,
+        "lcp": 208,
+        "loadLongTasks": 2,
+        "loadBlockingEstimate": 35,
+        "cls": 0.016522096840535926,
+        "groups": {
+          "js": {
+            "requests": 8,
+            "encoded": 57049,
+            "decoded": 136248
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 2,
+            "encoded": 13925,
+            "decoded": 59883
+          },
+          "image": {
+            "requests": 9,
+            "encoded": 29739,
+            "decoded": 75426
+          },
+          "platform-stub": {
+            "requests": 2,
+            "encoded": 58,
+            "decoded": 58
+          }
+        },
+        "fonts": [
+          "http://127.0.0.1:62534/fonts/geist-latin-wght-normal.woff2"
+        ],
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "encoded": 4771,
+            "decoded": 13983,
+            "transfer": 5071,
+            "delivery": ""
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "encoded": 29400,
+            "decoded": 29400,
+            "transfer": 29700,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "encoded": 12425,
+            "decoded": 55361,
+            "transfer": 12725,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/instruments.VueVJvgo.css",
+            "encoded": 1500,
+            "decoded": 4522,
+            "transfer": 1800,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "encoded": 67,
+            "decoded": 47,
+            "transfer": 367,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.D8iuzAXq.js",
+            "encoded": 7446,
+            "decoded": 16395,
+            "transfer": 7746,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/vector/guinness.svg",
+            "encoded": 11621,
+            "decoded": 27567,
+            "transfer": 11921,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/hsbc.svg",
+            "encoded": 200,
+            "decoded": 292,
+            "transfer": 500,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/coforge.svg",
+            "encoded": 1176,
+            "decoded": 2362,
+            "transfer": 1476,
+            "delivery": ""
+          },
+          {
+            "path": "/logos/spring.svg",
+            "encoded": 496,
+            "decoded": 834,
+            "transfer": 796,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/bmsce.svg",
+            "encoded": 12010,
+            "decoded": 34994,
+            "transfer": 12310,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/augment-ai.svg",
+            "encoded": 2131,
+            "decoded": 4630,
+            "transfer": 2431,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/kaggle.svg",
+            "encoded": 1135,
+            "decoded": 2215,
+            "transfer": 1435,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.Bhatd29m.js",
+            "encoded": 23284,
+            "decoded": 60283,
+            "transfer": 23584,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "encoded": 1124,
+            "decoded": 2493,
+            "transfer": 1424,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "encoded": 880,
+            "decoded": 1761,
+            "transfer": 1180,
+            "delivery": ""
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "encoded": 29,
+            "decoded": 29,
+            "transfer": 329,
+            "delivery": ""
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "encoded": 29,
+            "decoded": 29,
+            "transfer": 329,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/viewer.YY6w7aGX.js",
+            "encoded": 14772,
+            "decoded": 31364,
+            "transfer": 15072,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/render-worker-IRVemczI.js",
+            "encoded": 4705,
+            "decoded": 9922,
+            "transfer": 5005,
+            "delivery": ""
+          },
+          {
+            "path": "/favicon.svg",
+            "encoded": 485,
+            "decoded": 1266,
+            "transfer": 785,
+            "delivery": ""
+          },
+          {
+            "path": "/favicon.svg",
+            "encoded": 485,
+            "decoded": 1266,
+            "transfer": 785,
+            "delivery": ""
+          }
+        ],
+        "backend": "worker",
+        "composite": "native",
+        "canvases": [
+          {
+            "id": "corridor-canvas",
+            "width": 488,
+            "height": 1055
+          },
+          {
+            "id": "corridor-particles",
+            "width": 488,
+            "height": 1055
+          },
+          {
+            "id": "home",
+            "width": 808,
+            "height": 697
+          },
+          {
+            "id": "experience-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "inspect",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "paper-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "stack-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "writing-view",
+            "width": 1,
+            "height": 1
+          }
+        ],
+        "csp": [],
+        "dom": 1989
+      },
+      "errors": []
+    },
+    {
+      "label": "after",
+      "route": "/",
+      "profile": "stress",
+      "rate": 4,
+      "motion": "reduce",
+      "initial": {
+        "navigation": {
+          "ttfb": 2,
+          "domInteractive": 323.19999998807907,
+          "dcl": 450.30000001192093,
+          "load": 520.1000000238419,
+          "htmlEncoded": 35065
+        },
+        "fcp": 240,
+        "lcp": 240,
+        "loadLongTasks": 2,
+        "loadBlockingEstimate": 34,
+        "cls": 0.006929671704769135,
+        "groups": {
+          "js": {
+            "requests": 8,
+            "encoded": 57049,
+            "decoded": 136248
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 2,
+            "encoded": 13925,
+            "decoded": 59883
+          },
+          "image": {
+            "requests": 9,
+            "encoded": 30400,
+            "decoded": 76375
+          },
+          "platform-stub": {
+            "requests": 2,
+            "encoded": 58,
+            "decoded": 58
+          }
+        },
+        "fonts": [
+          "http://127.0.0.1:62534/fonts/geist-latin-wght-normal.woff2"
+        ],
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "encoded": 4771,
+            "decoded": 13983,
+            "transfer": 5071,
+            "delivery": ""
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "encoded": 29400,
+            "decoded": 29400,
+            "transfer": 29700,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "encoded": 12425,
+            "decoded": 55361,
+            "transfer": 12725,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/instruments.VueVJvgo.css",
+            "encoded": 1500,
+            "decoded": 4522,
+            "transfer": 1800,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "encoded": 67,
+            "decoded": 47,
+            "transfer": 367,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.D8iuzAXq.js",
+            "encoded": 7446,
+            "decoded": 16395,
+            "transfer": 7746,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/vector/guinness.svg",
+            "encoded": 11621,
+            "decoded": 27567,
+            "transfer": 11921,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/hsbc-black.svg",
+            "encoded": 199,
+            "decoded": 292,
+            "transfer": 499,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/vector/coforge.svg",
+            "encoded": 1176,
+            "decoded": 2362,
+            "transfer": 1476,
+            "delivery": ""
+          },
+          {
+            "path": "/logos/spring.svg",
+            "encoded": 496,
+            "decoded": 834,
+            "transfer": 796,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/vector/bmsce.svg",
+            "encoded": 12020,
+            "decoded": 34994,
+            "transfer": 12320,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/vector/augment-ai.svg",
+            "encoded": 2132,
+            "decoded": 4630,
+            "transfer": 2432,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/vector/kaggle.svg",
+            "encoded": 1136,
+            "decoded": 2215,
+            "transfer": 1436,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "encoded": 1124,
+            "decoded": 2493,
+            "transfer": 1424,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/kaggle.svg",
+            "encoded": 1135,
+            "decoded": 2215,
+            "transfer": 1435,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "encoded": 880,
+            "decoded": 1761,
+            "transfer": 1180,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.Bhatd29m.js",
+            "encoded": 23284,
+            "decoded": 60283,
+            "transfer": 23584,
+            "delivery": ""
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "encoded": 29,
+            "decoded": 29,
+            "transfer": 329,
+            "delivery": ""
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "encoded": 29,
+            "decoded": 29,
+            "transfer": 329,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/render-worker-IRVemczI.js",
+            "encoded": 4705,
+            "decoded": 9922,
+            "transfer": 5005,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/viewer.YY6w7aGX.js",
+            "encoded": 14772,
+            "decoded": 31364,
+            "transfer": 15072,
+            "delivery": ""
+          },
+          {
+            "path": "/favicon.svg",
+            "encoded": 485,
+            "decoded": 1266,
+            "transfer": 785,
+            "delivery": ""
+          }
+        ],
+        "backend": "worker",
+        "composite": "native",
+        "canvases": [
+          {
+            "id": "corridor-canvas",
+            "width": 1280,
+            "height": 800
+          },
+          {
+            "id": "corridor-particles",
+            "width": 1280,
+            "height": 800
+          },
+          {
+            "id": "home",
+            "width": 969,
+            "height": 766
+          },
+          {
+            "id": "experience-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "inspect",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "paper-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "stack-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "writing-view",
+            "width": 1,
+            "height": 1
+          }
+        ],
+        "csp": [],
+        "dom": 1985
+      },
+      "idle": {
+        "count": 109,
+        "fps": 60,
+        "p95": 16.8,
+        "max": 16.8,
+        "taskPct": 4.9,
+        "scriptMs": 6.02,
+        "layoutMs": 0,
+        "longTasks": 0,
+        "maxTask": 0,
+        "elapsed": 1821.55,
+        "intervals": [
+          16.58,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8
+        ]
+      },
+      "scroll": {
+        "count": 103,
+        "fps": 57.22,
+        "p95": 16.8,
+        "max": 50,
+        "taskPct": 28.44,
+        "scriptMs": 198.84,
+        "layoutMs": 5.44,
+        "longTasks": 0,
+        "maxTask": 0,
+        "elapsed": 1814.77,
+        "intervals": [
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          16.8,
+          33.3,
+          33.3,
+          33.4,
+          50
+        ]
+      },
+      "post": {
+        "navigation": {
+          "ttfb": 2,
+          "domInteractive": 323.19999998807907,
+          "dcl": 450.30000001192093,
+          "load": 520.1000000238419,
+          "htmlEncoded": 35065
+        },
+        "fcp": 240,
+        "lcp": 240,
+        "loadLongTasks": 2,
+        "loadBlockingEstimate": 34,
+        "cls": 0.006929671704769135,
+        "groups": {
+          "js": {
+            "requests": 8,
+            "encoded": 57049,
+            "decoded": 136248
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 2,
+            "encoded": 13925,
+            "decoded": 59883
+          },
+          "image": {
+            "requests": 10,
+            "encoded": 30885,
+            "decoded": 77641
+          },
+          "platform-stub": {
+            "requests": 2,
+            "encoded": 58,
+            "decoded": 58
+          }
+        },
+        "fonts": [
+          "http://127.0.0.1:62534/fonts/geist-latin-wght-normal.woff2"
+        ],
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "encoded": 4771,
+            "decoded": 13983,
+            "transfer": 5071,
+            "delivery": ""
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "encoded": 29400,
+            "decoded": 29400,
+            "transfer": 29700,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "encoded": 12425,
+            "decoded": 55361,
+            "transfer": 12725,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/instruments.VueVJvgo.css",
+            "encoded": 1500,
+            "decoded": 4522,
+            "transfer": 1800,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "encoded": 67,
+            "decoded": 47,
+            "transfer": 367,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.D8iuzAXq.js",
+            "encoded": 7446,
+            "decoded": 16395,
+            "transfer": 7746,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/vector/guinness.svg",
+            "encoded": 11621,
+            "decoded": 27567,
+            "transfer": 11921,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/hsbc-black.svg",
+            "encoded": 199,
+            "decoded": 292,
+            "transfer": 499,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/vector/coforge.svg",
+            "encoded": 1176,
+            "decoded": 2362,
+            "transfer": 1476,
+            "delivery": ""
+          },
+          {
+            "path": "/logos/spring.svg",
+            "encoded": 496,
+            "decoded": 834,
+            "transfer": 796,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/vector/bmsce.svg",
+            "encoded": 12020,
+            "decoded": 34994,
+            "transfer": 12320,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/vector/augment-ai.svg",
+            "encoded": 2132,
+            "decoded": 4630,
+            "transfer": 2432,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/vector/kaggle.svg",
+            "encoded": 1136,
+            "decoded": 2215,
+            "transfer": 1436,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "encoded": 1124,
+            "decoded": 2493,
+            "transfer": 1424,
+            "delivery": ""
+          },
+          {
+            "path": "/review-assets/logos/dark/kaggle.svg",
+            "encoded": 1135,
+            "decoded": 2215,
+            "transfer": 1435,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "encoded": 880,
+            "decoded": 1761,
+            "transfer": 1180,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.Bhatd29m.js",
+            "encoded": 23284,
+            "decoded": 60283,
+            "transfer": 23584,
+            "delivery": ""
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "encoded": 29,
+            "decoded": 29,
+            "transfer": 329,
+            "delivery": ""
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "encoded": 29,
+            "decoded": 29,
+            "transfer": 329,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/render-worker-IRVemczI.js",
+            "encoded": 4705,
+            "decoded": 9922,
+            "transfer": 5005,
+            "delivery": ""
+          },
+          {
+            "path": "/_astro/viewer.YY6w7aGX.js",
+            "encoded": 14772,
+            "decoded": 31364,
+            "transfer": 15072,
+            "delivery": ""
+          },
+          {
+            "path": "/favicon.svg",
+            "encoded": 485,
+            "decoded": 1266,
+            "transfer": 785,
+            "delivery": ""
+          },
+          {
+            "path": "/favicon.svg",
+            "encoded": 485,
+            "decoded": 1266,
+            "transfer": 785,
+            "delivery": ""
+          }
+        ],
+        "backend": "worker",
+        "composite": "raster",
+        "canvases": [
+          {
+            "id": "corridor-canvas",
+            "width": 1280,
+            "height": 800
+          },
+          {
+            "id": "corridor-particles",
+            "width": 1280,
+            "height": 800
+          },
+          {
+            "id": "home",
+            "width": 969,
+            "height": 766
+          },
+          {
+            "id": "experience-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "inspect",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "paper-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "stack-view",
+            "width": 1,
+            "height": 1
+          },
+          {
+            "id": "writing-view",
+            "width": 1,
+            "height": 1
+          }
+        ],
+        "csp": [],
+        "dom": 1981
+      },
+      "errors": []
+    }
+  ],
+  "visual": [],
+  "memory": [],
+  "interactions": [],
+  "errors": [],
+  "inventory": {
+    "before": {
+      "total": 5657653,
+      "js": 383421,
+      "assets": 266,
+      "homeHTML": 168449,
+      "homeHTMLGzip": 35578
+    },
+    "after": {
+      "total": 5218081,
+      "js": 140320,
+      "assets": 256,
+      "homeHTML": 168152,
+      "homeHTMLGzip": 35065
+    }
+  }
+}

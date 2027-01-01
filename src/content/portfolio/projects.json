@@ -3,6 +3,7 @@
     "ashwingupta-dev",
     "pageindexollama",
     "process-dashboard",
+    "process-execution",
     "hsbc-voice",
     "azure-infra-docs",
     "here-app",
@@ -35,7 +36,7 @@
     },
     "hsbc-voice": {
       "title": "{{projects.hsbc-voice.displayName}} - HSBC",
-      "displayName": "Conversational Analytics",
+      "displayName": "Conversational AI",
       "href": "/work/hsbc",
       "redirect": true,
       "github": null,
@@ -85,7 +86,7 @@
       "github": null,
       "metrics": {
         "recommendationRelevance": "+30%",
-        "inferenceLatency": "<50ms",
+        "inferenceLatency": "<50 ms",
         "taxonomyBatchRetraining": "0"
       }
     },
@@ -136,6 +137,7 @@
     "ncisct-2022": {
       "title": "{{publications.ncisct2022.title}}",
       "displayName": "NCISCT 2022",
+      "shortName": "MCQ generation",
       "href": "https://ijiset.com/conference/NCISCT-2022/IJISET-NCISCT-220520.pdf"
     },
     "process-dashboard": {
@@ -149,12 +151,44 @@
         "onboardingCommand": "1 command",
         "adoption": "Team standard"
       }
+    },
+    "process-execution": {
+      "title": "Process Execution - Replay Reliability at Scale",
+      "displayName": "Process Execution",
+      "href": "/work/process-execution",
+      "github": null,
+      "redirect": true,
+      "metrics": {
+        "firstAttempt": "547/547",
+        "gapCountBefore": "1,110",
+        "gapCountAfter": "0",
+        "maxGapBefore": "34.9 s",
+        "maxGapAfter": "5.1 s",
+        "maxStartupBefore": "113.1 s",
+        "maxStartupAfter": "14.9 s",
+        "medianStartupBefore": "19.6 s",
+        "medianStartupAfter": "11.1 s",
+        "medianCaseBefore": "209.4 s",
+        "medianCaseAfter": "146.6 s",
+        "caseTimeBefore": "29.7 h",
+        "caseTimeAfter": "20.8 h",
+        "caseTimeReduction": "30%",
+        "wallBefore": "6.0 h",
+        "wallAfter": "3.0 h",
+        "workersBefore": "5",
+        "workersAfter": "7",
+        "watchdog": "300 s",
+        "retryCount": "0",
+        "guardsBefore": "74/74",
+        "guardsAfter": "83/83"
+      }
     }
   },
   "secondaryCardOrder": [
     "ashwingupta-dev",
     "pageindexollama",
     "process-dashboard",
+    "process-execution",
     "azure-infra-docs",
     "skill-recommendation-engine"
   ]

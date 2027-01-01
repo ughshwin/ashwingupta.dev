@@ -1,0 +1,407 @@
+{
+  "mode": "memory-soft",
+  "date": "2026-12-28T21:19:55.370Z",
+  "notes": "matched loopback gzip; platform telemetry stubs; single browser per profile; rAF callbacks, not presented frames; baseline unchanged artifact",
+  "runs": [],
+  "visual": [],
+  "memory": [
+    {
+      "label": "before",
+      "cycle": 0,
+      "heap": 2.66,
+      "documents": 9,
+      "nodes": 3850,
+      "jsEventListeners": 308,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492795766.7,
+      "route": "/"
+    },
+    {
+      "label": "before",
+      "cycle": 1,
+      "heap": 2.89,
+      "documents": 13,
+      "nodes": 9656,
+      "jsEventListeners": 583,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492795766.7,
+      "route": "/"
+    },
+    {
+      "label": "before",
+      "cycle": 2,
+      "heap": 3.84,
+      "documents": 17,
+      "nodes": 15458,
+      "jsEventListeners": 857,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492795766.7,
+      "route": "/"
+    },
+    {
+      "label": "before",
+      "cycle": 3,
+      "heap": 3.32,
+      "documents": 21,
+      "nodes": 21260,
+      "jsEventListeners": 1131,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492795766.7,
+      "route": "/"
+    },
+    {
+      "label": "before",
+      "cycle": 4,
+      "heap": 4.19,
+      "documents": 25,
+      "nodes": 27062,
+      "jsEventListeners": 1405,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492795766.7,
+      "route": "/"
+    },
+    {
+      "label": "before",
+      "detached": [
+        {
+          "root": "BODY",
+          "childCount": 13,
+          "retained": 222,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "home",
+            "data-route",
+            "/",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 12,
+          "retained": 72,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "case",
+            "data-route",
+            "/work/hsbc",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 12,
+          "retained": 222,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "home",
+            "data-route",
+            "/",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "CANVAS",
+          "childCount": 0,
+          "retained": 1,
+          "attributes": [
+            "height",
+            "48",
+            "width",
+            "48"
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 13,
+          "retained": 87,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "case",
+            "data-route",
+            "/research/pinns",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 13,
+          "retained": 13,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "article",
+            "data-route",
+            "/articles/the-layer-nobody-talks-about",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 13,
+          "retained": 45,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "case",
+            "data-route",
+            "/research/pinns",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 13,
+          "retained": 222,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "home",
+            "data-route",
+            "/",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 13,
+          "retained": 222,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "home",
+            "data-route",
+            "/",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 12,
+          "retained": 72,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "case",
+            "data-route",
+            "/work/hsbc",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 13,
+          "retained": 13,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "article",
+            "data-route",
+            "/articles/the-layer-nobody-talks-about",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 13,
+          "retained": 189,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "case",
+            "data-route",
+            "/research/pinns",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 13,
+          "retained": 13,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "article",
+            "data-route",
+            "/articles/the-layer-nobody-talks-about",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 12,
+          "retained": 74,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "case",
+            "data-route",
+            "/work/hsbc",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 13,
+          "retained": 193,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "case",
+            "data-route",
+            "/research/pinns",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 13,
+          "retained": 13,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "article",
+            "data-route",
+            "/articles/the-layer-nobody-talks-about",
+            "data-corridor-ready",
+            ""
+          ]
+        },
+        {
+          "root": "BODY",
+          "childCount": 12,
+          "retained": 73,
+          "attributes": [
+            "class",
+            "review-edition",
+            "data-page",
+            "case",
+            "data-route",
+            "/work/hsbc",
+            "data-corridor-ready",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "label": "after",
+      "cycle": 0,
+      "heap": 2.12,
+      "documents": 9,
+      "nodes": 3846,
+      "jsEventListeners": 311,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492806734.4,
+      "route": "/"
+    },
+    {
+      "label": "after",
+      "cycle": 1,
+      "heap": 2.48,
+      "documents": 9,
+      "nodes": 3848,
+      "jsEventListeners": 312,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492806734.4,
+      "route": "/"
+    },
+    {
+      "label": "after",
+      "cycle": 2,
+      "heap": 2.66,
+      "documents": 9,
+      "nodes": 3848,
+      "jsEventListeners": 312,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492806734.4,
+      "route": "/"
+    },
+    {
+      "label": "after",
+      "cycle": 3,
+      "heap": 2.72,
+      "documents": 9,
+      "nodes": 3848,
+      "jsEventListeners": 312,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492806734.4,
+      "route": "/"
+    },
+    {
+      "label": "after",
+      "cycle": 4,
+      "heap": 2.74,
+      "documents": 9,
+      "nodes": 3848,
+      "jsEventListeners": 312,
+      "canvases": 8,
+      "grid": 1,
+      "timeOrigin": 1798492806734.4,
+      "route": "/"
+    },
+    {
+      "label": "after",
+      "detached": []
+    }
+  ],
+  "interactions": [],
+  "errors": [],
+  "inventory": {
+    "before": {
+      "total": 5657653,
+      "js": 383421,
+      "assets": 266,
+      "homeHTML": 168449,
+      "homeHTMLGzip": 35578
+    },
+    "after": {
+      "total": 5217824,
+      "js": 140190,
+      "assets": 256,
+      "homeHTML": 168152,
+      "homeHTMLGzip": 35065
+    }
+  }
+}

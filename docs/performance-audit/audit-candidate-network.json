@@ -1,0 +1,5799 @@
+{
+  "date": "2026-12-28T21:17:49.788Z",
+  "mode": "candidate-network",
+  "host": {
+    "platform": "win32",
+    "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+    "logicalCores": 24,
+    "memoryGB": 31,
+    "node": "v26.13.0"
+  },
+  "method": {
+    "origin": "loopback HTTP; gzip for text, normal cache; Vercel platform scripts stubbed",
+    "scriptHash": "0656d8bdc53bb4e3e74efe8e4984af69ee821faae7355d23637529eba394e979",
+    "frameMetric": "requestAnimationFrame callback intervals, not presented FPS",
+    "cpu": "Chrome CDP CPU slowdown; not equivalent to actual low-end hardware or thermal throttling"
+  },
+  "inventory": [
+    {
+      "route": "/",
+      "html": 168152,
+      "gzip": 35065,
+      "brotli": 26215,
+      "elements": 1979,
+      "images": 84,
+      "eagerImages": 21,
+      "svg": 46,
+      "canvas": 8,
+      "dialog": 3,
+      "disclosures": 43,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-entries",
+          "chars": 10332,
+          "owner": "inspect"
+        },
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 835,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 780,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 776,
+          "owner": "paper-view"
+        }
+      ]
+    },
+    {
+      "route": "/articles",
+      "html": 30636,
+      "gzip": 8917,
+      "brotli": 7418,
+      "elements": 153,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 6,
+      "canvas": 2,
+      "dialog": 0,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": []
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "html": 44935,
+      "gzip": 13981,
+      "brotli": 11550,
+      "elements": 187,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 6,
+      "canvas": 2,
+      "dialog": 0,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": []
+    },
+    {
+      "route": "/articles/the-space-between-stars",
+      "html": 58459,
+      "gzip": 18286,
+      "brotli": 14969,
+      "elements": 240,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 6,
+      "canvas": 2,
+      "dialog": 0,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": []
+    },
+    {
+      "route": "/articles/what-it-takes-to-leave-a-system-alone",
+      "html": 47693,
+      "gzip": 14518,
+      "brotli": 11726,
+      "elements": 214,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 6,
+      "canvas": 2,
+      "dialog": 0,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": []
+    },
+    {
+      "route": "/research/controla",
+      "html": 50357,
+      "gzip": 15004,
+      "brotli": 12338,
+      "elements": 228,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 5,
+      "canvas": 3,
+      "dialog": 1,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 855,
+          "owner": "case-view"
+        }
+      ]
+    },
+    {
+      "route": "/research/physclip",
+      "html": 43034,
+      "gzip": 12790,
+      "brotli": 10553,
+      "elements": 179,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 5,
+      "canvas": 3,
+      "dialog": 1,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 724,
+          "owner": "case-view"
+        }
+      ]
+    },
+    {
+      "route": "/research/pinns",
+      "html": 54504,
+      "gzip": 16033,
+      "brotli": 13114,
+      "elements": 242,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 5,
+      "canvas": 3,
+      "dialog": 1,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 715,
+          "owner": "case-view"
+        }
+      ]
+    },
+    {
+      "route": "/research/scholaros",
+      "html": 45888,
+      "gzip": 13441,
+      "brotli": 11122,
+      "elements": 209,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 5,
+      "canvas": 3,
+      "dialog": 1,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 826,
+          "owner": "case-view"
+        }
+      ]
+    },
+    {
+      "route": "/work/agent-control",
+      "html": 39796,
+      "gzip": 12027,
+      "brotli": 9877,
+      "elements": 181,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 5,
+      "canvas": 3,
+      "dialog": 1,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 792,
+          "owner": "case-view"
+        }
+      ]
+    },
+    {
+      "route": "/work/ashwingupta-dev",
+      "html": 47393,
+      "gzip": 13918,
+      "brotli": 11509,
+      "elements": 225,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 5,
+      "canvas": 3,
+      "dialog": 1,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 808,
+          "owner": "case-view"
+        }
+      ]
+    },
+    {
+      "route": "/work/azure-infra-docs",
+      "html": 43637,
+      "gzip": 12599,
+      "brotli": 10409,
+      "elements": 193,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 5,
+      "canvas": 3,
+      "dialog": 1,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 847,
+          "owner": "case-view"
+        }
+      ]
+    },
+    {
+      "route": "/work/here-app",
+      "html": 45607,
+      "gzip": 13077,
+      "brotli": 10803,
+      "elements": 213,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 5,
+      "canvas": 3,
+      "dialog": 1,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 733,
+          "owner": "case-view"
+        }
+      ]
+    },
+    {
+      "route": "/work/hsbc",
+      "html": 243117,
+      "gzip": 44636,
+      "brotli": 28893,
+      "elements": 1712,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 13,
+      "canvas": 3,
+      "dialog": 2,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-diagram-source",
+          "chars": 1655,
+          "owner": "pre"
+        },
+        {
+          "attribute": "data-diagram-source",
+          "chars": 1545,
+          "owner": "pre"
+        },
+        {
+          "attribute": "data-diagram-source",
+          "chars": 1066,
+          "owner": "pre"
+        },
+        {
+          "attribute": "data-diagram-source",
+          "chars": 1019,
+          "owner": "pre"
+        }
+      ]
+    },
+    {
+      "route": "/work/pageindexollama",
+      "html": 43056,
+      "gzip": 12721,
+      "brotli": 10473,
+      "elements": 185,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 5,
+      "canvas": 3,
+      "dialog": 1,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 741,
+          "owner": "case-view"
+        }
+      ]
+    },
+    {
+      "route": "/work/process-dashboard",
+      "html": 50410,
+      "gzip": 14141,
+      "brotli": 11612,
+      "elements": 292,
+      "images": 1,
+      "eagerImages": 1,
+      "svg": 5,
+      "canvas": 3,
+      "dialog": 1,
+      "disclosures": 9,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 775,
+          "owner": "case-view"
+        }
+      ]
+    },
+    {
+      "route": "/work/skill-recommendation-engine",
+      "html": 43809,
+      "gzip": 12656,
+      "brotli": 10469,
+      "elements": 194,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 5,
+      "canvas": 3,
+      "dialog": 1,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 839,
+          "owner": "case-view"
+        }
+      ]
+    },
+    {
+      "route": "/about",
+      "html": 168239,
+      "gzip": 35101,
+      "brotli": 26236,
+      "elements": 1979,
+      "images": 84,
+      "eagerImages": 21,
+      "svg": 46,
+      "canvas": 8,
+      "dialog": 3,
+      "disclosures": 43,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-entries",
+          "chars": 10332,
+          "owner": "inspect"
+        },
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 835,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 780,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 776,
+          "owner": "paper-view"
+        }
+      ]
+    },
+    {
+      "route": "/impact",
+      "html": 168247,
+      "gzip": 35106,
+      "brotli": 26213,
+      "elements": 1979,
+      "images": 84,
+      "eagerImages": 21,
+      "svg": 46,
+      "canvas": 8,
+      "dialog": 3,
+      "disclosures": 43,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-entries",
+          "chars": 10332,
+          "owner": "inspect"
+        },
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 835,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 780,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 776,
+          "owner": "paper-view"
+        }
+      ]
+    },
+    {
+      "route": "/stack",
+      "html": 168242,
+      "gzip": 35104,
+      "brotli": 26247,
+      "elements": 1979,
+      "images": 84,
+      "eagerImages": 21,
+      "svg": 46,
+      "canvas": 8,
+      "dialog": 3,
+      "disclosures": 43,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-entries",
+          "chars": 10332,
+          "owner": "inspect"
+        },
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 835,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 780,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 776,
+          "owner": "paper-view"
+        }
+      ]
+    },
+    {
+      "route": "/experience",
+      "html": 168279,
+      "gzip": 35105,
+      "brotli": 26269,
+      "elements": 1979,
+      "images": 84,
+      "eagerImages": 21,
+      "svg": 46,
+      "canvas": 8,
+      "dialog": 3,
+      "disclosures": 43,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-entries",
+          "chars": 10332,
+          "owner": "inspect"
+        },
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 835,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 780,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 776,
+          "owner": "paper-view"
+        }
+      ]
+    },
+    {
+      "route": "/recommendations",
+      "html": 168319,
+      "gzip": 35104,
+      "brotli": 26240,
+      "elements": 1979,
+      "images": 84,
+      "eagerImages": 21,
+      "svg": 46,
+      "canvas": 8,
+      "dialog": 3,
+      "disclosures": 43,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-entries",
+          "chars": 10332,
+          "owner": "inspect"
+        },
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 835,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 780,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 776,
+          "owner": "paper-view"
+        }
+      ]
+    },
+    {
+      "route": "/featured",
+      "html": 168263,
+      "gzip": 35105,
+      "brotli": 26250,
+      "elements": 1979,
+      "images": 84,
+      "eagerImages": 21,
+      "svg": 46,
+      "canvas": 8,
+      "dialog": 3,
+      "disclosures": 43,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-entries",
+          "chars": 10332,
+          "owner": "inspect"
+        },
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 835,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 780,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 776,
+          "owner": "paper-view"
+        }
+      ]
+    },
+    {
+      "route": "/projects",
+      "html": 168263,
+      "gzip": 35104,
+      "brotli": 26250,
+      "elements": 1979,
+      "images": 84,
+      "eagerImages": 21,
+      "svg": 46,
+      "canvas": 8,
+      "dialog": 3,
+      "disclosures": 43,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-entries",
+          "chars": 10332,
+          "owner": "inspect"
+        },
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 835,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 780,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 776,
+          "owner": "paper-view"
+        }
+      ]
+    },
+    {
+      "route": "/contact",
+      "html": 168255,
+      "gzip": 35104,
+      "brotli": 26276,
+      "elements": 1979,
+      "images": 84,
+      "eagerImages": 21,
+      "svg": 46,
+      "canvas": 8,
+      "dialog": 3,
+      "disclosures": 43,
+      "reactIslands": 0,
+      "largeData": [
+        {
+          "attribute": "data-entries",
+          "chars": 10332,
+          "owner": "inspect"
+        },
+        {
+          "attribute": "data-index",
+          "chars": 6299,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 835,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-parts",
+          "chars": 780,
+          "owner": "div"
+        },
+        {
+          "attribute": "data-entries",
+          "chars": 776,
+          "owner": "paper-view"
+        }
+      ]
+    },
+    {
+      "route": "/audit-missing-route",
+      "html": 10258,
+      "gzip": 2781,
+      "brotli": 2277,
+      "elements": 72,
+      "images": 0,
+      "eagerImages": 0,
+      "svg": 3,
+      "canvas": 2,
+      "dialog": 0,
+      "disclosures": 1,
+      "reactIslands": 0,
+      "largeData": []
+    }
+  ],
+  "browsers": {
+    "software-no-webgl": {
+      "version": "159.0.8154.113",
+      "featureStatus": {
+        "2d_canvas": "disabled_software",
+        "direct_rendering_display_compositor": "disabled_off_ok",
+        "gpu_compositing": "disabled_software",
+        "multiple_raster_threads": "enabled_on",
+        "opengl": "disabled_off",
+        "rasterization": "disabled_software",
+        "skia_graphite": "disabled_off",
+        "trees_in_viz": "disabled_off",
+        "video_decode": "disabled_software",
+        "video_encode": "disabled_software",
+        "webgl": "disabled_off",
+        "webgpu": "unavailable_software",
+        "webnn": "unavailable_software"
+      },
+      "devices": [
+        {
+          "vendor": "Google Inc. (Google)",
+          "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+          "driver": "5.0.0"
+        }
+      ]
+    }
+  },
+  "routeRuns": [],
+  "componentRuns": [],
+  "networkRuns": [
+    {
+      "route": "/",
+      "rate": 4,
+      "width": 1280,
+      "height": 800,
+      "network": true,
+      "load": {
+        "navigation": {
+          "ttfb": 102.80000001192093,
+          "domInteractive": 424.10000002384186,
+          "dcl": 1476,
+          "load": 1533.6000000238419,
+          "htmlEncoded": 35065,
+          "htmlTransfer": 35365
+        },
+        "fcp": 1196,
+        "lcp": {
+          "time": 1196,
+          "size": 46805,
+          "element": "H1#."
+        },
+        "cls": 0.006929671704769135,
+        "layoutShifts": [
+          {
+            "time": 1836.300000011921,
+            "value": 0.006929671704769135,
+            "input": false,
+            "sources": [
+              {
+                "node": "A#.",
+                "previous": {
+                  "x": 765.46875,
+                  "y": 382.8046875,
+                  "width": 86.71875,
+                  "height": 39.390625,
+                  "top": 382.8046875,
+                  "right": 852.1875,
+                  "bottom": 422.1953125,
+                  "left": 765.46875
+                },
+                "current": {
+                  "x": 516.890625,
+                  "y": 351.4921875,
+                  "width": 86.71875,
+                  "height": 39.390625,
+                  "top": 351.4921875,
+                  "right": 603.609375,
+                  "bottom": 390.8828125,
+                  "left": 516.890625
+                }
+              },
+              {
+                "node": "A#.",
+                "previous": {
+                  "x": 860.1875,
+                  "y": 382.8046875,
+                  "width": 68.3125,
+                  "height": 39.390625,
+                  "top": 382.8046875,
+                  "right": 928.5,
+                  "bottom": 422.1953125,
+                  "left": 860.1875
+                },
+                "current": {
+                  "x": 1116.484375,
+                  "y": 441.2734375,
+                  "width": 68.3125,
+                  "height": 39.390625,
+                  "top": 441.2734375,
+                  "right": 1184.796875,
+                  "bottom": 480.6640625,
+                  "left": 1116.484375
+                }
+              },
+              {
+                "node": "A#.",
+                "previous": {
+                  "x": 936.5,
+                  "y": 382.8046875,
+                  "width": 61.09375,
+                  "height": 39.390625,
+                  "top": 382.8046875,
+                  "right": 997.59375,
+                  "bottom": 422.1953125,
+                  "left": 936.5
+                },
+                "current": {
+                  "x": 516.890625,
+                  "y": 531.0703125,
+                  "width": 61.09375,
+                  "height": 39.390625,
+                  "top": 531.0703125,
+                  "right": 577.984375,
+                  "bottom": 570.4609375,
+                  "left": 516.890625
+                }
+              },
+              {
+                "node": "A#.",
+                "previous": {
+                  "x": 704.078125,
+                  "y": 382.8046875,
+                  "width": 53.390625,
+                  "height": 39.390625,
+                  "top": 382.8046875,
+                  "right": 757.46875,
+                  "bottom": 422.1953125,
+                  "left": 704.078125
+                },
+                "current": {
+                  "x": 1131.40625,
+                  "y": 261.6953125,
+                  "width": 53.390625,
+                  "height": 39.390625,
+                  "top": 261.6953125,
+                  "right": 1184.796875,
+                  "bottom": 301.0859375,
+                  "left": 1131.40625
+                }
+              }
+            ]
+          }
+        ],
+        "loadLongTasks": 3,
+        "loadBlockingEstimate": 482,
+        "heapMB": 2.97,
+        "taskMs": 1285.93,
+        "scriptMs": 111.85,
+        "layoutMs": 487.21,
+        "styleMs": 295.13,
+        "resourceGroups": {
+          "js": {
+            "requests": 8,
+            "encoded": 56979,
+            "transfer": 59379,
+            "decoded": 136118
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "transfer": 29700,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 2,
+            "encoded": 13902,
+            "transfer": 14502,
+            "decoded": 59756
+          },
+          "image": {
+            "requests": 9,
+            "encoded": 30400,
+            "transfer": 33100,
+            "decoded": 76375
+          },
+          "platform-stub": {
+            "requests": 2,
+            "encoded": 98,
+            "transfer": 698,
+            "decoded": 98
+          }
+        },
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "type": "script",
+            "encoded": 4771,
+            "transfer": 5071,
+            "decoded": 13983,
+            "start": 156.10000002384186,
+            "duration": 227.80000001192093
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "type": "link",
+            "encoded": 29400,
+            "transfer": 29700,
+            "decoded": 29400,
+            "start": 157.4000000357628,
+            "duration": 757.0999999642372
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "type": "link",
+            "encoded": 12425,
+            "transfer": 12725,
+            "decoded": 55361,
+            "start": 158,
+            "duration": 414.60000002384186
+          },
+          {
+            "path": "/_astro/instruments._2PIlTJ3.css",
+            "type": "link",
+            "encoded": 1477,
+            "transfer": 1777,
+            "decoded": 4395,
+            "start": 158.5,
+            "duration": 179.60000002384186
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "type": "script",
+            "encoded": 67,
+            "transfer": 367,
+            "decoded": 47,
+            "start": 159.10000002384186,
+            "duration": 147.30000001192093
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.DCa0O-1z.js",
+            "type": "script",
+            "encoded": 7376,
+            "transfer": 7676,
+            "decoded": 16265,
+            "start": 159.80000001192093,
+            "duration": 422.5
+          },
+          {
+            "path": "/review-assets/logos/vector/guinness.svg",
+            "type": "img",
+            "encoded": 11621,
+            "transfer": 11921,
+            "decoded": 27567,
+            "start": 203.4000000357628,
+            "duration": 540.8000000119209
+          },
+          {
+            "path": "/review-assets/logos/hsbc-black.svg",
+            "type": "img",
+            "encoded": 199,
+            "transfer": 499,
+            "decoded": 292,
+            "start": 204.20000004768372,
+            "duration": 353.0999999642372
+          },
+          {
+            "path": "/review-assets/logos/vector/coforge.svg",
+            "type": "img",
+            "encoded": 1176,
+            "transfer": 1476,
+            "decoded": 2362,
+            "start": 204.9000000357628,
+            "duration": 523.8000000119209
+          },
+          {
+            "path": "/logos/spring.svg",
+            "type": "img",
+            "encoded": 496,
+            "transfer": 796,
+            "decoded": 834,
+            "start": 205.60000002384186,
+            "duration": 553.6000000238419
+          },
+          {
+            "path": "/review-assets/logos/vector/bmsce.svg",
+            "type": "img",
+            "encoded": 12020,
+            "transfer": 12320,
+            "decoded": 34994,
+            "start": 206.30000001192093,
+            "duration": 771.1999999880791
+          },
+          {
+            "path": "/review-assets/logos/vector/augment-ai.svg",
+            "type": "img",
+            "encoded": 2132,
+            "transfer": 2432,
+            "decoded": 4630,
+            "start": 206.80000001192093,
+            "duration": 739.1999999880791
+          },
+          {
+            "path": "/review-assets/logos/vector/kaggle.svg",
+            "type": "img",
+            "encoded": 1136,
+            "transfer": 1436,
+            "decoded": 2215,
+            "start": 207.5,
+            "duration": 723
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "type": "script",
+            "encoded": 1124,
+            "transfer": 1424,
+            "decoded": 2493,
+            "start": 311,
+            "duration": 182.60000002384186
+          },
+          {
+            "path": "/review-assets/logos/dark/kaggle.svg",
+            "type": "img",
+            "encoded": 1135,
+            "transfer": 1435,
+            "decoded": 2215,
+            "start": 371.60000002384186,
+            "duration": 574.6999999880791
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.Bhatd29m.js",
+            "type": "script",
+            "encoded": 23284,
+            "transfer": 23584,
+            "decoded": 60283,
+            "start": 418.9000000357628,
+            "duration": 590.6999999880791
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "type": "script",
+            "encoded": 880,
+            "transfer": 1180,
+            "decoded": 1761,
+            "start": 1192.2000000476837,
+            "duration": 129.79999995231628
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "type": "script",
+            "encoded": 49,
+            "transfer": 349,
+            "decoded": 49,
+            "start": 1373.5,
+            "duration": 121.30000001192093
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "type": "script",
+            "encoded": 49,
+            "transfer": 349,
+            "decoded": 49,
+            "start": 1378.4000000357628,
+            "duration": 116.5
+          },
+          {
+            "path": "/_astro/viewer.YY6w7aGX.js",
+            "type": "script",
+            "encoded": 14772,
+            "transfer": 15072,
+            "decoded": 31364,
+            "start": 1461.5,
+            "duration": 204.70000004768372
+          },
+          {
+            "path": "/_astro/render-worker-IRVemczI.js",
+            "type": "other",
+            "encoded": 4705,
+            "transfer": 5005,
+            "decoded": 9922,
+            "start": 1530,
+            "duration": -19.69999998807907
+          },
+          {
+            "path": "/favicon.svg",
+            "type": "other",
+            "encoded": 485,
+            "transfer": 785,
+            "decoded": 1266,
+            "start": 1542.800000011921,
+            "duration": 139.30000001192093
+          }
+        ],
+        "csp": []
+      },
+      "idle": {
+        "frames": {
+          "count": 54,
+          "p50": 16.7,
+          "p95": 16.7,
+          "max": 16.7,
+          "avg": 16.66,
+          "over25": 0,
+          "over50": 0,
+          "over100": 0
+        },
+        "intervals": [
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7
+        ],
+        "fps": 60.01,
+        "elapsed": 911.87,
+        "taskMs": 127.55,
+        "scriptMs": 35.17,
+        "layoutMs": 0,
+        "styleMs": 0,
+        "layoutCount": 0,
+        "styleCount": 0,
+        "mainThreadPercent": 13.99,
+        "heapMB": 2.91,
+        "scroll": 0,
+        "longTasks": 0,
+        "longTaskMax": 0,
+        "longAnimationFrames": 0,
+        "loaf": []
+      },
+      "scroll": {
+        "frames": {
+          "count": 60,
+          "p50": 16.7,
+          "p95": 16.7,
+          "max": 16.8,
+          "avg": 16.67,
+          "over25": 0,
+          "over50": 0,
+          "over100": 0
+        },
+        "intervals": [
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.8,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.8,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.5,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.8,
+          16.7,
+          16.5,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6
+        ],
+        "fps": 60.01,
+        "elapsed": 1014.78,
+        "taskMs": 384.68,
+        "scriptMs": 130.61,
+        "layoutMs": 4.21,
+        "styleMs": 65.52,
+        "layoutCount": 3,
+        "styleCount": 41,
+        "mainThreadPercent": 37.91,
+        "heapMB": 3.54,
+        "scroll": 1280,
+        "longTasks": 0,
+        "longTaskMax": 0,
+        "longAnimationFrames": 0,
+        "loaf": []
+      },
+      "dom": {
+        "elements": 1981,
+        "canvas": [
+          {
+            "id": "corridor-canvas",
+            "w": 1280,
+            "h": 800,
+            "pixels": 1024000,
+            "visible": true
+          },
+          {
+            "id": "corridor-particles",
+            "w": 1280,
+            "h": 800,
+            "pixels": 1024000,
+            "visible": true
+          },
+          {
+            "id": "home",
+            "w": 969,
+            "h": 766,
+            "pixels": 742254,
+            "visible": true
+          },
+          {
+            "id": "experience-view",
+            "w": 1,
+            "h": 1,
+            "pixels": 1,
+            "visible": true
+          },
+          {
+            "id": "inspect",
+            "w": 1,
+            "h": 1,
+            "pixels": 1,
+            "visible": true
+          },
+          {
+            "id": "paper-view",
+            "w": 1,
+            "h": 1,
+            "pixels": 1,
+            "visible": false
+          },
+          {
+            "id": "stack-view",
+            "w": 1,
+            "h": 1,
+            "pixels": 1,
+            "visible": true
+          },
+          {
+            "id": "writing-view",
+            "w": 1,
+            "h": 1,
+            "pixels": 1,
+            "visible": true
+          }
+        ],
+        "canvasRGBABytes": 11161036,
+        "images": [
+          {
+            "src": "/review-assets/logos/vector/guinness.svg",
+            "loading": "auto",
+            "natural": [
+              288,
+              288
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/hsbc-black.svg",
+            "loading": "auto",
+            "natural": [
+              300,
+              150
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/hsbc-black.svg",
+            "loading": "auto",
+            "natural": [
+              300,
+              150
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/vector/coforge.svg",
+            "loading": "auto",
+            "natural": [
+              280,
+              75
+            ],
+            "display": [
+              49,
+              22
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/hsbc-black.svg",
+            "loading": "auto",
+            "natural": [
+              300,
+              150
+            ],
+            "display": [
+              49,
+              22
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/vector/coforge.svg",
+            "loading": "auto",
+            "natural": [
+              280,
+              75
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/logos/spring.svg",
+            "loading": "auto",
+            "natural": [
+              150,
+              150
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/vector/bmsce.svg",
+            "loading": "auto",
+            "natural": [
+              288,
+              288
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/vector/augment-ai.svg",
+            "loading": "auto",
+            "natural": [
+              192,
+              192
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/vector/kaggle.svg",
+            "loading": "auto",
+            "natural": [
+              192,
+              74
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/vector/guinness.svg",
+            "loading": "auto",
+            "natural": [
+              288,
+              288
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/hsbc-black.svg",
+            "loading": "auto",
+            "natural": [
+              300,
+              150
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/hsbc-black.svg",
+            "loading": "auto",
+            "natural": [
+              300,
+              150
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/vector/coforge.svg",
+            "loading": "auto",
+            "natural": [
+              280,
+              75
+            ],
+            "display": [
+              49,
+              22
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/hsbc-black.svg",
+            "loading": "auto",
+            "natural": [
+              300,
+              150
+            ],
+            "display": [
+              49,
+              22
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/vector/coforge.svg",
+            "loading": "auto",
+            "natural": [
+              280,
+              75
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/logos/spring.svg",
+            "loading": "auto",
+            "natural": [
+              150,
+              150
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/vector/bmsce.svg",
+            "loading": "auto",
+            "natural": [
+              288,
+              288
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/vector/augment-ai.svg",
+            "loading": "auto",
+            "natural": [
+              192,
+              192
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/review-assets/logos/vector/kaggle.svg",
+            "loading": "auto",
+            "natural": [
+              192,
+              74
+            ],
+            "display": [
+              49,
+              49
+            ],
+            "inViewport": true,
+            "loaded": true
+          },
+          {
+            "src": "/logos/python.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/typescript.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/c.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/review-assets/logos/dark/cplusplus.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/postgresql.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/mysql.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/gnubash.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/tb-topology-star-3.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/tb-components.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/swagger.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/apachekafka.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/gcp-pubsub.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/tb-gauge.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/redis.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/grafana.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/prometheus.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/tb-shield-check.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/selenium.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/locust.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/redhat.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/archlinux.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/ubuntu.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/fastapi.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/review-assets/logos/dark/scalene.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/review-assets/logos/vector/line-profiler.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/review-assets/logos/dark/memray.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/review-assets/logos/vector/pjsip.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/kamailio.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/tb-clock-bolt.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/review-assets/logos/dark/sipp.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/openssl.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/postgresql.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/mongodb.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/apachekafka.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/apachespark.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/networkx.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/faiss.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/chroma.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/review-assets/logos/vector/hnsw.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/review-assets/logos/vector/camelot.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/ghostscript.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/review-assets/logos/dark/opendataloader.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/tb-brain.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/tb-server-cog.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/tb-database-search.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/langchain.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/review-assets/logos/dark/langgraph.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/pytorch.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/review-assets/logos/vector/unsloth.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/weightsandbiases.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/ollama.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/huggingface.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/gcp-compute-engine.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/gcp-gke.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/gcp-network.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              30,
+              30
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/azure.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/review-assets/logos/dark/aws.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/docker.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/kubernetes.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/tb-arrows-maximize.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/packer.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/terraform.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/logos/githubactions.svg",
+            "loading": "lazy",
+            "natural": [
+              0,
+              0
+            ],
+            "display": [
+              38,
+              38
+            ],
+            "inViewport": false,
+            "loaded": false
+          },
+          {
+            "src": "/review-assets/logos/dark/kaggle.svg",
+            "loading": "auto",
+            "natural": [
+              192,
+              74
+            ],
+            "display": [
+              44,
+              24
+            ],
+            "inViewport": false,
+            "loaded": true
+          }
+        ],
+        "filters": [],
+        "blur": 0,
+        "scrollHeight": 8523,
+        "webGL": false,
+        "screen": {
+          "width": 1280,
+          "height": 800,
+          "dpr": 1
+        }
+      },
+      "errors": []
+    },
+    {
+      "route": "/work/hsbc",
+      "rate": 4,
+      "width": 1280,
+      "height": 800,
+      "network": true,
+      "load": {
+        "navigation": {
+          "ttfb": 102.10000002384186,
+          "domInteractive": 660.6999999880791,
+          "dcl": 1396.3999999761581,
+          "load": 1447.5,
+          "htmlEncoded": 44636,
+          "htmlTransfer": 44936
+        },
+        "fcp": 1080,
+        "lcp": {
+          "time": 1080,
+          "size": 57827,
+          "element": "P#.cs-subtitle"
+        },
+        "cls": 0.002884637451171875,
+        "layoutShifts": [
+          {
+            "time": 1421.800000011921,
+            "value": 0.002884637451171875,
+            "input": false,
+            "sources": [
+              {
+                "node": "DIV#.wb-copy",
+                "previous": {
+                  "x": 887.015625,
+                  "y": 593.90625,
+                  "width": 332.796875,
+                  "height": 122.40625,
+                  "top": 593.90625,
+                  "right": 1219.8125,
+                  "bottom": 716.3125,
+                  "left": 887.015625
+                },
+                "current": {
+                  "x": 887.015625,
+                  "y": 606.109375,
+                  "width": 332.796875,
+                  "height": 122.40625,
+                  "top": 606.109375,
+                  "right": 1219.8125,
+                  "bottom": 728.515625,
+                  "left": 887.015625
+                }
+              },
+              {
+                "node": "SPAN#.",
+                "previous": {
+                  "x": 290.546875,
+                  "y": 761.78125,
+                  "width": 549.109375,
+                  "height": 19.59375,
+                  "top": 761.78125,
+                  "right": 839.65625,
+                  "bottom": 781.375,
+                  "left": 290.546875
+                },
+                "current": {
+                  "x": 290.546875,
+                  "y": 773.984375,
+                  "width": 444.953125,
+                  "height": 19.59375,
+                  "top": 773.984375,
+                  "right": 735.5,
+                  "bottom": 793.578125,
+                  "left": 290.546875
+                }
+              },
+              {
+                "node": "A#.arrow",
+                "previous": {
+                  "x": 1096.875,
+                  "y": 13,
+                  "width": 43,
+                  "height": 43,
+                  "top": 13,
+                  "right": 1139.875,
+                  "bottom": 56,
+                  "left": 1096.875
+                },
+                "current": {
+                  "x": 1040.875,
+                  "y": 13,
+                  "width": 43,
+                  "height": 43,
+                  "top": 13,
+                  "right": 1083.875,
+                  "bottom": 56,
+                  "left": 1040.875
+                }
+              },
+              {
+                "node": "A#.arrow",
+                "previous": {
+                  "x": 1151.875,
+                  "y": 13,
+                  "width": 43,
+                  "height": 43,
+                  "top": 13,
+                  "right": 1194.875,
+                  "bottom": 56,
+                  "left": 1151.875
+                },
+                "current": {
+                  "x": 1095.875,
+                  "y": 13,
+                  "width": 43,
+                  "height": 43,
+                  "top": 13,
+                  "right": 1138.875,
+                  "bottom": 56,
+                  "left": 1095.875
+                }
+              },
+              {
+                "node": "SPAN#position.",
+                "previous": {
+                  "x": 1051.8125,
+                  "y": 23.65625,
+                  "width": 34,
+                  "height": 21.6875,
+                  "top": 23.65625,
+                  "right": 1085.8125,
+                  "bottom": 45.34375,
+                  "left": 1051.8125
+                },
+                "current": {
+                  "x": 995.8125,
+                  "y": 23.65625,
+                  "width": 34,
+                  "height": 21.6875,
+                  "top": 23.65625,
+                  "right": 1029.8125,
+                  "bottom": 45.34375,
+                  "left": 995.8125
+                }
+              }
+            ]
+          }
+        ],
+        "loadLongTasks": 3,
+        "loadBlockingEstimate": 339,
+        "heapMB": 2.99,
+        "taskMs": 917.96,
+        "scriptMs": 99.89,
+        "layoutMs": 308.65,
+        "styleMs": 240.11,
+        "resourceGroups": {
+          "js": {
+            "requests": 7,
+            "encoded": 42207,
+            "transfer": 44307,
+            "decoded": 104754
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "transfer": 29700,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 4,
+            "encoded": 19922,
+            "transfer": 21122,
+            "decoded": 86731
+          },
+          "platform-stub": {
+            "requests": 2,
+            "encoded": 98,
+            "transfer": 698,
+            "decoded": 98
+          },
+          "image": {
+            "requests": 1,
+            "encoded": 485,
+            "transfer": 785,
+            "decoded": 1266
+          }
+        },
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "type": "script",
+            "encoded": 4771,
+            "transfer": 5071,
+            "decoded": 13983,
+            "start": 135.39999997615814,
+            "duration": 249.9000000357628
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "type": "link",
+            "encoded": 29400,
+            "transfer": 29700,
+            "decoded": 29400,
+            "start": 136.39999997615814,
+            "duration": 595.4000000357628
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "type": "link",
+            "encoded": 12425,
+            "transfer": 12725,
+            "decoded": 55361,
+            "start": 137,
+            "duration": 436.89999997615814
+          },
+          {
+            "path": "/_astro/styles.ciFbMbTF.css",
+            "type": "link",
+            "encoded": 4774,
+            "transfer": 5074,
+            "decoded": 22738,
+            "start": 137.5,
+            "duration": 251.10000002384186
+          },
+          {
+            "path": "/_astro/hsbc.CrZcb9pQ.css",
+            "type": "link",
+            "encoded": 1246,
+            "transfer": 1546,
+            "decoded": 4237,
+            "start": 138,
+            "duration": 185.19999998807907
+          },
+          {
+            "path": "/_astro/instruments._2PIlTJ3.css",
+            "type": "link",
+            "encoded": 1477,
+            "transfer": 1777,
+            "decoded": 4395,
+            "start": 138.39999997615814,
+            "duration": 342.60000002384186
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "type": "script",
+            "encoded": 67,
+            "transfer": 367,
+            "decoded": 47,
+            "start": 138.69999998807907,
+            "duration": 373.60000002384186
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.DCa0O-1z.js",
+            "type": "script",
+            "encoded": 7376,
+            "transfer": 7676,
+            "decoded": 16265,
+            "start": 169.89999997615814,
+            "duration": 494.9000000357628
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "type": "script",
+            "encoded": 1124,
+            "transfer": 1424,
+            "decoded": 2493,
+            "start": 387.5,
+            "duration": 249.10000002384186
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.Bhatd29m.js",
+            "type": "script",
+            "encoded": 23284,
+            "transfer": 23584,
+            "decoded": 60283,
+            "start": 655.1999999880791,
+            "duration": 249.30000001192093
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "type": "script",
+            "encoded": 880,
+            "transfer": 1180,
+            "decoded": 1761,
+            "start": 1073.800000011921,
+            "duration": 126.39999997615814
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "type": "script",
+            "encoded": 49,
+            "transfer": 349,
+            "decoded": 49,
+            "start": 1278.3999999761581,
+            "duration": 126.80000001192093
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "type": "script",
+            "encoded": 49,
+            "transfer": 349,
+            "decoded": 49,
+            "start": 1282.3999999761581,
+            "duration": 122.80000001192093
+          },
+          {
+            "path": "/_astro/render-worker-IRVemczI.js",
+            "type": "other",
+            "encoded": 4705,
+            "transfer": 5005,
+            "decoded": 9922,
+            "start": 1445.199999988079,
+            "duration": -24.099999964237213
+          },
+          {
+            "path": "/favicon.svg",
+            "type": "other",
+            "encoded": 485,
+            "transfer": 785,
+            "decoded": 1266,
+            "start": 1480.5,
+            "duration": 125.10000002384186
+          }
+        ],
+        "csp": []
+      },
+      "idle": {
+        "frames": {
+          "count": 54,
+          "p50": 16.7,
+          "p95": 16.8,
+          "max": 16.8,
+          "avg": 16.66,
+          "over25": 0,
+          "over50": 0,
+          "over100": 0
+        },
+        "intervals": [
+          16.7,
+          16.5,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.8,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.6,
+          16.8,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.8,
+          16.6
+        ],
+        "fps": 60.01,
+        "elapsed": 917.33,
+        "taskMs": 98.64,
+        "scriptMs": 21.81,
+        "layoutMs": 0,
+        "styleMs": 0,
+        "layoutCount": 0,
+        "styleCount": 0,
+        "mainThreadPercent": 10.75,
+        "heapMB": 2.81,
+        "scroll": 0,
+        "longTasks": 0,
+        "longTaskMax": 0,
+        "longAnimationFrames": 0,
+        "loaf": []
+      },
+      "scroll": {
+        "frames": {
+          "count": 60,
+          "p50": 16.7,
+          "p95": 16.8,
+          "max": 16.8,
+          "avg": 16.67,
+          "over25": 0,
+          "over50": 0,
+          "over100": 0
+        },
+        "intervals": [
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.8,
+          16.7,
+          16.6,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.8,
+          16.6,
+          16.6,
+          16.8,
+          16.6,
+          16.6,
+          16.8,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7
+        ],
+        "fps": 60,
+        "elapsed": 1009.98,
+        "taskMs": 315.04,
+        "scriptMs": 124.38,
+        "layoutMs": 0.6,
+        "styleMs": 69.53,
+        "layoutCount": 1,
+        "styleCount": 40,
+        "mainThreadPercent": 31.19,
+        "heapMB": 3.11,
+        "scroll": 1280,
+        "longTasks": 0,
+        "longTaskMax": 0,
+        "longAnimationFrames": 0,
+        "loaf": []
+      },
+      "dom": {
+        "elements": 1722,
+        "canvas": [
+          {
+            "id": "corridor-canvas",
+            "w": 1280,
+            "h": 800,
+            "pixels": 1024000,
+            "visible": true
+          },
+          {
+            "id": "corridor-particles",
+            "w": 1280,
+            "h": 800,
+            "pixels": 1024000,
+            "visible": true
+          },
+          {
+            "id": "case-view",
+            "w": 900,
+            "h": 390,
+            "pixels": 351000,
+            "visible": true
+          }
+        ],
+        "canvasRGBABytes": 9596000,
+        "images": [],
+        "filters": [
+          {
+            "selector": "readnav",
+            "filter": "none",
+            "backdrop": "blur(18px)",
+            "area": 89600
+          }
+        ],
+        "blur": 0,
+        "scrollHeight": 5025,
+        "webGL": false,
+        "screen": {
+          "width": 1280,
+          "height": 800,
+          "dpr": 1
+        }
+      },
+      "errors": []
+    },
+    {
+      "route": "/research/pinns",
+      "rate": 4,
+      "width": 1280,
+      "height": 800,
+      "network": true,
+      "load": {
+        "navigation": {
+          "ttfb": 102,
+          "domInteractive": 493.80000001192093,
+          "dcl": 1062.300000011921,
+          "load": 1156.5,
+          "htmlEncoded": 16033,
+          "htmlTransfer": 16333
+        },
+        "fcp": 856,
+        "lcp": {
+          "time": 856,
+          "size": 117860,
+          "element": "H1#.th-title"
+        },
+        "cls": 0.0023510070800781247,
+        "layoutShifts": [
+          {
+            "time": 1069.3999999761581,
+            "value": 0.0023510070800781247,
+            "input": false,
+            "sources": [
+              {
+                "node": "DIV#.wb-copy",
+                "previous": {
+                  "x": 887.015625,
+                  "y": 653.78125,
+                  "width": 332.796875,
+                  "height": 145.34375,
+                  "top": 653.78125,
+                  "right": 1219.8125,
+                  "bottom": 799.125,
+                  "left": 887.015625
+                },
+                "current": {
+                  "x": 887.015625,
+                  "y": 665.984375,
+                  "width": 332.796875,
+                  "height": 134.015625,
+                  "top": 665.984375,
+                  "right": 1219.8125,
+                  "bottom": 800,
+                  "left": 887.015625
+                }
+              },
+              {
+                "node": "A#.arrow",
+                "previous": {
+                  "x": 1096.875,
+                  "y": 13,
+                  "width": 43,
+                  "height": 43,
+                  "top": 13,
+                  "right": 1139.875,
+                  "bottom": 56,
+                  "left": 1096.875
+                },
+                "current": {
+                  "x": 1040.875,
+                  "y": 13,
+                  "width": 43,
+                  "height": 43,
+                  "top": 13,
+                  "right": 1083.875,
+                  "bottom": 56,
+                  "left": 1040.875
+                }
+              },
+              {
+                "node": "A#.arrow",
+                "previous": {
+                  "x": 1151.875,
+                  "y": 13,
+                  "width": 43,
+                  "height": 43,
+                  "top": 13,
+                  "right": 1194.875,
+                  "bottom": 56,
+                  "left": 1151.875
+                },
+                "current": {
+                  "x": 1095.875,
+                  "y": 13,
+                  "width": 43,
+                  "height": 43,
+                  "top": 13,
+                  "right": 1138.875,
+                  "bottom": 56,
+                  "left": 1095.875
+                }
+              },
+              {
+                "node": "SPAN#position.",
+                "previous": {
+                  "x": 1048.609375,
+                  "y": 23.65625,
+                  "width": 37,
+                  "height": 21.6875,
+                  "top": 23.65625,
+                  "right": 1085.609375,
+                  "bottom": 45.34375,
+                  "left": 1048.609375
+                },
+                "current": {
+                  "x": 992.609375,
+                  "y": 23.65625,
+                  "width": 37,
+                  "height": 21.6875,
+                  "top": 23.65625,
+                  "right": 1029.609375,
+                  "bottom": 45.34375,
+                  "left": 992.609375
+                }
+              }
+            ]
+          }
+        ],
+        "loadLongTasks": 1,
+        "loadBlockingEstimate": 161,
+        "heapMB": 2.61,
+        "taskMs": 615.65,
+        "scriptMs": 88.47,
+        "layoutMs": 252.73,
+        "styleMs": 57.41,
+        "resourceGroups": {
+          "js": {
+            "requests": 7,
+            "encoded": 42207,
+            "transfer": 44307,
+            "decoded": 104754
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "transfer": 29700,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 3,
+            "encoded": 18676,
+            "transfer": 19576,
+            "decoded": 82494
+          },
+          "platform-stub": {
+            "requests": 2,
+            "encoded": 98,
+            "transfer": 698,
+            "decoded": 98
+          },
+          "image": {
+            "requests": 1,
+            "encoded": 485,
+            "transfer": 785,
+            "decoded": 1266
+          }
+        },
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "type": "script",
+            "encoded": 4771,
+            "transfer": 5071,
+            "decoded": 13983,
+            "start": 144,
+            "duration": 232.69999998807907
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "type": "link",
+            "encoded": 29400,
+            "transfer": 29700,
+            "decoded": 29400,
+            "start": 144.89999997615814,
+            "duration": 577.4000000357628
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "type": "link",
+            "encoded": 12425,
+            "transfer": 12725,
+            "decoded": 55361,
+            "start": 145.80000001192093,
+            "duration": 342
+          },
+          {
+            "path": "/_astro/styles.ciFbMbTF.css",
+            "type": "link",
+            "encoded": 4774,
+            "transfer": 5074,
+            "decoded": 22738,
+            "start": 146.19999998807907,
+            "duration": 245.89999997615814
+          },
+          {
+            "path": "/_astro/instruments._2PIlTJ3.css",
+            "type": "link",
+            "encoded": 1477,
+            "transfer": 1777,
+            "decoded": 4395,
+            "start": 172,
+            "duration": 173.19999998807907
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "type": "script",
+            "encoded": 67,
+            "transfer": 367,
+            "decoded": 47,
+            "start": 172.5,
+            "duration": 173.0999999642372
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.DCa0O-1z.js",
+            "type": "script",
+            "encoded": 7376,
+            "transfer": 7676,
+            "decoded": 16265,
+            "start": 175.19999998807907,
+            "duration": 436.89999997615814
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.Bhatd29m.js",
+            "type": "script",
+            "encoded": 23284,
+            "transfer": 23584,
+            "decoded": 60283,
+            "start": 206.19999998807907,
+            "duration": 547.1000000238419
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "type": "script",
+            "encoded": 1124,
+            "transfer": 1424,
+            "decoded": 2493,
+            "start": 350.69999998807907,
+            "duration": 199.30000001192093
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "type": "script",
+            "encoded": 880,
+            "transfer": 1180,
+            "decoded": 1761,
+            "start": 851.8000000119209,
+            "duration": 130.5999999642372
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "type": "script",
+            "encoded": 49,
+            "transfer": 349,
+            "decoded": 49,
+            "start": 1014.3999999761581,
+            "duration": 124.30000001192093
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "type": "script",
+            "encoded": 49,
+            "transfer": 349,
+            "decoded": 49,
+            "start": 1018.3999999761581,
+            "duration": 136
+          },
+          {
+            "path": "/_astro/render-worker-IRVemczI.js",
+            "type": "other",
+            "encoded": 4705,
+            "transfer": 5005,
+            "decoded": 9922,
+            "start": 1146.0999999642372,
+            "duration": 23.700000047683716
+          },
+          {
+            "path": "/favicon.svg",
+            "type": "other",
+            "encoded": 485,
+            "transfer": 785,
+            "decoded": 1266,
+            "start": 1161.300000011921,
+            "duration": 120
+          }
+        ],
+        "csp": []
+      },
+      "idle": {
+        "frames": {
+          "count": 54,
+          "p50": 16.7,
+          "p95": 16.8,
+          "max": 16.8,
+          "avg": 16.67,
+          "over25": 0,
+          "over50": 0,
+          "over100": 0
+        },
+        "intervals": [
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.8,
+          16.6,
+          16.6,
+          16.8,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.8,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7
+        ],
+        "fps": 60,
+        "elapsed": 910.12,
+        "taskMs": 125.27,
+        "scriptMs": 29.64,
+        "layoutMs": 0,
+        "styleMs": 0,
+        "layoutCount": 0,
+        "styleCount": 0,
+        "mainThreadPercent": 13.76,
+        "heapMB": 2.89,
+        "scroll": 0,
+        "longTasks": 0,
+        "longTaskMax": 0,
+        "longAnimationFrames": 0,
+        "loaf": []
+      },
+      "scroll": {
+        "frames": {
+          "count": 60,
+          "p50": 16.7,
+          "p95": 16.8,
+          "max": 16.8,
+          "avg": 16.66,
+          "over25": 0,
+          "over50": 0,
+          "over100": 0
+        },
+        "intervals": [
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.5,
+          16.8,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.8,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.8,
+          16.6,
+          16.6,
+          16.8,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6
+        ],
+        "fps": 60.01,
+        "elapsed": 1014.6,
+        "taskMs": 262.69,
+        "scriptMs": 115.91,
+        "layoutMs": 2.4,
+        "styleMs": 18.16,
+        "layoutCount": 2,
+        "styleCount": 41,
+        "mainThreadPercent": 25.89,
+        "heapMB": 2.74,
+        "scroll": 1280,
+        "longTasks": 0,
+        "longTaskMax": 0,
+        "longAnimationFrames": 0,
+        "loaf": []
+      },
+      "dom": {
+        "elements": 244,
+        "canvas": [
+          {
+            "id": "corridor-canvas",
+            "w": 1280,
+            "h": 800,
+            "pixels": 1024000,
+            "visible": true
+          },
+          {
+            "id": "corridor-particles",
+            "w": 1280,
+            "h": 800,
+            "pixels": 1024000,
+            "visible": true
+          },
+          {
+            "id": "case-view",
+            "w": 900,
+            "h": 390,
+            "pixels": 351000,
+            "visible": true
+          }
+        ],
+        "canvasRGBABytes": 9596000,
+        "images": [],
+        "filters": [
+          {
+            "selector": "readnav",
+            "filter": "none",
+            "backdrop": "blur(18px)",
+            "area": 89600
+          }
+        ],
+        "blur": 0,
+        "scrollHeight": 2776,
+        "webGL": false,
+        "screen": {
+          "width": 1280,
+          "height": 800,
+          "dpr": 1
+        }
+      },
+      "errors": []
+    },
+    {
+      "route": "/articles",
+      "rate": 4,
+      "width": 1280,
+      "height": 800,
+      "network": true,
+      "load": {
+        "navigation": {
+          "ttfb": 102.19999998807907,
+          "domInteractive": 184.60000002384186,
+          "dcl": 819.6999999880791,
+          "load": 942.1000000238419,
+          "htmlEncoded": 8917,
+          "htmlTransfer": 9217
+        },
+        "fcp": 668,
+        "lcp": {
+          "time": 668,
+          "size": 31892,
+          "element": "P#.article-excerpt"
+        },
+        "cls": 0.008573195266723633,
+        "layoutShifts": [
+          {
+            "time": 770.5,
+            "value": 0.0016584491729736328,
+            "input": false,
+            "sources": [
+              {
+                "node": "undefined#.",
+                "previous": {
+                  "x": 271,
+                  "y": 212.390625,
+                  "width": 737,
+                  "height": 62,
+                  "top": 212.390625,
+                  "right": 1008,
+                  "bottom": 274.390625,
+                  "left": 271
+                },
+                "current": {
+                  "x": 272,
+                  "y": 207.390625,
+                  "width": 736,
+                  "height": 62,
+                  "top": 207.390625,
+                  "right": 1008,
+                  "bottom": 269.390625,
+                  "left": 272
+                }
+              },
+              {
+                "node": "DIV#.nav-actions",
+                "previous": {
+                  "x": 865.75,
+                  "y": 17.5,
+                  "width": 329.125,
+                  "height": 44,
+                  "top": 17.5,
+                  "right": 1194.875,
+                  "bottom": 61.5,
+                  "left": 865.75
+                },
+                "current": {
+                  "x": 854.109375,
+                  "y": 17.5,
+                  "width": 340.765625,
+                  "height": 44,
+                  "top": 17.5,
+                  "right": 1194.875,
+                  "bottom": 61.5,
+                  "left": 854.109375
+                }
+              },
+              {
+                "node": "P#.article-excerpt",
+                "previous": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 0,
+                  "height": 0,
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "current": {
+                  "x": 272,
+                  "y": 787.078125,
+                  "width": 594.046875,
+                  "height": 12.921875,
+                  "top": 787.078125,
+                  "right": 866.046875,
+                  "bottom": 800,
+                  "left": 272
+                }
+              },
+              {
+                "node": "DIV#.article-tags",
+                "previous": {
+                  "x": 386.53125,
+                  "y": 324.21875,
+                  "width": 236.71875,
+                  "height": 19.59375,
+                  "top": 324.21875,
+                  "right": 623.25,
+                  "bottom": 343.8125,
+                  "left": 386.53125
+                },
+                "current": {
+                  "x": 393.578125,
+                  "y": 324.21875,
+                  "width": 239.90625,
+                  "height": 19.59375,
+                  "top": 324.21875,
+                  "right": 633.484375,
+                  "bottom": 343.8125,
+                  "left": 393.578125
+                }
+              },
+              {
+                "node": "DIV#.article-tags",
+                "previous": {
+                  "x": 345.484375,
+                  "y": 660.9375,
+                  "width": 195.953125,
+                  "height": 19.59375,
+                  "top": 660.9375,
+                  "right": 541.4375,
+                  "bottom": 680.53125,
+                  "left": 345.484375
+                },
+                "current": {
+                  "x": 349.453125,
+                  "y": 660.9375,
+                  "width": 200.796875,
+                  "height": 19.59375,
+                  "top": 660.9375,
+                  "right": 550.25,
+                  "bottom": 680.53125,
+                  "left": 349.453125
+                }
+              }
+            ]
+          },
+          {
+            "time": 824,
+            "value": 0.00691474609375,
+            "input": false,
+            "sources": [
+              {
+                "node": "DIV#.nav-actions",
+                "previous": {
+                  "x": 854.109375,
+                  "y": 17.5,
+                  "width": 340.765625,
+                  "height": 44,
+                  "top": 17.5,
+                  "right": 1194.875,
+                  "bottom": 61.5,
+                  "left": 854.109375
+                },
+                "current": {
+                  "x": 540.109375,
+                  "y": 17.5,
+                  "width": 340.765625,
+                  "height": 44,
+                  "top": 17.5,
+                  "right": 880.875,
+                  "bottom": 61.5,
+                  "left": 540.109375
+                }
+              },
+              {
+                "node": "DETAILS#.menu",
+                "previous": {
+                  "x": 1139.203125,
+                  "y": 17.5,
+                  "width": 56.421875,
+                  "height": 44,
+                  "top": 17.5,
+                  "right": 1195.625,
+                  "bottom": 61.5,
+                  "left": 1139.203125
+                },
+                "current": {
+                  "x": 825.203125,
+                  "y": 17.5,
+                  "width": 56.421875,
+                  "height": 44,
+                  "top": 17.5,
+                  "right": 881.625,
+                  "bottom": 61.5,
+                  "left": 825.203125
+                }
+              }
+            ]
+          }
+        ],
+        "loadLongTasks": 1,
+        "loadBlockingEstimate": 61,
+        "heapMB": 2.72,
+        "taskMs": 393.09,
+        "scriptMs": 58.68,
+        "layoutMs": 101.38,
+        "styleMs": 54.44,
+        "resourceGroups": {
+          "js": {
+            "requests": 7,
+            "encoded": 42207,
+            "transfer": 44307,
+            "decoded": 104754
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "transfer": 29700,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 3,
+            "encoded": 18676,
+            "transfer": 19576,
+            "decoded": 82494
+          },
+          "platform-stub": {
+            "requests": 2,
+            "encoded": 98,
+            "transfer": 698,
+            "decoded": 98
+          },
+          "image": {
+            "requests": 1,
+            "encoded": 485,
+            "transfer": 785,
+            "decoded": 1266
+          }
+        },
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "type": "script",
+            "encoded": 4771,
+            "transfer": 5071,
+            "decoded": 13983,
+            "start": 145.9000000357628,
+            "duration": 224.89999997615814
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "type": "link",
+            "encoded": 29400,
+            "transfer": 29700,
+            "decoded": 29400,
+            "start": 147.10000002384186,
+            "duration": 580.3000000119209
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "type": "link",
+            "encoded": 12425,
+            "transfer": 12725,
+            "decoded": 55361,
+            "start": 147.80000001192093,
+            "duration": 376.39999997615814
+          },
+          {
+            "path": "/_astro/styles.ciFbMbTF.css",
+            "type": "link",
+            "encoded": 4774,
+            "transfer": 5074,
+            "decoded": 22738,
+            "start": 148.30000001192093,
+            "duration": 249.5
+          },
+          {
+            "path": "/_astro/instruments._2PIlTJ3.css",
+            "type": "link",
+            "encoded": 1477,
+            "transfer": 1777,
+            "decoded": 4395,
+            "start": 173.4000000357628,
+            "duration": 193.29999995231628
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "type": "script",
+            "encoded": 67,
+            "transfer": 367,
+            "decoded": 47,
+            "start": 174,
+            "duration": 146.30000001192093
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.DCa0O-1z.js",
+            "type": "script",
+            "encoded": 7376,
+            "transfer": 7676,
+            "decoded": 16265,
+            "start": 176.60000002384186,
+            "duration": 410.5
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.Bhatd29m.js",
+            "type": "script",
+            "encoded": 23284,
+            "transfer": 23584,
+            "decoded": 60283,
+            "start": 181.60000002384186,
+            "duration": 577.3000000119209
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "type": "script",
+            "encoded": 1124,
+            "transfer": 1424,
+            "decoded": 2493,
+            "start": 324.30000001192093,
+            "duration": 215.39999997615814
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "type": "script",
+            "encoded": 880,
+            "transfer": 1180,
+            "decoded": 1761,
+            "start": 661.9000000357628,
+            "duration": 128.79999995231628
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "type": "script",
+            "encoded": 49,
+            "transfer": 349,
+            "decoded": 49,
+            "start": 811,
+            "duration": 122.19999998807907
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "type": "script",
+            "encoded": 49,
+            "transfer": 349,
+            "decoded": 49,
+            "start": 814.8000000119209,
+            "duration": 118.39999997615814
+          },
+          {
+            "path": "/_astro/render-worker-IRVemczI.js",
+            "type": "other",
+            "encoded": 4705,
+            "transfer": 5005,
+            "decoded": 9922,
+            "start": 941.8000000119209,
+            "duration": 22.19999998807907
+          },
+          {
+            "path": "/favicon.svg",
+            "type": "other",
+            "encoded": 485,
+            "transfer": 785,
+            "decoded": 1266,
+            "start": 947,
+            "duration": 128.4000000357628
+          }
+        ],
+        "csp": []
+      },
+      "idle": {
+        "frames": {
+          "count": 55,
+          "p50": 16.7,
+          "p95": 16.7,
+          "max": 16.8,
+          "avg": 16.67,
+          "over25": 0,
+          "over50": 0,
+          "over100": 0
+        },
+        "intervals": [
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.5,
+          16.7,
+          16.8,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.8,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7
+        ],
+        "fps": 60,
+        "elapsed": 930.08,
+        "taskMs": 65.29,
+        "scriptMs": 17.23,
+        "layoutMs": 0,
+        "styleMs": 0,
+        "layoutCount": 0,
+        "styleCount": 0,
+        "mainThreadPercent": 7.02,
+        "heapMB": 2.57,
+        "scroll": 0,
+        "longTasks": 0,
+        "longTaskMax": 0,
+        "longAnimationFrames": 0,
+        "loaf": []
+      },
+      "scroll": {
+        "frames": {
+          "count": 54,
+          "p50": 16.7,
+          "p95": 33.4,
+          "max": 33.4,
+          "avg": 18.52,
+          "over25": 6,
+          "over50": 0,
+          "over100": 0
+        },
+        "intervals": [
+          33.3,
+          33.4,
+          33.3,
+          16.7,
+          33.3,
+          33.4,
+          16.6,
+          33.4,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.8,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.8,
+          16.6,
+          16.6,
+          16.7,
+          16.7
+        ],
+        "fps": 54,
+        "elapsed": 1032.62,
+        "taskMs": 203.13,
+        "scriptMs": 106.57,
+        "layoutMs": 1.22,
+        "styleMs": 23.85,
+        "layoutCount": 3,
+        "styleCount": 57,
+        "mainThreadPercent": 19.67,
+        "heapMB": 2.87,
+        "scroll": 718,
+        "longTasks": 0,
+        "longTaskMax": 0,
+        "longAnimationFrames": 0,
+        "loaf": []
+      },
+      "dom": {
+        "elements": 155,
+        "canvas": [
+          {
+            "id": "corridor-canvas",
+            "w": 1280,
+            "h": 800,
+            "pixels": 1024000,
+            "visible": true
+          },
+          {
+            "id": "corridor-particles",
+            "w": 1280,
+            "h": 800,
+            "pixels": 1024000,
+            "visible": true
+          }
+        ],
+        "canvasRGBABytes": 8192000,
+        "images": [],
+        "filters": [],
+        "blur": 0,
+        "scrollHeight": 1518,
+        "webGL": false,
+        "screen": {
+          "width": 1280,
+          "height": 800,
+          "dpr": 1
+        }
+      },
+      "errors": []
+    },
+    {
+      "route": "/articles/the-layer-nobody-talks-about",
+      "rate": 4,
+      "width": 1280,
+      "height": 800,
+      "network": true,
+      "load": {
+        "navigation": {
+          "ttfb": 105.30000001192093,
+          "domInteractive": 189.69999998807907,
+          "dcl": 879.4000000357628,
+          "load": 1003.1999999880791,
+          "htmlEncoded": 13981,
+          "htmlTransfer": 14281
+        },
+        "fcp": 720,
+        "lcp": {
+          "time": 720,
+          "size": 80510,
+          "element": "P#.th-body"
+        },
+        "cls": 0.06346721665859222,
+        "layoutShifts": [
+          {
+            "time": 798.4000000357628,
+            "value": 0.056552470564842215,
+            "input": false,
+            "sources": [
+              {
+                "node": "P#.th-body",
+                "previous": {
+                  "x": 272,
+                  "y": 671.46875,
+                  "width": 498.3125,
+                  "height": 128.53125,
+                  "top": 671.46875,
+                  "right": 770.3125,
+                  "bottom": 800,
+                  "left": 272
+                },
+                "current": {
+                  "x": 271,
+                  "y": 646.671875,
+                  "width": 595.046875,
+                  "height": 123.984375,
+                  "top": 646.671875,
+                  "right": 866.046875,
+                  "bottom": 770.65625,
+                  "left": 271
+                }
+              },
+              {
+                "node": "undefined#.",
+                "previous": {
+                  "x": 272,
+                  "y": 234.078125,
+                  "width": 736,
+                  "height": 62,
+                  "top": 234.078125,
+                  "right": 1008,
+                  "bottom": 296.078125,
+                  "left": 272
+                },
+                "current": {
+                  "x": 272,
+                  "y": 229.078125,
+                  "width": 736,
+                  "height": 62,
+                  "top": 229.078125,
+                  "right": 1008,
+                  "bottom": 291.078125,
+                  "left": 272
+                }
+              },
+              {
+                "node": "DIV#.nav-actions",
+                "previous": {
+                  "x": 865.75,
+                  "y": 17.5,
+                  "width": 329.125,
+                  "height": 44,
+                  "top": 17.5,
+                  "right": 1194.875,
+                  "bottom": 61.5,
+                  "left": 865.75
+                },
+                "current": {
+                  "x": 854.109375,
+                  "y": 17.5,
+                  "width": 340.765625,
+                  "height": 44,
+                  "top": 17.5,
+                  "right": 1194.875,
+                  "bottom": 61.5,
+                  "left": 854.109375
+                }
+              },
+              {
+                "node": "P#.th-body",
+                "previous": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 0,
+                  "height": 0,
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "current": {
+                  "x": 272,
+                  "y": 782.65625,
+                  "width": 594.046875,
+                  "height": 17.34375,
+                  "top": 782.65625,
+                  "right": 866.046875,
+                  "bottom": 800,
+                  "left": 272
+                }
+              }
+            ]
+          },
+          {
+            "time": 885.6999999880791,
+            "value": 0.00691474609375,
+            "input": false,
+            "sources": [
+              {
+                "node": "DIV#.nav-actions",
+                "previous": {
+                  "x": 854.109375,
+                  "y": 17.5,
+                  "width": 340.765625,
+                  "height": 44,
+                  "top": 17.5,
+                  "right": 1194.875,
+                  "bottom": 61.5,
+                  "left": 854.109375
+                },
+                "current": {
+                  "x": 540.109375,
+                  "y": 17.5,
+                  "width": 340.765625,
+                  "height": 44,
+                  "top": 17.5,
+                  "right": 880.875,
+                  "bottom": 61.5,
+                  "left": 540.109375
+                }
+              },
+              {
+                "node": "DETAILS#.menu",
+                "previous": {
+                  "x": 1139.203125,
+                  "y": 17.5,
+                  "width": 56.421875,
+                  "height": 44,
+                  "top": 17.5,
+                  "right": 1195.625,
+                  "bottom": 61.5,
+                  "left": 1139.203125
+                },
+                "current": {
+                  "x": 825.203125,
+                  "y": 17.5,
+                  "width": 56.421875,
+                  "height": 44,
+                  "top": 17.5,
+                  "right": 881.625,
+                  "bottom": 61.5,
+                  "left": 825.203125
+                }
+              }
+            ]
+          }
+        ],
+        "loadLongTasks": 1,
+        "loadBlockingEstimate": 97,
+        "heapMB": 2.73,
+        "taskMs": 468.99,
+        "scriptMs": 68.37,
+        "layoutMs": 154.5,
+        "styleMs": 58.03,
+        "resourceGroups": {
+          "js": {
+            "requests": 7,
+            "encoded": 42207,
+            "transfer": 44307,
+            "decoded": 104754
+          },
+          "font": {
+            "requests": 1,
+            "encoded": 29400,
+            "transfer": 29700,
+            "decoded": 29400
+          },
+          "css": {
+            "requests": 3,
+            "encoded": 18676,
+            "transfer": 19576,
+            "decoded": 82494
+          },
+          "platform-stub": {
+            "requests": 2,
+            "encoded": 98,
+            "transfer": 698,
+            "decoded": 98
+          },
+          "image": {
+            "requests": 1,
+            "encoded": 485,
+            "transfer": 785,
+            "decoded": 1266
+          }
+        },
+        "requests": [
+          {
+            "path": "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+            "type": "script",
+            "encoded": 4771,
+            "transfer": 5071,
+            "decoded": 13983,
+            "start": 138.19999998807907,
+            "duration": 235.4000000357628
+          },
+          {
+            "path": "/fonts/geist-latin-wght-normal.woff2",
+            "type": "link",
+            "encoded": 29400,
+            "transfer": 29700,
+            "decoded": 29400,
+            "start": 139.19999998807907,
+            "duration": 592
+          },
+          {
+            "path": "/_astro/instruments.Cnu5xL6T.css",
+            "type": "link",
+            "encoded": 12425,
+            "transfer": 12725,
+            "decoded": 55361,
+            "start": 139.80000001192093,
+            "duration": 390.30000001192093
+          },
+          {
+            "path": "/_astro/styles.ciFbMbTF.css",
+            "type": "link",
+            "encoded": 4774,
+            "transfer": 5074,
+            "decoded": 22738,
+            "start": 140.5,
+            "duration": 249
+          },
+          {
+            "path": "/_astro/instruments._2PIlTJ3.css",
+            "type": "link",
+            "encoded": 1477,
+            "transfer": 1777,
+            "decoded": 4395,
+            "start": 165.4000000357628,
+            "duration": 177
+          },
+          {
+            "path": "/_astro/page.DdqQKad9.js",
+            "type": "script",
+            "encoded": 67,
+            "transfer": 367,
+            "decoded": 47,
+            "start": 166,
+            "duration": 161.10000002384186
+          },
+          {
+            "path": "/_astro/CorridorBackground.astro_astro_type_script_index_0_lang.DCa0O-1z.js",
+            "type": "script",
+            "encoded": 7376,
+            "transfer": 7676,
+            "decoded": 16265,
+            "start": 168.60000002384186,
+            "duration": 423.39999997615814
+          },
+          {
+            "path": "/_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.Bhatd29m.js",
+            "type": "script",
+            "encoded": 23284,
+            "transfer": 23584,
+            "decoded": 60283,
+            "start": 187.9000000357628,
+            "duration": 575.1999999880791
+          },
+          {
+            "path": "/_astro/prefetch.DxIALaZb.js",
+            "type": "script",
+            "encoded": 1124,
+            "transfer": 1424,
+            "decoded": 2493,
+            "start": 330.60000002384186,
+            "duration": 215.0999999642372
+          },
+          {
+            "path": "/_astro/preload-helper.DygEbaNj.js",
+            "type": "script",
+            "encoded": 880,
+            "transfer": 1180,
+            "decoded": 1761,
+            "start": 706.3000000119209,
+            "duration": 132.10000002384186
+          },
+          {
+            "path": "/_vercel/insights/script.js",
+            "type": "script",
+            "encoded": 49,
+            "transfer": 349,
+            "decoded": 49,
+            "start": 868.9000000357628,
+            "duration": 126.29999995231628
+          },
+          {
+            "path": "/_vercel/speed-insights/script.js",
+            "type": "script",
+            "encoded": 49,
+            "transfer": 349,
+            "decoded": 49,
+            "start": 872.9000000357628,
+            "duration": 122.29999995231628
+          },
+          {
+            "path": "/_astro/render-worker-IRVemczI.js",
+            "type": "other",
+            "encoded": 4705,
+            "transfer": 5005,
+            "decoded": 9922,
+            "start": 1002.6000000238419,
+            "duration": 23.099999964237213
+          },
+          {
+            "path": "/favicon.svg",
+            "type": "other",
+            "encoded": 485,
+            "transfer": 785,
+            "decoded": 1266,
+            "start": 1007.6000000238419,
+            "duration": 128.5999999642372
+          }
+        ],
+        "csp": []
+      },
+      "idle": {
+        "frames": {
+          "count": 55,
+          "p50": 16.7,
+          "p95": 16.7,
+          "max": 16.8,
+          "avg": 16.67,
+          "over25": 0,
+          "over50": 0,
+          "over100": 0
+        },
+        "intervals": [
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.5,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.8,
+          16.6,
+          16.7,
+          16.6,
+          16.8,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7
+        ],
+        "fps": 60,
+        "elapsed": 919.31,
+        "taskMs": 68.06,
+        "scriptMs": 17.77,
+        "layoutMs": 0,
+        "styleMs": 0,
+        "layoutCount": 0,
+        "styleCount": 0,
+        "mainThreadPercent": 7.4,
+        "heapMB": 2.57,
+        "scroll": 0,
+        "longTasks": 0,
+        "longTaskMax": 0,
+        "longAnimationFrames": 0,
+        "loaf": []
+      },
+      "scroll": {
+        "frames": {
+          "count": 54,
+          "p50": 16.7,
+          "p95": 33.3,
+          "max": 33.4,
+          "avg": 18.52,
+          "over25": 6,
+          "over50": 0,
+          "over100": 0
+        },
+        "intervals": [
+          33.4,
+          33.3,
+          33.3,
+          16.7,
+          33.4,
+          33.3,
+          16.7,
+          33.2,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.6,
+          16.7,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7,
+          16.7,
+          16.6,
+          16.7
+        ],
+        "fps": 54,
+        "elapsed": 1025.43,
+        "taskMs": 206.65,
+        "scriptMs": 101.72,
+        "layoutMs": 1.99,
+        "styleMs": 20.61,
+        "layoutCount": 4,
+        "styleCount": 36,
+        "mainThreadPercent": 20.15,
+        "heapMB": 2.93,
+        "scroll": 1280,
+        "longTasks": 0,
+        "longTaskMax": 0,
+        "longAnimationFrames": 0,
+        "loaf": []
+      },
+      "dom": {
+        "elements": 189,
+        "canvas": [
+          {
+            "id": "corridor-canvas",
+            "w": 1280,
+            "h": 800,
+            "pixels": 1024000,
+            "visible": true
+          },
+          {
+            "id": "corridor-particles",
+            "w": 1280,
+            "h": 800,
+            "pixels": 1024000,
+            "visible": true
+          }
+        ],
+        "canvasRGBABytes": 8192000,
+        "images": [],
+        "filters": [],
+        "blur": 0,
+        "scrollHeight": 5587,
+        "webGL": false,
+        "screen": {
+          "width": 1280,
+          "height": 800,
+          "dpr": 1
+        }
+      },
+      "errors": []
+    }
+  ],
+  "memoryRuns": [],
+  "errors": [],
+  "assets": [
+    {
+      "path": "PINNs_whitepaper.pdf",
+      "bytes": 562082
+    },
+    {
+      "path": "review-assets/logos/kaggle-black.png",
+      "bytes": 290034
+    },
+    {
+      "path": "work/hsbc/index.html",
+      "bytes": 243117
+    },
+    {
+      "path": "og-image.jpg",
+      "bytes": 212733
+    },
+    {
+      "path": "_astro/profilePicture.BBy4YoIW.webp",
+      "bytes": 211476
+    },
+    {
+      "path": "recommendations/index.html",
+      "bytes": 168319
+    },
+    {
+      "path": "experience/index.html",
+      "bytes": 168279
+    },
+    {
+      "path": "featured/index.html",
+      "bytes": 168263
+    },
+    {
+      "path": "projects/index.html",
+      "bytes": 168263
+    },
+    {
+      "path": "contact/index.html",
+      "bytes": 168255
+    },
+    {
+      "path": "impact/index.html",
+      "bytes": 168247
+    },
+    {
+      "path": "stack/index.html",
+      "bytes": 168242
+    },
+    {
+      "path": "about/index.html",
+      "bytes": 168239
+    },
+    {
+      "path": "index.html",
+      "bytes": 168152
+    },
+    {
+      "path": "logos/scalene.png",
+      "bytes": 116310
+    },
+    {
+      "path": "logos/memray.png",
+      "bytes": 99024
+    },
+    {
+      "path": "_astro/InstrumentsLayout.astro_astro_type_script_index_0_lang.Bhatd29m.js",
+      "bytes": 60283
+    },
+    {
+      "path": "articles/the-space-between-stars/index.html",
+      "bytes": 58459
+    },
+    {
+      "path": "_astro/instruments.Cnu5xL6T.css",
+      "bytes": 55361
+    },
+    {
+      "path": "research/pinns/index.html",
+      "bytes": 54504
+    },
+    {
+      "path": "logos/pjsip.png",
+      "bytes": 51043
+    },
+    {
+      "path": "work/process-dashboard/index.html",
+      "bytes": 50410
+    },
+    {
+      "path": "research/controla/index.html",
+      "bytes": 50357
+    },
+    {
+      "path": "articles/what-it-takes-to-leave-a-system-alone/index.html",
+      "bytes": 47693
+    },
+    {
+      "path": "work/ashwingupta-dev/index.html",
+      "bytes": 47393
+    },
+    {
+      "path": "research/scholaros/index.html",
+      "bytes": 45888
+    },
+    {
+      "path": "work/here-app/index.html",
+      "bytes": 45607
+    },
+    {
+      "path": "logos/sipp.png",
+      "bytes": 45161
+    },
+    {
+      "path": "articles/the-layer-nobody-talks-about/index.html",
+      "bytes": 44935
+    },
+    {
+      "path": "work/skill-recommendation-engine/index.html",
+      "bytes": 43809
+    },
+    {
+      "path": "work/azure-infra-docs/index.html",
+      "bytes": 43637
+    },
+    {
+      "path": "work/pageindexollama/index.html",
+      "bytes": 43056
+    },
+    {
+      "path": "research/physclip/index.html",
+      "bytes": 43034
+    },
+    {
+      "path": "work/agent-control/index.html",
+      "bytes": 39796
+    },
+    {
+      "path": "logos/camelot.png",
+      "bytes": 37858
+    },
+    {
+      "path": "review-assets/logos/dark/bmsce.svg",
+      "bytes": 34994
+    },
+    {
+      "path": "review-assets/logos/vector/bmsce.svg",
+      "bytes": 34994
+    },
+    {
+      "path": "_astro/viewer.YY6w7aGX.js",
+      "bytes": 31364
+    },
+    {
+      "path": "articles/index.html",
+      "bytes": 30636
+    },
+    {
+      "path": "fonts/geist-latin-wght-normal.woff2",
+      "bytes": 29400
+    },
+    {
+      "path": "_astro/playfair-display-latin-800-normal.D0Xz4t1K.woff",
+      "bytes": 28272
+    },
+    {
+      "path": "_astro/Ashwin_Gupta_AI_Systems_Engineer.BRypRC2O.docx",
+      "bytes": 27590
+    },
+    {
+      "path": "review-assets/logos/vector/guinness.svg",
+      "bytes": 27567
+    },
+    {
+      "path": "_astro/playfair-display-latin-400-italic.hIeePEuE.woff",
+      "bytes": 27268
+    },
+    {
+      "path": "_astro/playfair-display-latin-800-normal.lwhkvH_6.woff2",
+      "bytes": 23272
+    },
+    {
+      "path": "_astro/styles.ciFbMbTF.css",
+      "bytes": 22738
+    },
+    {
+      "path": "_astro/playfair-display-latin-400-italic.LeeEXsx5.woff2",
+      "bytes": 21884
+    },
+    {
+      "path": "logos/hnsw.png",
+      "bytes": 19907
+    },
+    {
+      "path": "_astro/dm-sans-latin-500-normal.Dr3UlScf.woff",
+      "bytes": 18520
+    },
+    {
+      "path": "_astro/dm-sans-latin-400-normal.BwCSEQnW.woff",
+      "bytes": 18356
+    },
+    {
+      "path": "_astro/dm-sans-latin-600-normal.BmdmIIQ2.woff",
+      "bytes": 18320
+    },
+    {
+      "path": "_astro/playfair-display-latin-ext-400-italic.CZOjvne0.woff",
+      "bytes": 17444
+    },
+    {
+      "path": "_astro/playfair-display-latin-ext-800-normal.DD7uHqs8.woff",
+      "bytes": 16476
+    },
+    {
+      "path": "_astro/CorridorBackground.astro_astro_type_script_index_0_lang.DCa0O-1z.js",
+      "bytes": 16265
+    },
+    {
+      "path": "logos/opendataloader.webp",
+      "bytes": 15302
+    },
+    {
+      "path": "_astro/playfair-display-cyrillic-400-italic.24vVh5t9.woff",
+      "bytes": 15280
+    },
+    {
+      "path": "_astro/dm-mono-latin-400-normal.4GdczIuU.woff2",
+      "bytes": 14820
+    },
+    {
+      "path": "_astro/playfair-display-cyrillic-800-normal.Drcgs-AM.woff",
+      "bytes": 14556
+    },
+    {
+      "path": "logos/unsloth.png",
+      "bytes": 14328
+    },
+    {
+      "path": "_astro/dm-sans-latin-500-normal.B9HHJjqV.woff2",
+      "bytes": 14304
+    },
+    {
+      "path": "_astro/dm-sans-latin-400-normal.CW0RaeGs.woff2",
+      "bytes": 14200
+    },
+    {
+      "path": "_astro/dm-sans-latin-600-normal.Aqo67rzb.woff2",
+      "bytes": 14144
+    },
+    {
+      "path": "_astro/ClientRouter.astro_astro_type_script_index_0_lang.4A8JW69r.js",
+      "bytes": 13983
+    },
+    {
+      "path": "_astro/playfair-display-latin-ext-400-italic.zVOgzDMq.woff2",
+      "bytes": 13668
+    },
+    {
+      "path": "_astro/playfair-display-latin-ext-800-normal.ZgHWgVpM.woff2",
+      "bytes": 12968
+    },
+    {
+      "path": "_astro/playfair-display-cyrillic-400-italic.drKdN10-.woff2",
+      "bytes": 12664
+    },
+    {
+      "path": "_astro/playfair-display-cyrillic-800-normal.BNMG-Q7a.woff2",
+      "bytes": 12396
+    },
+    {
+      "path": "_astro/dm-mono-latin-400-normal.-0xN8mdc.woff",
+      "bytes": 11212
+    },
+    {
+      "path": "404.html",
+      "bytes": 10258
+    },
+    {
+      "path": "_astro/dm-sans-latin-ext-500-normal.DR84L5F-.woff",
+      "bytes": 10068
+    },
+    {
+      "path": "_astro/dm-sans-latin-ext-600-normal.DRtaDpgU.woff",
+      "bytes": 10024
+    },
+    {
+      "path": "_astro/dm-sans-latin-ext-400-normal.BjWJ59Pq.woff",
+      "bytes": 9976
+    },
+    {
+      "path": "review-assets/logos/vector/unsloth.svg",
+      "bytes": 9924
+    },
+    {
+      "path": "_astro/render-worker-IRVemczI.js",
+      "bytes": 9922
+    },
+    {
+      "path": "review-assets/logos/dark/opendataloader.svg",
+      "bytes": 9673
+    },
+    {
+      "path": "review-assets/logos/vector/opendataloader.svg",
+      "bytes": 9673
+    },
+    {
+      "path": "_astro/dm-mono-latin-ext-400-normal.C2zvOubV.woff2",
+      "bytes": 9552
+    },
+    {
+      "path": "review-assets/logos/sipp-black.png",
+      "bytes": 7853
+    },
+    {
+      "path": "_astro/dm-mono-latin-ext-400-normal.1aZr6b2b.woff",
+      "bytes": 7500
+    },
+    {
+      "path": "_astro/dm-sans-latin-ext-500-normal.BJfUCQsA.woff2",
+      "bytes": 7432
+    },
+    {
+      "path": "_astro/dm-sans-latin-ext-600-normal.4vooXBpG.woff2",
+      "bytes": 7420
+    },
+    {
+      "path": "_astro/dm-sans-latin-ext-400-normal.BtiwyxMk.woff2",
+      "bytes": 7364
+    },
+    {
+      "path": "_astro/playfair-display-vietnamese-400-italic.Cpv4sfwY.woff",
+      "bytes": 7280
+    },
+    {
+      "path": "_astro/playfair-display-vietnamese-800-normal.DQKEhsq9.woff",
+      "bytes": 7180
+    },
+    {
+      "path": "logos/openssl.svg",
+      "bytes": 6485
+    },
+    {
+      "path": "review-assets/logos/openssl.svg",
+      "bytes": 6485
+    },
+    {
+      "path": "review-assets/logos/dark/scalene.svg",
+      "bytes": 6354
+    },
+    {
+      "path": "review-assets/logos/vector/scalene.svg",
+      "bytes": 6354
+    },
+    {
+      "path": "_astro/process-dashboard.C_FZ8rhi.css",
+      "bytes": 6350
+    },
+    {
+      "path": "_astro/playfair-display-vietnamese-400-italic.CD15TOr5.woff2",
+      "bytes": 5800
+    },
+    {
+      "path": "_astro/playfair-display-vietnamese-800-normal.eAF99_Jc.woff2",
+      "bytes": 5688
+    },
+    {
+      "path": "review-assets/logos/vector/line-profiler.svg",
+      "bytes": 5528
+    },
+    {
+      "path": "apple-touch-icon.png",
+      "bytes": 5436
+    },
+    {
+      "path": "logos/postgresql.svg",
+      "bytes": 5220
+    },
+    {
+      "path": "logos/ollama.svg",
+      "bytes": 4784
+    },
+    {
+      "path": "review-assets/logos/ollama.svg",
+      "bytes": 4784
+    },
+    {
+      "path": "review-assets/logos/dark/augment-ai.svg",
+      "bytes": 4630
+    },
+    {
+      "path": "review-assets/logos/vector/augment-ai.svg",
+      "bytes": 4630
+    },
+    {
+      "path": "fonts/Geist-LICENSE.txt",
+      "bytes": 4486
+    },
+    {
+      "path": "_astro/instruments._2PIlTJ3.css",
+      "bytes": 4395
+    },
+    {
+      "path": "_astro/hsbc.CrZcb9pQ.css",
+      "bytes": 4237
+    },
+    {
+      "path": "review-assets/logos/dark/memray.svg",
+      "bytes": 4103
+    },
+    {
+      "path": "review-assets/logos/vector/memray.svg",
+      "bytes": 4103
+    },
+    {
+      "path": "_astro/frame-renderer.D5xHBdtW.js",
+      "bytes": 4072
+    },
+    {
+      "path": "logos/line_profiler.png",
+      "bytes": 3999
+    },
+    {
+      "path": "logos/networkx.svg",
+      "bytes": 3945
+    },
+    {
+      "path": "logos/skan.svg",
+      "bytes": 3836
+    },
+    {
+      "path": "logos/grafana.svg",
+      "bytes": 3832
+    },
+    {
+      "path": "llms.txt",
+      "bytes": 3810
+    },
+    {
+      "path": "logos/aws.svg",
+      "bytes": 3746
+    },
+    {
+      "path": "review-assets/logos/dark/aws.svg",
+      "bytes": 3746
+    },
+    {
+      "path": "logos/mysql.svg",
+      "bytes": 3640
+    },
+    {
+      "path": "logos/kubernetes.svg",
+      "bytes": 3580
+    },
+    {
+      "path": "review-assets/logos/vector/camelot.svg",
+      "bytes": 3557
+    },
+    {
+      "path": "logos/huggingface.svg",
+      "bytes": 3042
+    },
+    {
+      "path": "logos/langchain.svg",
+      "bytes": 2975
+    },
+    {
+      "path": "review-assets/logos/langchain.svg",
+      "bytes": 2975
+    },
+    {
+      "path": "logos/langgraph.svg",
+      "bytes": 2788
+    },
+    {
+      "path": "review-assets/logos/dark/langgraph.svg",
+      "bytes": 2788
+    },
+    {
+      "path": "logos/apachekafka.svg",
+      "bytes": 2739
+    },
+    {
+      "path": "review-assets/logos/apachekafka.svg",
+      "bytes": 2739
+    },
+    {
+      "path": "_astro/prefetch.DxIALaZb.js",
+      "bytes": 2493
+    },
+    {
+      "path": "review-assets/logos/dark/coforge.svg",
+      "bytes": 2362
+    },
+    {
+      "path": "review-assets/logos/vector/coforge.svg",
+      "bytes": 2362
+    },
+    {
+      "path": "review-assets/logos/chroma.svg",
+      "bytes": 2249
+    },
+    {
+      "path": "logos/chroma.svg",
+      "bytes": 2243
+    },
+    {
+      "path": "review-assets/logos/dark/kaggle.svg",
+      "bytes": 2215
+    },
+    {
+      "path": "review-assets/logos/vector/kaggle.svg",
+      "bytes": 2215
+    },
+    {
+      "path": "logos/faiss.svg",
+      "bytes": 2183
+    },
+    {
+      "path": "review-assets/logos/dark/sipp.svg",
+      "bytes": 2119
+    },
+    {
+      "path": "review-assets/logos/vector/sipp.svg",
+      "bytes": 2119
+    },
+    {
+      "path": "logos/gnubash.svg",
+      "bytes": 2047
+    },
+    {
+      "path": "rss.xml",
+      "bytes": 1930
+    },
+    {
+      "path": "logos/swagger.svg",
+      "bytes": 1887
+    },
+    {
+      "path": "logos/apachespark.svg",
+      "bytes": 1857
+    },
+    {
+      "path": "review-assets/logos/vector/pjsip.svg",
+      "bytes": 1803
+    },
+    {
+      "path": "logos/docker.svg",
+      "bytes": 1780
+    },
+    {
+      "path": "logos/kamailio.svg",
+      "bytes": 1766
+    },
+    {
+      "path": "review-assets/logos/kamailio.svg",
+      "bytes": 1766
+    },
+    {
+      "path": "_astro/preload-helper.DygEbaNj.js",
+      "bytes": 1761
+    },
+    {
+      "path": "logos/githubactions.svg",
+      "bytes": 1742
+    },
+    {
+      "path": "review-assets/logos/githubactions.svg",
+      "bytes": 1742
+    },
+    {
+      "path": "logos/azure.svg",
+      "bytes": 1714
+    },
+    {
+      "path": "review-assets/logos/ghostscript.svg",
+      "bytes": 1537
+    },
+    {
+      "path": "logos/python.svg",
+      "bytes": 1533
+    },
+    {
+      "path": "logos/ghostscript.svg",
+      "bytes": 1531
+    },
+    {
+      "path": "sitemap-0.xml",
+      "bytes": 1528
+    },
+    {
+      "path": "logos/typescript.svg",
+      "bytes": 1309
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 1266
+    },
+    {
+      "path": "logos/selenium.svg",
+      "bytes": 1236
+    },
+    {
+      "path": "review-assets/logos/gcp-pubsub.svg",
+      "bytes": 1075
+    },
+    {
+      "path": "logos/gcp-pubsub.svg",
+      "bytes": 1072
+    },
+    {
+      "path": "review-assets/logos/vector/hnsw.svg",
+      "bytes": 1011
+    },
+    {
+      "path": "logos/ubuntu.svg",
+      "bytes": 963
+    },
+    {
+      "path": "logos/prometheus.svg",
+      "bytes": 862
+    },
+    {
+      "path": "logos/github.svg",
+      "bytes": 837
+    },
+    {
+      "path": "review-assets/logos/github.svg",
+      "bytes": 837
+    },
+    {
+      "path": "logos/spring.svg",
+      "bytes": 834
+    },
+    {
+      "path": "logos/weightsandbiases.svg",
+      "bytes": 817
+    },
+    {
+      "path": "logos/archlinux.svg",
+      "bytes": 780
+    },
+    {
+      "path": "logos/cplusplus.svg",
+      "bytes": 779
+    },
+    {
+      "path": "review-assets/logos/dark/cplusplus.svg",
+      "bytes": 779
+    },
+    {
+      "path": "logos/redis.svg",
+      "bytes": 753
+    },
+    {
+      "path": "logos/gcp-gke.svg",
+      "bytes": 709
+    },
+    {
+      "path": "logos/redhat.svg",
+      "bytes": 696
+    },
+    {
+      "path": "logos/gcp-network.svg",
+      "bytes": 579
+    },
+    {
+      "path": "review/articles/what-it-takes-to-leave-a-system-alone/index.html",
+      "bytes": 551
+    },
+    {
+      "path": "logos/mongodb.svg",
+      "bytes": 542
+    },
+    {
+      "path": "logos/c.svg",
+      "bytes": 511
+    },
+    {
+      "path": "review/articles/the-layer-nobody-talks-about/index.html",
+      "bytes": 497
+    },
+    {
+      "path": "logos/gcp-compute-engine.svg",
+      "bytes": 489
+    },
+    {
+      "path": "logos/tb-topology-star-3.svg",
+      "bytes": 475
+    },
+    {
+      "path": "review-assets/logos/tb-topology-star-3.svg",
+      "bytes": 475
+    },
+    {
+      "path": "review/projects/skill-recommendation-engine/index.html",
+      "bytes": 471
+    },
+    {
+      "path": "review/articles/the-space-between-stars/index.html",
+      "bytes": 467
+    },
+    {
+      "path": "review/work/skill-recommendation-engine/index.html",
+      "bytes": 467
+    },
+    {
+      "path": "logos/pytorch.svg",
+      "bytes": 466
+    },
+    {
+      "path": "logos/tb-brain.svg",
+      "bytes": 464
+    },
+    {
+      "path": "projects/skill-recommendation-engine/index.html",
+      "bytes": 464
+    },
+    {
+      "path": "review-assets/logos/tb-brain.svg",
+      "bytes": 464
+    },
+    {
+      "path": "logos/locust.svg",
+      "bytes": 447
+    },
+    {
+      "path": "logos/tb-server-cog.svg",
+      "bytes": 441
+    },
+    {
+      "path": "review-assets/logos/tb-server-cog.svg",
+      "bytes": 441
+    },
+    {
+      "path": "review/projects/process-dashboard/index.html",
+      "bytes": 411
+    },
+    {
+      "path": "review/work/process-dashboard/index.html",
+      "bytes": 407
+    },
+    {
+      "path": "review/projects/azure-infra-docs/index.html",
+      "bytes": 405
+    },
+    {
+      "path": "projects/process-dashboard/index.html",
+      "bytes": 404
+    },
+    {
+      "path": "review/work/azure-infra-docs/index.html",
+      "bytes": 401
+    },
+    {
+      "path": "review/projects/ashwingupta-dev/index.html",
+      "bytes": 399
+    },
+    {
+      "path": "review/projects/pageindexollama/index.html",
+      "bytes": 399
+    },
+    {
+      "path": "projects/azure-infra-docs/index.html",
+      "bytes": 398
+    },
+    {
+      "path": "logos/tb-database-search.svg",
+      "bytes": 396
+    },
+    {
+      "path": "review-assets/logos/tb-database-search.svg",
+      "bytes": 396
+    },
+    {
+      "path": "review/work/ashwingupta-dev/index.html",
+      "bytes": 395
+    },
+    {
+      "path": "review/work/pageindexollama/index.html",
+      "bytes": 395
+    },
+    {
+      "path": "projects/ashwingupta-dev/index.html",
+      "bytes": 392
+    },
+    {
+      "path": "projects/pageindexollama/index.html",
+      "bytes": 392
+    },
+    {
+      "path": "review/projects/scholaros/index.html",
+      "bytes": 383
+    },
+    {
+      "path": "review/research/scholaros/index.html",
+      "bytes": 383
+    },
+    {
+      "path": "review/work/agent-control/index.html",
+      "bytes": 383
+    },
+    {
+      "path": "review/research/controla/index.html",
+      "bytes": 377
+    },
+    {
+      "path": "review/research/physclip/index.html",
+      "bytes": 377
+    },
+    {
+      "path": "projects/scholaros/index.html",
+      "bytes": 376
+    },
+    {
+      "path": "review/recommendations/index.html",
+      "bytes": 365
+    },
+    {
+      "path": "logos/fastapi.svg",
+      "bytes": 362
+    },
+    {
+      "path": "review/projects/pinns/index.html",
+      "bytes": 359
+    },
+    {
+      "path": "review/research/pinns/index.html",
+      "bytes": 359
+    },
+    {
+      "path": "review/projects/here-app/index.html",
+      "bytes": 357
+    },
+    {
+      "path": "review/work/here-app/index.html",
+      "bytes": 353
+    },
+    {
+      "path": "projects/pinns/index.html",
+      "bytes": 352
+    },
+    {
+      "path": "projects/here-app/index.html",
+      "bytes": 350
+    },
+    {
+      "path": "review/projects/hsbc-voice/index.html",
+      "bytes": 339
+    },
+    {
+      "path": "review/experience/index.html",
+      "bytes": 335
+    },
+    {
+      "path": "projects/hsbc-voice/index.html",
+      "bytes": 332
+    },
+    {
+      "path": "review/work/hsbc/index.html",
+      "bytes": 329
+    },
+    {
+      "path": "review/articles/index.html",
+      "bytes": 323
+    },
+    {
+      "path": "review/featured/index.html",
+      "bytes": 323
+    },
+    {
+      "path": "review/projects/index.html",
+      "bytes": 323
+    },
+    {
+      "path": "review/research/index.html",
+      "bytes": 323
+    },
+    {
+      "path": "logos/tb-gauge.svg",
+      "bytes": 318
+    },
+    {
+      "path": "review-assets/logos/tb-gauge.svg",
+      "bytes": 318
+    },
+    {
+      "path": "review/contact/index.html",
+      "bytes": 317
+    },
+    {
+      "path": "research/index.html",
+      "bytes": 316
+    },
+    {
+      "path": "review/impact/index.html",
+      "bytes": 311
+    },
+    {
+      "path": "review/about/index.html",
+      "bytes": 305
+    },
+    {
+      "path": "review/stack/index.html",
+      "bytes": 305
+    },
+    {
+      "path": "logos/packer.svg",
+      "bytes": 298
+    },
+    {
+      "path": "logos/tb-shield-check.svg",
+      "bytes": 297
+    },
+    {
+      "path": "review-assets/logos/tb-shield-check.svg",
+      "bytes": 297
+    },
+    {
+      "path": "review-assets/logos/hsbc-black.svg",
+      "bytes": 292
+    },
+    {
+      "path": "review-assets/logos/dark/hsbc.svg",
+      "bytes": 292
+    },
+    {
+      "path": "editions/fieldnotes/index.html",
+      "bytes": 287
+    },
+    {
+      "path": "landing/editorial/index.html",
+      "bytes": 285
+    },
+    {
+      "path": "editions/gazette/index.html",
+      "bytes": 284
+    },
+    {
+      "path": "editions/review/index.html",
+      "bytes": 283
+    },
+    {
+      "path": "logos/hsbc.svg",
+      "bytes": 282
+    },
+    {
+      "path": "landing/signal/index.html",
+      "bytes": 282
+    },
+    {
+      "path": "landing/split/index.html",
+      "bytes": 281
+    },
+    {
+      "path": "logos/tb-clock-bolt.svg",
+      "bytes": 277
+    },
+    {
+      "path": "review-assets/logos/tb-clock-bolt.svg",
+      "bytes": 277
+    },
+    {
+      "path": "editions/index.html",
+      "bytes": 276
+    },
+    {
+      "path": "landing/index.html",
+      "bytes": 275
+    },
+    {
+      "path": "preview/index.html",
+      "bytes": 275
+    },
+    {
+      "path": "review/index.html",
+      "bytes": 274
+    },
+    {
+      "path": "logos/tb-components.svg",
+      "bytes": 271
+    },
+    {
+      "path": "review-assets/logos/tb-components.svg",
+      "bytes": 271
+    },
+    {
+      "path": "logos/terraform.svg",
+      "bytes": 268
+    },
+    {
+      "path": "logos/tb-arrows-maximize.svg",
+      "bytes": 266
+    },
+    {
+      "path": "review-assets/logos/tb-arrows-maximize.svg",
+      "bytes": 266
+    },
+    {
+      "path": ".well-known/security.txt",
+      "bytes": 196
+    },
+    {
+      "path": "sitemap-index.xml",
+      "bytes": 190
+    },
+    {
+      "path": "logos/vercel.svg",
+      "bytes": 147
+    },
+    {
+      "path": "review-assets/logos/vercel.svg",
+      "bytes": 147
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 83
+    },
+    {
+      "path": "_astro/page.DdqQKad9.js",
+      "bytes": 47
+    },
+    {
+      "path": "indexnow-key.txt",
+      "bytes": 34
+    }
+  ]
+}

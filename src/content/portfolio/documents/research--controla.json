@@ -6,8 +6,8 @@
     "schema_name": "{{projects.controla.displayName}} - Local Inference That Learns"
   },
   "blocks": {
-    "intro_back_link": "← Back to featured",
-    "intro_th_badge": "Commercial Software • In Development",
+    "intro_back_link": "← Back to projects",
+    "intro_th_badge": "Commercial Software / In Development",
     "controla_local_inference_that_learns_th_title": "{{projects.controla.displayName}} - Local Inference That Learns",
     "controla_local_inference_that_learns_th_subtitle": "Routing that compounds with every deployment.",
     "what_s_wrong_with_inference_routing_today_th_section_title": "What's Wrong With Inference Routing Today",
@@ -51,7 +51,7 @@
     "where_it_is_now_span": "© 2026 {{profile.name}} • {{profile.headline}} • {{profile.location.city}}, {{profile.location.country}}"
   },
   "links": {
-    "back_to_section": "/#featured"
+    "back_to_section": "/#project-controla"
   },
   "diagrams": {},
   "data": {}

@@ -1,0 +1,180 @@
+{
+  "metadata": {
+    "canonical": "{{origin}}{{articles.only-the-layers-changed.href}}",
+    "baselayout_title": "{{articles.only-the-layers-changed.pageTitle}}",
+    "baselayout_description": "{{articles.only-the-layers-changed.description}}",
+    "schema_name": "{{articles.only-the-layers-changed.title}}"
+  },
+  "blocks": {
+    "back_link": "← Back to writing",
+    "badge": "Article / {{articles.only-the-layers-changed.date}}",
+    "title": "{{articles.only-the-layers-changed.title}}",
+    "subtitle": "{{articles.only-the-layers-changed.subtitle}}",
+    "byline": "by {{profile.name}}",
+    "opening_before": "In May, I wrote ",
+    "opening_link": "The Space Between Stars",
+    "opening_after": ", an essay about why my portfolio lived in the cosmos. The idea was that a website could be an environment, that the person visiting it should have some sense of who I was before they had read a single line of my work. I spent an unreasonable amount of time building that environment, and I was quite sure I would never turn the site into a résumé with a URL.",
+    "opening": [
+      "Then I did exactly that.",
+      "I've been thinking about why I let that happen, and why rebuilding this website over the last few weeks has felt less like a redesign and more like finding my way back to something I had quietly put aside."
+    ],
+    "sections": [
+      {
+        "id": "the-other-end-of-the-interaction",
+        "title": "The Other End of the Interaction",
+        "paragraphs": [
+          "I have always had a nerve for design. I don't quite know how else to describe it. I can look at a page for a while and feel that something is off, sometimes before I can tell you which element is responsible for it. A heading is too heavy for the paragraph it introduces. The movement of a component ends a fraction too early. The spacing between two things tells a different story from the relationship they actually have. Years of working with editorial layouts and digital products trained that part of my brain long before I had a professional vocabulary for systems engineering.",
+          "When my work today looks nothing like the design work I used to do, people tend to see a fairly significant career change. I understand why. The tools are different, the conversations are different, and half the things I spend my time trying to improve now are things no end user will ever see. But the underlying problem has remained strangely familiar.",
+          "As a designer, I was thinking about the experience of a human interacting with a system. How long does it take for the system to respond? What happens to the continuity of the session when something interrupts it? Does the interaction make enough sense that the person wants to stay with it? Where does the friction come from, and how much can I take away without losing the character of the experience I am building? I didn't necessarily call these things latency, session continuity or stickiness at the time, but those were often the problems I was working on.",
+          "Much of my backend work now is concerned with what happens when two systems interact with each other. I care about how quickly one can respond to the other, whether a session can survive an interruption, whether the state each side holds is coherent, and whether the arrangement holds up when the conditions around it change. A machine doesn't have the same relationship with an interface that a person does, of course. You can't solve for human trust with a packet-loss metric. But the instinct that makes me want to trace a frustrating interaction back to its source is the same one that makes me sit with a broken layout until it feels resolved.",
+          "I don't think I left design when I moved into engineering. I moved down a few layers of the system."
+        ]
+      },
+      {
+        "id": "a-very-convincing-argument",
+        "title": "A Very Convincing Argument",
+        "paragraphs": [
+          "The original cosmos build was deliberately design-heavy. I was writing a portfolio about systems I had worked on, but I also wanted it to demonstrate an ability that I hadn't stopped valuing simply because it wasn't in my job title anymore. The motion, the depth, the tiny details that took an absurd amount of time to make feel right — I was doing those things for much the same reason I had spent hours on a magazine spread years earlier.",
+          "I showed it to someone whose opinion I respected. His argument, broadly, was that the work I had done was considerably more valuable than the way I was presenting it. The animations were unnecessary. Why make somebody go through an elaborate experience to find evidence of good engineering when I could give them a clean, static account of the evidence itself? He was very convincing, and part of what made it convincing was that I could see the truth in it. My projects had to be able to stand on their own. I couldn't expect somebody to take my engineering seriously because I had built a good animation.",
+          "So I listened. The site became a static technical review, with the work placed much closer to the foreground. It was clear, legible and considerably easier to maintain. For a while, I thought I had made a mature decision about what a professional portfolio ought to be.",
+          "There is plenty about that version that I still respect. It forced me to get the substance right. The reduction in visual noise put pressure on the words and the evidence in a way that the original site sometimes hadn't. I don't think the person who gave me that advice was wrong about the importance of the work. What I eventually realised was that I had taken his advice considerably further than I needed to. I had started to equate seriousness with an absence of personality.",
+          "And sometime back, looking at the page again, my reaction was considerably less considered than anything I've written above: fuck this. This isn't me.",
+          "It wasn't a bad website. That was what bothered me most. There wasn't one obvious fault I could point to and fix. It just felt like I could have opened the same document on anybody's domain, changed the name and the projects, and the design would have made roughly the same amount of sense. After years of caring about how things looked and how they worked, I had made the most personal piece of work I owned feel interchangeable."
+        ]
+      },
+      {
+        "id": "back-to-the-drawing-board",
+        "title": "Back to the Drawing Board",
+        "paragraphs": [
+          "I'm a mechanical engineer by undergraduate training, and there is a particular familiarity I have with engineering renders that has very little to do with the work I do professionally now. The exploded view of an assembly, an isometric drawing, the space left between parts so you can understand a relationship normally concealed within an object — I've lived with that visual language for much of my education. I find it beautiful in a way that isn't entirely separable from finding it useful.",
+          "That was where the new design began. I liked the idea of presenting the systems I work on as things you could take apart and examine. An exploded assembly invites you to look at what happens between components. Put the parts back together and you appreciate the relationship between them. In a case study, that relationship might be the one between orchestration and inference, or between a data pipeline and the database that supports it. I wanted the renders to do some of the explanatory work instead of putting a generic illustration next to the same block of text.",
+          "One thing led to another. The background became an open isometric corridor, with a fine drafting grid receding in perspective and small particles occupying the space around it. The depth and movement I loved in the cosmos build found their way back into the site, but through a visual language that had been part of my life even before I knew I'd be working on AI systems. The project views became more like engineering exhibits, with real evidence attached to the components you inspect.",
+          "I showed the redesign to someone else along the way. They liked it, but told me the cosmos version had been more ‘Ashwin’.",
+          "I didn't really know what they meant at the time, and if I'm honest I still don't. There isn't an objective property of a background or a typeface that makes it part of somebody's identity. But I understood something of what they had noticed. The old website felt like a place I had spent time inhabiting rather than a document I had tidied up for other people to inspect. I wanted that quality back, and I didn't particularly want to recreate the old website to get it.",
+          "What I have now feels, in some sense, more Ashwin than the static review it is meant to replace. Not necessarily because the cosmos has come back in another form, but because there is care visible in the decisions. There is a point of view. The site has a character of its own and gives the work room to unfold. The fact that I can see bits of my undergraduate life, my time as a designer and my present interest in systems engineering all in the same place makes it a much more honest representation of me."
+        ]
+      },
+      {
+        "id": "the-problem-i-could-not-design-away",
+        "title": "The Problem I Couldn't Design Away",
+        "paragraphs": [
+          "There was, however, a very real engineering problem with building an environment like this. I have a machine on which a demanding animated website can feel perfectly reasonable. The person opening this website might be reading on an old laptop without dedicated graphics, with a CPU several generations behind mine. They shouldn't have to pay for my preference for motion with an experience that stutters every time they try to scroll.",
+          "The easy answer was to take the expensive things out. I'd already experienced where that answer could take me, and I wasn't interested in going there again. I wanted the elements to remain, and I wanted the system underneath them to become lean enough to justify their presence.",
+          "So I approached the site much the way I would approach a system at work. I measured where the cost actually was. The background renderer, the blur compositor, the interactive canvas models, the JavaScript needed for hydration, the lifecycle of event listeners across page navigation, and the things being shipped to the browser that no reachable code actually used. The problem wasn't any one animated object. It was several quite reasonable implementation choices adding up to unreasonable contention on the same thread.",
+          "The grid and particles moved to a dedicated worker with bounded in-flight work. Static geometry stopped being drawn repeatedly when the camera hadn't moved. Canvas models became visibility-driven. Listeners were scoped to their page lifetimes rather than accumulating in the background, and the native analytics integrations removed an unnecessary framework hydration path. The typeface was already local; I made its caching immutable instead of changing the typeface. The build graph was pruned of unreachable assets. Most of these changes are invisible to the visitor, which is exactly how I wanted them to be."
+        ],
+        "tail": [
+          "The figures here come from the local performance audit, before this essay was added to the site. The memory figures are from the repeated-navigation test in the optimization pass; the final bundle, layout and rendering measurements are from the corrected build. They are not production telemetry or a claim about every device."
+        ]
+      },
+      {
+        "id": "the-number-that-lied",
+        "title": "The Number That Looked Better Than the Product",
+        "paragraphs": [
+          "The first round of work gave me a number I was quite pleased with. Across the 26 documents in the audit, the median scrolling animation-frame callback rate in forced software rendering with 4× CPU throttling had gone from 2.75 to 59.45 per second. The main-thread utilization during scrolling had fallen from almost 100% to around 30%. On the surface, this was exactly what the work was meant to achieve.",
+          "Then I opened the website and looked at it.",
+          "It wasn't the experience I had built. Scrolling the foreground felt responsive enough, but the background movement looked choppy. I had been so concerned with keeping the main thread available that the animation itself had acquired fixed redraw ceilings: 30 at rest, around 60 during motion, and longer adaptive sleeps when the renderer fell behind. On a high-refresh display, the discrepancy was particularly obvious. The audit had measured the rate at which the browser could call a function. It hadn't measured the rate at which the background was actually being redrawn.",
+          "I found this a little embarrassing, for precisely the reason I had spent the beginning of this essay trying to articulate. In the work I do professionally, I am quite familiar with the difference between a system returning a successful response and the person at the other end having a successful session. I had managed to make the same mistake here in a different layer of the stack.",
+          "The fixed ceilings went. The renderer now follows available display callbacks, with bounded work to prevent a backlog. The expensive software blur pass has its own worker and a separately composited, defocused layer, so it doesn't have to hold up the sharp grid and particles. The normal hardware-accelerated path retains the native blur. I also changed the release tests to count canvas draw acknowledgements independently of page animation-frame callbacks, including during scrolling and pointer movement. I don't want a future improvement in one of those numbers to conceal a regression in the other one."
+        ],
+        "tail": [
+          "The high-refresh run above was a synthetic browser stress test with refresh limiting disabled, not proof of 192 frames reaching a physical display each second. In that particular scrolling sample the capped build was completing draws for roughly 17% of available callbacks; the corrected build was completing draws at roughly 99% of the available rate. That distinction is the important part. On an accelerated device capable of a higher refresh rate, I am no longer choosing in software to withhold motion it can comfortably render.",
+          "Forced software rendering is a different constraint. At rest the corrected homepage recorded almost 60 particle redraws per second at 4× CPU throttling, and in motion about 12.54 during scrolling. The HSBC and article readers reached 28.76 and 24.23 during scrolling under the same nominal profile. That's a real improvement, but it isn't consistently 60. I am not going to turn an animation callback count into a promise about the experience on an untested machine. The page itself remains responsive while the software compositor does its best with the available time; the blurred layer may lag behind the sharp planes. There is still more work I could do there.",
+          "Four sampled native screenshots — the hero and work sections in both themes — matched the original pixel for pixel. The software-only defocus is approximate and its sampled mean absolute channel difference ranged from 1.76 to 2.83 on a scale of 255. I retained the original grid geometry, particle density and backing-resolution caps. In other words, I didn't get a better benchmark by making the thing look like a different thing."
+        ]
+      },
+      {
+        "id": "the-site-i-wanted-to-make",
+        "title": "The Site I Wanted to Make",
+        "paragraphs": [
+          "I wrote in The Space Between Stars that a portfolio is an argument, and I still think that's true. I would add something to it now. The choices you make about what you are willing to spend time on are part of what the argument says about you. A lot of the work in this redesign would have been unnecessary if the objective had simply been to get my employment history and a few strong numbers onto the internet. That isn't the only objective I have when I'm making something with my name on it.",
+          "The person who advised me to simplify the site was right to ask me to respect the visitor's time. I think I do respect it more now than I did when I made the static review. The content is there before the animation starts, the background can be paused, and the systems doing the work behind the page have been built to ask considerably less of the machine on which it is opened than the first animated implementation did. The earlier design advice still lives in the new site, just in a different place from where I'd originally put it.",
+          "I don't know whether the people who knew the cosmos site would describe this one as more Ashwin. I'd be curious to know. What matters more to me is that, when I look at it, there is considerably less I have to explain away. I like engineering renders. I like movement that feels considered. I like going into a system and finding the reason for a delay nobody else can quite account for. They have been parts of the same person for a long time. I'm glad the website finally makes room for all of them."
+        ]
+      }
+    ],
+    "footer": "© 2026 {{profile.name}} · {{profile.headline}}"
+  },
+  "links": {
+    "back": "/articles",
+    "space_between_stars": "{{articles.the-space-between-stars.href}}"
+  },
+  "diagrams": {},
+  "data": {
+    "resource_metrics": {
+      "caption": "Selected local release measurements",
+      "headings": [
+        "Metric",
+        "Before optimization",
+        "After optimization"
+      ],
+      "rows": [
+        [
+          "Total build output",
+          "5,657,653 bytes",
+          "5,223,310 bytes"
+        ],
+        [
+          "Emitted JavaScript",
+          "383,421 bytes",
+          "144,931 bytes (−62.2%)"
+        ],
+        [
+          "Homepage JavaScript (gzip)",
+          "133,541 bytes",
+          "59,986 bytes"
+        ],
+        [
+          "Homepage cumulative layout shift",
+          "0.10482",
+          "0.00693"
+        ],
+        [
+          "Projects page cumulative layout shift",
+          "0.33976",
+          "0.00042"
+        ],
+        [
+          "DOM nodes after 16 page transitions",
+          "27,062",
+          "3,848"
+        ],
+        [
+          "Event listeners after 16 page transitions",
+          "1,405",
+          "312"
+        ]
+      ]
+    },
+    "motion_metrics": {
+      "caption": "Homepage canvas redraws per second, measured separately from page callbacks",
+      "headings": [
+        "Profile and activity",
+        "Before cadence correction",
+        "After cadence correction"
+      ],
+      "rows": [
+        [
+          "High-refresh scrolling (synthetic, accelerated)",
+          "47.43",
+          "191.63"
+        ],
+        [
+          "Forced software, 4× CPU — idle",
+          "30.07",
+          "59.93"
+        ],
+        [
+          "Forced software, 4× CPU — scrolling",
+          "6.36",
+          "12.54"
+        ],
+        [
+          "Forced software, 1× CPU — scrolling",
+          "3.27",
+          "11.48"
+        ]
+      ]
+    }
+  }
+}

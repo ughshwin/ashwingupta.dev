@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-29T08:34:44.731Z",
+  "notes": "Canvas draw completion counts, not physical monitor scanout; local test assets; page callback cadence measured separately.",
+  "rows": [
+    {
+      "label": "original",
+      "profile": "accelerated",
+      "route": "/",
+      "name": "idle",
+      "backend": "original",
+      "composite": "native",
+      "raf": {
+        "count": 109,
+        "fps": 60,
+        "p95": 16.9,
+        "max": 16.9
+      },
+      "particles": {
+        "count": 109,
+        "fps": 59.99,
+        "p95": 17.3,
+        "max": 17.8
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "workerDrawMs": 0,
+      "workerLatencyMs": 0,
+      "mainTaskPct": 14.24,
+      "elapsed": 1815.4,
+      "errors": []
+    },
+    {
+      "label": "original",
+      "profile": "accelerated",
+      "route": "/",
+      "name": "scroll",
+      "backend": "original",
+      "composite": "native",
+      "raf": {
+        "count": 108,
+        "fps": 59.45,
+        "p95": 16.8,
+        "max": 33.3
+      },
+      "particles": {
+        "count": 108,
+        "fps": 59.42,
+        "p95": 19.5,
+        "max": 30.3
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "workerDrawMs": 0,
+      "workerLatencyMs": 0,
+      "mainTaskPct": 61.31,
+      "elapsed": 1808.6,
+      "errors": []
+    },
+    {
+      "label": "original",
+      "profile": "accelerated",
+      "route": "/",
+      "name": "pointer",
+      "backend": "original",
+      "composite": "native",
+      "raf": {
+        "count": 109,
+        "fps": 60,
+        "p95": 16.8,
+        "max": 17.3
+      },
+      "particles": {
+        "count": 109,
+        "fps": 59.99,
+        "p95": 17.6,
+        "max": 17.9
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "workerDrawMs": 0,
+      "workerLatencyMs": 0,
+      "mainTaskPct": 20.48,
+      "elapsed": 1808.3,
+      "errors": []
+    },
+    {
+      "label": "choppy",
+      "profile": "accelerated",
+      "route": "/",
+      "name": "idle",
+      "backend": "worker",
+      "composite": "native",
+      "raf": {
+        "count": 109,
+        "fps": 60,
+        "p95": 16.8,
+        "max": 16.9
+      },
+      "particles": {
+        "count": 54,
+        "fps": 30,
+        "p95": 34.8,
+        "max": 37.6
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "workerDrawMs": 0.71,
+      "workerLatencyMs": 1.09,
+      "mainTaskPct": 2.82,
+      "elapsed": 1806.4,
+      "errors": []
+    },
+    {
+      "label": "choppy",
+      "profile": "accelerated",
+      "route": "/",
+      "name": "scroll",
+      "backend": "worker",
+      "composite": "native",
+      "raf": {
+        "count": 109,
+        "fps": 60,
+        "p95": 16.8,
+        "max": 16.9
+      },
+      "particles": {
+        "count": 107,
+        "fps": 60.22,
+        "p95": 24.1,
+        "max": 30.1
+      },
+      "grid": {
+        "count": 107,
+        "fps": 60.22,
+        "p95": 24.1,
+        "max": 30.1
+      },
+      "workerDrawMs": 2.28,
+      "workerLatencyMs": 5.06,
+      "mainTaskPct": 50.09,
+      "elapsed": 1804.9,
+      "errors": []
+    },
+    {
+      "label": "choppy",
+      "profile": "accelerated",
+      "route": "/",
+      "name": "pointer",
+      "backend": "worker",
+      "composite": "native",
+      "raf": {
+        "count": 109,
+        "fps": 60,
+        "p95": 16.8,
+        "max": 16.9
+      },
+      "particles": {
+        "count": 109,
+        "fps": 60.01,
+        "p95": 17.7,
+        "max": 18.2
+      },
+      "grid": {
+        "count": 109,
+        "fps": 60.01,
+        "p95": 17.7,
+        "max": 18.2
+      },
+      "workerDrawMs": 2.02,
+      "workerLatencyMs": 2.5,
+      "mainTaskPct": 9.16,
+      "elapsed": 1815.5,
+      "errors": []
+    },
+    {
+      "label": "original",
+      "profile": "software-1x",
+      "route": "/",
+      "name": "idle",
+      "backend": "original",
+      "composite": "native",
+      "raf": {
+        "count": 22,
+        "fps": 10.96,
+        "p95": 100.1,
+        "max": 100.1
+      },
+      "particles": {
+        "count": 22,
+        "fps": 11.02,
+        "p95": 93.6,
+        "max": 96
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "workerDrawMs": 0,
+      "workerLatencyMs": 0,
+      "mainTaskPct": 99.93,
+      "elapsed": 1907.2,
+      "errors": []
+    },
+    {
+      "label": "original",
+      "profile": "software-1x",
+      "route": "/",
+      "name": "scroll",
+      "backend": "original",
+      "composite": "native",
+      "raf": {
+        "count": 15,
+        "fps": 7.85,
+        "p95": 183.4,
+        "max": 183.4
+      },
+      "particles": {
+        "count": 15,
+        "fps": 7.83,
+        "p95": 176.5,
+        "max": 176.5
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "workerDrawMs": 0,
+      "workerLatencyMs": 0,
+      "mainTaskPct": 80.55,
+      "elapsed": 1844.1,
+      "errors": []
+    },
+    {
+      "label": "original",
+      "profile": "software-1x",
+      "route": "/",
+      "name": "pointer",
+      "backend": "original",
+      "composite": "native",
+      "raf": {
+        "count": 19,
+        "fps": 9.91,
+        "p95": 166.7,
+        "max": 166.7
+      },
+      "particles": {
+        "count": 19,
+        "fps": 9.84,
+        "p95": 163.2,
+        "max": 163.2
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "workerDrawMs": 0,
+      "workerLatencyMs": 0,
+      "mainTaskPct": 93.28,
+      "elapsed": 1838.9,
+      "errors": []
+    },
+    {
+      "label": "choppy",
+      "profile": "software-1x",
+      "route": "/",
+      "name": "idle",
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 110,
+        "fps": 60,
+        "p95": 16.7,
+        "max": 16.8
+      },
+      "particles": {
+        "count": 38,
+        "fps": 21.44,
+        "p95": 91.7,
+        "max": 91.8
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "workerDrawMs": 0.83,
+      "workerLatencyMs": 1.34,
+      "mainTaskPct": 5.39,
+      "elapsed": 1814.5,
+      "errors": []
+    },
+    {
+      "label": "choppy",
+      "profile": "software-1x",
+      "route": "/",
+      "name": "scroll",
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 109,
+        "fps": 60,
+        "p95": 16.7,
+        "max": 16.8
+      },
+      "particles": {
+        "count": 6,
+        "fps": 3.27,
+        "p95": 365.9,
+        "max": 365.9
+      },
+      "grid": {
+        "count": 6,
+        "fps": 3.27,
+        "p95": 365.9,
+        "max": 365.9
+      },
+      "workerDrawMs": 281.6,
+      "workerLatencyMs": 281.93,
+      "mainTaskPct": 14,
+      "elapsed": 1809.8,
+      "errors": []
+    },
+    {
+      "label": "choppy",
+      "profile": "software-1x",
+      "route": "/",
+      "name": "pointer",
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 109,
+        "fps": 60,
+        "p95": 16.8,
+        "max": 16.8
+      },
+      "particles": {
+        "count": 8,
+        "fps": 4.74,
+        "p95": 229.7,
+        "max": 229.7
+      },
+      "grid": {
+        "count": 8,
+        "fps": 4.74,
+        "p95": 229.7,
+        "max": 229.7
+      },
+      "workerDrawMs": 200.49,
+      "workerLatencyMs": 201.42,
+      "mainTaskPct": 8.2,
+      "elapsed": 1809.8,
+      "errors": []
+    },
+    {
+      "label": "original",
+      "profile": "software-4x",
+      "route": "/",
+      "name": "idle",
+      "backend": "original",
+      "composite": "native",
+      "raf": {
+        "count": 8,
+        "fps": 3.41,
+        "p95": 400,
+        "max": 400
+      },
+      "particles": {
+        "count": 8,
+        "fps": 3.41,
+        "p95": 393.2,
+        "max": 393.2
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "workerDrawMs": 0,
+      "workerLatencyMs": 0,
+      "mainTaskPct": 99.06,
+      "elapsed": 2062.1,
+      "errors": []
+    },
+    {
+      "label": "original",
+      "profile": "software-4x",
+      "route": "/",
+      "name": "scroll",
+      "backend": "original",
+      "composite": "native",
+      "raf": {
+        "count": 7,
+        "fps": 3.21,
+        "p95": 433.3,
+        "max": 433.3
+      },
+      "particles": {
+        "count": 7,
+        "fps": 3.18,
+        "p95": 431.2,
+        "max": 431.2
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "workerDrawMs": 0,
+      "workerLatencyMs": 0,
+      "mainTaskPct": 99.85,
+      "elapsed": 1938.7,
+      "errors": []
+    },
+    {
+      "label": "original",
+      "profile": "software-4x",
+      "route": "/",
+      "name": "pointer",
+      "backend": "original",
+      "composite": "native",
+      "raf": {
+        "count": 7,
+        "fps": 3.19,
+        "p95": 400,
+        "max": 400
+      },
+      "particles": {
+        "count": 7,
+        "fps": 3.24,
+        "p95": 406.9,
+        "max": 406.9
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "workerDrawMs": 0,
+      "workerLatencyMs": 0,
+      "mainTaskPct": 99.96,
+      "elapsed": 1856.2,
+      "errors": []
+    },
+    {
+      "label": "choppy",
+      "profile": "software-4x",
+      "route": "/",
+      "name": "idle",
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 109,
+        "fps": 60,
+        "p95": 16.7,
+        "max": 16.8
+      },
+      "particles": {
+        "count": 54,
+        "fps": 30.07,
+        "p95": 37.7,
+        "max": 42.4
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "workerDrawMs": 0.49,
+      "workerLatencyMs": 2.81,
+      "mainTaskPct": 17.2,
+      "elapsed": 1803.6,
+      "errors": []
+    },
+    {
+      "label": "choppy",
+      "profile": "software-4x",
+      "route": "/",
+      "name": "scroll",
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 107,
+        "fps": 58.35,
+        "p95": 16.7,
+        "max": 50.1
+      },
+      "particles": {
+        "count": 12,
+        "fps": 6.36,
+        "p95": 241.5,
+        "max": 241.5
+      },
+      "grid": {
+        "count": 11,
+        "fps": 6.72,
+        "p95": 194.7,
+        "max": 194.7
+      },
+      "workerDrawMs": 126.16,
+      "workerLatencyMs": 130.75,
+      "mainTaskPct": 56.66,
+      "elapsed": 1823.3,
+      "errors": []
+    },
+    {
+      "label": "choppy",
+      "profile": "software-4x",
+      "route": "/",
+      "name": "pointer",
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 109,
+        "fps": 60,
+        "p95": 16.7,
+        "max": 16.8
+      },
+      "particles": {
+        "count": 21,
+        "fps": 11.85,
+        "p95": 90.5,
+        "max": 99
+      },
+      "grid": {
+        "count": 21,
+        "fps": 11.85,
+        "p95": 90.5,
+        "max": 99
+      },
+      "workerDrawMs": 73.58,
+      "workerLatencyMs": 75.24,
+      "mainTaskPct": 35.33,
+      "elapsed": 1806.8,
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+# Skills spacing and full-height award marks
+
+## Reproduction and root cause
+
+On the previous built `/` (Brave Chromium, 1280px/light and 390px/light, reduced motion), Skills rendered technologies as single inline text rows with 22px marks. The generic chapter split left only 554.9px for the inventory at 1280px, and secondary details ran beside the primary label. The row-oriented `.technology` and `.marks` rules, generic `.chapter` grid and home markup owned this behavior. The Gold and the Glory list placed all marks inside a 28px title row; the Pat on Back item had two side-by-side 28px marks, with a separate indent for metadata. Its title/date/description block spanned substantially more than 28px. These were layout contracts in `PortfolioHome.astro` and `instruments.css`, not asset or achievement data problems.
+
+An additional no-script reproduction in a dark-preferring browser exposed the existing mismatch between native dark `<picture>` sources and the light default instrument canvas. The instrument palette previously required the script's `data-theme` attribute. The fallback now uses the same canonical dark tokens as the explicit dark theme; interactive light/dark values are unchanged.
+
+## Implementation
+
+Owner-provided reference: `origin/dev` at `aabf407d851df20d1d3ff0e60f67d4022c20d593`, `src/app/components/Skills.tsx`, specifically `Tile`, `Icon`, and the `Skills` section's right-hand category layout. The source uses 38px single and 30px grouped technology marks, a shared 40px icon area, centered labels and secondary text, fixed tile widths and generous wrapping gaps. The revised Astro section adapts these principles to Geist, the current corridor, and the existing interactive viewer/native exclusive disclosures rather than importing the old React component, font/color choices, or entrance animation.
+
+- Skills: 1:2 illustration/content proportions, a full available-width inventory, wrapping equal-width tiles (minimum 116px desktop / 100px mobile), 44px mark slots, centered 38px or 30px marks, separate 14px label and 13px supporting detail, and 24–38px row/12–16px column gaps. The seven categories and all 48 technology records are unchanged. The selected category still opens via the viewer or native summary; the viewer's Categories/Show tools control still packs and restores it. The entire section stacks at 820px.
+- Recognition: text is now a single aligned column beside a logo column. The text establishes the row height, and the images fill that height without dictating it or distorting their aspect ratios. Multiple marks share the text height with a 6px gap: Coforge over HSBC for Pat on Back. Keep the existing centered heading, intrinsic-width horizontal marquee, 80px item spacing, hover/pause/play, keyboard scrolling and reduced-motion behavior. Wide marks can produce wider items in the intentionally horizontal scroll strip; print constrains their inline width so the list fits the page.
+- The full-height sizing rule is shared by all nine records and inert visual repeats, including the live Kaggle title; nothing is measured with JavaScript or hard-coded to a specific award's text height.
+
+This is a local layout adaptation, not a new third-party pattern. All 20 design exclusions reviewed: no new copy or claims, decorative labels, dots, arrows, cards, glows, borders, pills, standalone eyebrow, alternate typeface, italic headline, scroll-linked fades, or dithering. Semantic content, focus states, transparent technology logo presentation and existing palette/imagery are retained. No dependencies added.
+
+## Verification
+
+- At 1280px, the inventory grows from 554.9px to 697.2px (+25.6%), with five technology columns; at 390px it has three 108px columns. Grouped marks fit without clipping or overlap. All seven categories were expanded individually in both themes.
+- At 1280px, the Pat on Back text height is 69.7px and each mark is 31.8px high with the 6px vertical gap. At 390px the wrapped copy is 90px and each mark is 42px high with that same gap. All other awards have a single mark spanning their natural text height, with undistorted aspect ratios. The tests now assert actual text/mark extents, shared text alignment, gap, common logo centerline and intrinsic aspect ratio rather than the previous 28px dimensions.
+- `npm run test:home:browser` passed at 2048, 1280, 1100 and 390px in both themes; exercised every Skills category via keyboard, viewer close/reopen, award geometry, horizontal scroll, marquee cycle, Pause/Play, reduced motion, and Kaggle freshness. Additional JavaScript-disabled checks at 320, 820, 821, 1024 and 1280px cover the responsive breakpoint, native disclosure, system preference, award geometry and print mark containment. Desktop/mobile screenshots and the Pat on Back state are inspected in `home-refinements/`.
+- `npm run build:verified` passed: portfolio data, content mutation and discovery, static build, Vibe Check, TypeScript, SEO, content, static site checks and corridor geometry. Verified source hashes refreshed for the owning stylesheet and home component without changing historical protected content.
+
+Verification is on the local generated build with Chromium emulation, not a deployment or physical device.

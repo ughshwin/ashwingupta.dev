@@ -3,6 +3,7 @@ import { formatContentDate } from '../src/content/portfolio/selectors.mjs';
 const previousEmployment=experienceData.find(e=>e.id===contentProfile.previousEmploymentId);
 import { CRAWLERS, allowsPath } from './crawler-policy.mjs';
 import fs from 'node:fs';
+import { validateSitemap, validateGuide, validateSitemapIndex, validateRss } from './discovery-contract.mjs';
 import assert from 'node:assert/strict';
 import { pathToFileURL } from 'node:url';
 export const ORIGIN=new URL(contentProfile.siteUrl).origin;
@@ -81,24 +82,23 @@ export async function verifyLive({base=ORIGIN,fetchImpl=fetch}={}){
   }));
   jobs.push(()=>check('Sitemap index',async()=>{
     const res=await request('/sitemap-index.xml');assert.equal(res.status,200);
-    assert.ok((await res.text()).includes('<loc>'+ORIGIN+'/sitemap-0.xml</loc>'));
+    validateSitemapIndex(await res.text());
   }));
   jobs.push(()=>check('Canonical sitemap coverage',async()=>{
     const res=await request('/sitemap-0.xml');assert.equal(res.status,200);
-    const xml=await res.text();const urls=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
-    assert.deepEqual(urls.sort(),pages.map(p=>ORIGIN+p).sort());assert.ok(!xml.includes('<lastmod>'),'Unexpected fabricated freshness');
+    validateSitemap(await res.text(),pages.map(p=>ORIGIN+p));
   }));
   jobs.push(()=>check('llms.txt',async()=>{
     const res=await request('/llms.txt');assert.equal(res.status,200);
     assert.match(res.headers.get('content-type')??'',/text\/plain/i);
     const body=await res.text();assert.ok(body.startsWith('# '+contentProfile.name));assert.ok(body.includes(contentProfile.headline));
-    for(const p of pages)assert.ok(body.includes(']('+ORIGIN+p+')'),'Missing canonical reading link '+p);
+    validateGuide(body,pages.map(p=>ORIGIN+p));
   }));
   jobs.push(()=>check('Article RSS feed',async()=>{
     const res=await request('/rss.xml');assert.equal(res.status,200);
     assert.match(res.headers.get('content-type')??'',/(?:application\/(?:rss\+)?xml|text\/xml)/i);
     const feed=await res.text();assert.ok(feed.includes('<rss version="2.0"'));
-    for(const slug of Object.keys(publication))assert.ok(feed.includes('<link>'+ORIGIN+'/articles/'+slug+'</link>'),'Missing feed article '+slug);
+    validateRss(feed,Object.keys(publication).map(slug=>ORIGIN+'/articles/'+slug));
   }));
   jobs.push(()=>check('IndexNow ownership file',async()=>{
     const res=await request('/indexnow-key.txt');assert.equal(res.status,200);

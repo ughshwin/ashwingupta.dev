@@ -1,0 +1,43 @@
+---
+import { work, studyIndex } from '../../content/portfolio/instruments';
+import { profile } from '../../content/portfolio/profile';
+import { ncisct2022 as paper } from '../../content/portfolio/publications.json';
+import Workbench from './Workbench.astro';
+import StudyContents from './StudyContents.astro';
+import ThemeToggle from '../static/ThemeToggle.astro';
+
+const entry = work.find(item=>item.id===paper.projectId)!;
+const index = studyIndex.findIndex(item=>item.id===paper.projectId);
+const previous = studyIndex[(index-1+studyIndex.length)%studyIndex.length];
+const next = studyIndex[(index+1)%studyIndex.length];
+---
+<dialog id="publication" data-corridor-focus aria-labelledby="paper-title">
+  <div class="readnav" role="navigation" aria-label="Project navigation">
+    <div class="shell">
+      <button type="button" data-close-paper>Back to projects</button>
+      <span data-paper-position></span>
+      <a class="arrow" rel="prev" href={previous.path} aria-label={'Previous project, '+previous.title}>←</a>
+      <a class="arrow" rel="next" href={next.path} aria-label={'Next project, '+next.title}>→</a>
+      <ThemeToggle/>
+    </div>
+  </div>
+  <div class="shell reading study-reader">
+    <div class="study-intro rv-document" id="paper-study-overview">
+      <header class="th-header">
+        <div class="th-badge">{entry.by}</div>
+        <h2 id="paper-title">{paper.title}</h2>
+        <p>{[profile.name,...paper.coauthors].join(' and ')}</p>
+      </header>
+    </div>
+    <div class="model-pane">
+      <Workbench id="paper-view" item={entry}/>
+    </div>
+    <StudyContents overviewId="paper-study-overview" items={[{id:"paper-study-publication",title:"Published paper"}]}/>
+    <div class="document" id="paper-study-publication">
+      <div class="rv-document">
+        <p><a href={entry.href} target="_blank" rel="noopener">Open the published PDF</a></p>
+        <div id="journal"><button type="button">Load the four-page paper from {paper.journalAbbreviation}</button></div>
+      </div>
+    </div>
+  </div>
+</dialog>

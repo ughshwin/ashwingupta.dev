@@ -1,0 +1,35 @@
+/* Paint the grid, then feathered grid blur, then crisp particles in DOM
+   order below the content. All three layers remain non-interactive. */
+#corridor-canvas,#corridor-blur,#corridor-particles {
+  position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;
+}
+#corridor-canvas[hidden],#corridor-blur[hidden],#corridor-particles[hidden],.corridor-blur-zone[hidden],.corridor-motion[hidden] {display:none!important}
+.corridor-blur-zone {
+  position:absolute;
+  background:transparent;
+  -webkit-backdrop-filter:blur(var(--blur-radius));backdrop-filter:blur(var(--blur-radius));
+  mask-image:var(--reading-mask-x),var(--reading-mask-y);
+  mask-composite:intersect;
+}
+.corridor-raster-surface {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.corridor-raster-surface[hidden] {display:none!important}
+@media screen {
+  body[data-corridor-ready] {isolation:isolate}
+  body[data-corridor-ready] > main,
+  body[data-corridor-ready] #static-home,
+  body[data-corridor-ready] #main .chapter.inked,
+  body[data-corridor-ready] > footer.inked {background-color:transparent}
+  body[data-corridor-ready] .main-view .pins > * {background:transparent}
+  body[data-corridor-ready] .viewer .floor {background:none}
+}
+.corridor-motion {color:var(--ink);font-size:14px;min-height:44px;font-weight:500;text-decoration:none}
+.corridor-motion:hover {color:var(--accent)}
+@media (prefers-reduced-motion:no-preference) {
+  footer>.shell:has(.corridor-motion:not([hidden])) {flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce) {
+  .corridor-motion {display:none!important}
+}
+@media print {
+  #corridor-canvas,#corridor-blur,#corridor-particles,.corridor-motion {display:none!important}
+}

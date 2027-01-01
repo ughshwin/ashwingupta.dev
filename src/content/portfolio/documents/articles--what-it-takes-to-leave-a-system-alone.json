@@ -6,8 +6,8 @@
     "schema_name": "{{articles.what-it-takes-to-leave-a-system-alone.title}}"
   },
   "blocks": {
-    "intro_back_link": "← Back to articles",
-    "intro_th_badge": "Article • {{articles.what-it-takes-to-leave-a-system-alone.date}}",
+    "intro_back_link": "← Back to writing",
+    "intro_th_badge": "Article / {{articles.what-it-takes-to-leave-a-system-alone.date}}",
     "what_it_takes_to_leave_a_system_alone_th_title": "{{articles.what-it-takes-to-leave-a-system-alone.title}}",
     "what_it_takes_to_leave_a_system_alone_th_subtitle": "{{articles.what-it-takes-to-leave-a-system-alone.subtitle}}",
     "what_it_takes_to_leave_a_system_alone_th_byline": "by {{profile.name}}",

@@ -1,0 +1,582 @@
+{
+  "date": "2026-12-29T08:52:30.193Z",
+  "notes": "Canvas draw completion counts, not physical monitor scanout; local test assets; page callback cadence measured separately.",
+  "rows": [
+    {
+      "label": "candidate",
+      "profile": "accelerated",
+      "route": "/work/hsbc",
+      "name": "idle",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dpr": 1,
+      "backend": "worker",
+      "composite": "native",
+      "raf": {
+        "count": 57,
+        "fps": 42.25,
+        "p95": 25.7,
+        "max": 25.8
+      },
+      "particles": {
+        "count": 56,
+        "fps": 42.29,
+        "p95": 26.6,
+        "max": 28.1
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "blur": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "blurWorkerMs": 0,
+      "workerDrawMs": 0.61,
+      "drawStages": {
+        "grid": 0,
+        "composite": 0,
+        "particles": 0.53
+      },
+      "workerLatencyMs": 1.51,
+      "mainTaskPct": 2.15,
+      "elapsed": 1825.7,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "accelerated",
+      "route": "/work/hsbc",
+      "name": "scroll",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dpr": 1,
+      "backend": "worker",
+      "composite": "native",
+      "raf": {
+        "count": 83,
+        "fps": 46.01,
+        "p95": 25.2,
+        "max": 27.4
+      },
+      "particles": {
+        "count": 82,
+        "fps": 46.03,
+        "p95": 29,
+        "max": 37.2
+      },
+      "grid": {
+        "count": 81,
+        "fps": 46.33,
+        "p95": 27.6,
+        "max": 37.2
+      },
+      "blur": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "blurWorkerMs": 0,
+      "workerDrawMs": 1.89,
+      "drawStages": {
+        "grid": 1.3,
+        "composite": 0,
+        "particles": 0.55
+      },
+      "workerLatencyMs": 3.42,
+      "mainTaskPct": 26.36,
+      "elapsed": 1803.9,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "accelerated",
+      "route": "/work/hsbc",
+      "name": "pointer",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dpr": 1,
+      "backend": "worker",
+      "composite": "native",
+      "raf": {
+        "count": 77,
+        "fps": 41.97,
+        "p95": 25.6,
+        "max": 26.4
+      },
+      "particles": {
+        "count": 76,
+        "fps": 42.03,
+        "p95": 26.4,
+        "max": 27.7
+      },
+      "grid": {
+        "count": 76,
+        "fps": 42.03,
+        "p95": 26.4,
+        "max": 27.7
+      },
+      "blur": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "blurWorkerMs": 0,
+      "workerDrawMs": 1.8,
+      "drawStages": {
+        "grid": 1.23,
+        "composite": 0,
+        "particles": 0.53
+      },
+      "workerLatencyMs": 2.54,
+      "mainTaskPct": 2.58,
+      "elapsed": 1811.5,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "accelerated",
+      "route": "/articles/the-layer-nobody-talks-about",
+      "name": "idle",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dpr": 1,
+      "backend": "worker",
+      "composite": "native",
+      "raf": {
+        "count": 82,
+        "fps": 45.3,
+        "p95": 25.1,
+        "max": 25.6
+      },
+      "particles": {
+        "count": 81,
+        "fps": 45.38,
+        "p95": 25.2,
+        "max": 26.1
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "blur": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "blurWorkerMs": 0,
+      "workerDrawMs": 0.5,
+      "drawStages": {
+        "grid": 0,
+        "composite": 0,
+        "particles": 0.47
+      },
+      "workerLatencyMs": 0.87,
+      "mainTaskPct": 1.9,
+      "elapsed": 1801,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "accelerated",
+      "route": "/articles/the-layer-nobody-talks-about",
+      "name": "scroll",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dpr": 1,
+      "backend": "worker",
+      "composite": "native",
+      "raf": {
+        "count": 79,
+        "fps": 43.38,
+        "p95": 25.1,
+        "max": 27.3
+      },
+      "particles": {
+        "count": 78,
+        "fps": 43.38,
+        "p95": 26.1,
+        "max": 28.6
+      },
+      "grid": {
+        "count": 77,
+        "fps": 43.52,
+        "p95": 25.9,
+        "max": 27.1
+      },
+      "blur": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "blurWorkerMs": 0,
+      "workerDrawMs": 1.74,
+      "drawStages": {
+        "grid": 1.22,
+        "composite": 0,
+        "particles": 0.49
+      },
+      "workerLatencyMs": 2.02,
+      "mainTaskPct": 10.21,
+      "elapsed": 1802.9,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "accelerated",
+      "route": "/articles/the-layer-nobody-talks-about",
+      "name": "pointer",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dpr": 1,
+      "backend": "worker",
+      "composite": "native",
+      "raf": {
+        "count": 83,
+        "fps": 45.39,
+        "p95": 25.1,
+        "max": 25.4
+      },
+      "particles": {
+        "count": 82,
+        "fps": 45.45,
+        "p95": 25.3,
+        "max": 26.1
+      },
+      "grid": {
+        "count": 82,
+        "fps": 45.45,
+        "p95": 25.3,
+        "max": 26.1
+      },
+      "blur": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "blurWorkerMs": 0,
+      "workerDrawMs": 1.6,
+      "drawStages": {
+        "grid": 1.1,
+        "composite": 0,
+        "particles": 0.47
+      },
+      "workerLatencyMs": 1.96,
+      "mainTaskPct": 2.62,
+      "elapsed": 1814.8,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "software-4x",
+      "route": "/work/hsbc",
+      "name": "idle",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dpr": 1,
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 110,
+        "fps": 60,
+        "p95": 16.7,
+        "max": 16.8
+      },
+      "particles": {
+        "count": 109,
+        "fps": 59.98,
+        "p95": 21.3,
+        "max": 24
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "blur": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "blurWorkerMs": 0,
+      "workerDrawMs": 0.4,
+      "drawStages": {
+        "grid": 0,
+        "composite": 0,
+        "particles": 0.36
+      },
+      "workerLatencyMs": 1.92,
+      "mainTaskPct": 13.34,
+      "elapsed": 1825.3,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "software-4x",
+      "route": "/work/hsbc",
+      "name": "scroll",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dpr": 1,
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 106,
+        "fps": 58.33,
+        "p95": 16.8,
+        "max": 33.4
+      },
+      "particles": {
+        "count": 52,
+        "fps": 28.76,
+        "p95": 50.1,
+        "max": 78.4
+      },
+      "grid": {
+        "count": 51,
+        "fps": 28.76,
+        "p95": 50.1,
+        "max": 78.4
+      },
+      "blur": {
+        "count": 32,
+        "fps": 18.55,
+        "p95": 89.1,
+        "max": 110.1
+      },
+      "blurWorkerMs": 29.6,
+      "workerDrawMs": 1.03,
+      "drawStages": {
+        "grid": 0.75,
+        "composite": 0,
+        "particles": 0.23
+      },
+      "workerLatencyMs": 53.86,
+      "mainTaskPct": 44.14,
+      "elapsed": 1810.4,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "software-4x",
+      "route": "/work/hsbc",
+      "name": "pointer",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dpr": 1,
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 109,
+        "fps": 60,
+        "p95": 16.8,
+        "max": 16.8
+      },
+      "particles": {
+        "count": 59,
+        "fps": 32.69,
+        "p95": 34.7,
+        "max": 37.1
+      },
+      "grid": {
+        "count": 59,
+        "fps": 32.69,
+        "p95": 34.7,
+        "max": 37.1
+      },
+      "blur": {
+        "count": 51,
+        "fps": 28.12,
+        "p95": 50.4,
+        "max": 62.1
+      },
+      "blurWorkerMs": 21.1,
+      "workerDrawMs": 0.73,
+      "drawStages": {
+        "grid": 0.55,
+        "composite": 0,
+        "particles": 0.16
+      },
+      "workerLatencyMs": 52.49,
+      "mainTaskPct": 13.14,
+      "elapsed": 1806.3,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "software-4x",
+      "route": "/articles/the-layer-nobody-talks-about",
+      "name": "idle",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dpr": 1,
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 110,
+        "fps": 60,
+        "p95": 16.8,
+        "max": 16.8
+      },
+      "particles": {
+        "count": 109,
+        "fps": 60.06,
+        "p95": 20.8,
+        "max": 24.8
+      },
+      "grid": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "blur": {
+        "count": 0,
+        "fps": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "blurWorkerMs": 0,
+      "workerDrawMs": 0.39,
+      "drawStages": {
+        "grid": 0,
+        "composite": 0,
+        "particles": 0.37
+      },
+      "workerLatencyMs": 1.1,
+      "mainTaskPct": 6.31,
+      "elapsed": 1817.1,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "software-4x",
+      "route": "/articles/the-layer-nobody-talks-about",
+      "name": "scroll",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dpr": 1,
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 108,
+        "fps": 59.45,
+        "p95": 16.7,
+        "max": 33.3
+      },
+      "particles": {
+        "count": 44,
+        "fps": 24.23,
+        "p95": 55.9,
+        "max": 73.7
+      },
+      "grid": {
+        "count": 42,
+        "fps": 23.58,
+        "p95": 55.9,
+        "max": 73.7
+      },
+      "blur": {
+        "count": 32,
+        "fps": 18.35,
+        "p95": 80.9,
+        "max": 109.2
+      },
+      "blurWorkerMs": 25.86,
+      "workerDrawMs": 1.19,
+      "drawStages": {
+        "grid": 0.88,
+        "composite": 0,
+        "particles": 0.28
+      },
+      "workerLatencyMs": 66.31,
+      "mainTaskPct": 32.77,
+      "elapsed": 1805.8,
+      "errors": []
+    },
+    {
+      "label": "candidate",
+      "profile": "software-4x",
+      "route": "/articles/the-layer-nobody-talks-about",
+      "name": "pointer",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "dpr": 1,
+      "backend": "worker",
+      "composite": "raster",
+      "raf": {
+        "count": 110,
+        "fps": 60,
+        "p95": 16.7,
+        "max": 16.8
+      },
+      "particles": {
+        "count": 57,
+        "fps": 31.59,
+        "p95": 45.7,
+        "max": 46.5
+      },
+      "grid": {
+        "count": 57,
+        "fps": 31.59,
+        "p95": 45.7,
+        "max": 46.5
+      },
+      "blur": {
+        "count": 47,
+        "fps": 25.91,
+        "p95": 56.2,
+        "max": 73.8
+      },
+      "blurWorkerMs": 22.14,
+      "workerDrawMs": 0.69,
+      "drawStages": {
+        "grid": 0.52,
+        "composite": 0,
+        "particles": 0.15
+      },
+      "workerLatencyMs": 54.35,
+      "mainTaskPct": 9.32,
+      "elapsed": 1816.5,
+      "errors": []
+    }
+  ]
+}

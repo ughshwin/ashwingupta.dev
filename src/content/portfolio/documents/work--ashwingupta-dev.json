@@ -8,7 +8,7 @@
   },
   "blocks": {
     "intro_back_link": "← Back to projects",
-    "intro_th_badge": "Shipped • Personal • Original animated edition",
+    "intro_th_badge": "Shipped / Personal / Original animated edition",
     "ashwingupta_dev_th_title": "{{projects.ashwingupta-dev.shortName}}",
     "ashwingupta_dev_th_subtitle": "This case study covers the original animated portfolio, which preceded the Technical Review. I rebuilt it for performance and then added an ambient interface.",
     "the_problem_with_self_defeating_baselines_th_section_title": "The Problem With Self-Defeating Baselines",
@@ -64,7 +64,7 @@
     "the_exploration_tracker_span": "© 2026 {{profile.name}} • {{profile.headline}} • {{profile.location.city}}, {{profile.location.country}}"
   },
   "links": {
-    "back_to_section": "/#projects"
+    "back_to_section": "/#project-ashwingupta-dev"
   },
   "diagrams": {},
   "data": {

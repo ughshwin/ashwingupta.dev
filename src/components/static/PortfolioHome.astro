@@ -1,141 +1,164 @@
 ---
 import { Mail, MapPin } from 'lucide-react';
 import { Github, Linkedin } from '../../lib/social-icons';
+import { portfolioAsset } from '../../lib/portfolio/assets';
 import { resolveCopy } from '../../content/portfolio/copy';
 import { profile } from '../../content/portfolio/profile';
 import { currentEmployment, experienceRecords } from '../../content/portfolio/experience';
 import { experiencePeriod } from '../../content/portfolio/selectors.mjs';
 import { getAchievements } from '../../content/portfolio/achievements';
-import { featuredItems, featuredCopy } from '../../content/portfolio/featured';
-import { secondaryProjectCards } from '../../content/portfolio/projects';
-import { researchItems, researchCopy } from '../../content/portfolio/research';
+import { getKaggleFreshness } from '../../content/portfolio/impact';
+import { articleIndex } from '../../content/portfolio/articles';
 import { contactCopy, contactLinks } from '../../content/portfolio/contact';
+import heroSource from '../../content/portfolio/copy/Hero.json';
 import aboutSource from '../../content/portfolio/about.json';
 import recommendationSource from '../../content/portfolio/recommendations.json';
 import skillsSource from '../../content/portfolio/skills.json';
-import heroSource from '../../content/portfolio/copy/Hero.json';
 import aboutCopySource from '../../content/portfolio/copy/About.json';
 import experienceCopySource from '../../content/portfolio/copy/ExperienceTimeline.json';
-import projectCopySource from '../../content/portfolio/copy/Projects.json';
-import recommendationCopySource from '../../content/portfolio/copy/Recommendations.json';
-import skillCopySource from '../../content/portfolio/copy/Skills.json';
 import { inlineCopy } from '../../lib/static-assets';
 import ImpactReadingPane from './ImpactReadingPane.astro';
-import NarrativeCard from './NarrativeCard.astro';
 import PortfolioLogo from './PortfolioLogo.astro';
+import Viewer from '../instruments/Viewer.astro';
+import Work from '../instruments/Work.astro';
+import { work } from '../../content/portfolio/instruments';
 
+const featured = work[0];
+const hero=resolveCopy(heroSource);
 const about=resolveCopy(aboutSource), recommendations=resolveCopy(recommendationSource),skills=resolveCopy(skillsSource);
-const hero=resolveCopy(heroSource), aboutCopy=resolveCopy(aboutCopySource), experienceCopy=resolveCopy(experienceCopySource);
-const projectCopy=resolveCopy(projectCopySource), recommendationCopy=resolveCopy(recommendationCopySource),skillCopy=resolveCopy(skillCopySource);
+const aboutCopy=resolveCopy(aboutCopySource), experienceCopy=resolveCopy(experienceCopySource);
 const entries=[...experienceRecords].sort((a,b)=>b.start.localeCompare(a.start));
-const icons:Record<string,typeof Mail>={email:Mail,github:Github,linkedin:Linkedin,location:MapPin};
+const writingStartsExpanded = false;
+const [first,...last] = profile.name.split(' ');
+const contactIcons = {email:Mail,github:Github,linkedin:Linkedin,location:MapPin};
+const achievements = getAchievements();
+const kaggleFreshness = getKaggleFreshness({ stats: null, status: 'recorded' });
 ---
-<div class="rv-source rv-home rv-native" data-static-home>
-  <section id="hero">
-    <p class="rv-label">{hero.not_what_a_model_outputs_how}</p>
-    <h1>{profile.name}</h1>
-    <div class="rv-role-meta"><div><span class="rv-label">{hero.role}</span><p>{currentEmployment.role}</p></div><div><span class="rv-label">{hero.company}</span><p>{currentEmployment.company}</p></div></div>
+<div data-static-home>
+  <section class="cover shell" id="hero">
+    <div class="bio">
+      <h1>{first} <br/><span class="name-family">{last.join(' ')}</span></h1>
+      <p class="role">{profile.headline}</p>
+      <p class="dek">{hero.intro}</p>
+      <a class="primary" href="#work">View projects</a>
+    </div>
+    <Viewer id="home" model={-1} title="Interactive portfolio index">
+      <a class="feature-link" href={featured.href}>
+        <span>{featured.title}</span>
+        <strong>{featured.outcome}</strong>
+        <span>Read study</span>
+      </a>
+    </Viewer>
   </section>
-  <section id="about">
-    <div class="rv-label">{aboutCopy.sectionLabel}</div><h2>{aboutCopy.headline}</h2>
-    <p><strong>{aboutCopy.thesis}</strong></p>
-    <div class="rv-grid">
-      <div class="about-biography">
-        {Object.values(aboutCopy.biography).map(paragraph => <p set:html={inlineCopy(paragraph)} />)}
+  <section id="about" class="chapter">
+    <div class="shell">
+      <div class="section-head about-header"><h2>About me</h2><p>{currentEmployment.role} / {currentEmployment.company}</p></div>
+      <div class="copy about-story">
+        <div class="about-intro"><h3>{aboutCopy.headline}</h3><p>{hero.not_what_a_model_outputs_how}</p></div>
+        <p>{aboutCopy.thesis}</p>
+        {Object.values(aboutCopy.biography).map(paragraph=><p set:html={inlineCopy(paragraph)}/>)}
       </div>
-      <div class="about-pillars">
-        <p class="rv-label">{aboutCopy.pillarsHeading}</p>
-        {about.pillars.map(pillar => <div class="rv-card"><h3 class="rv-serif">{pillar.title}</h3><p set:html={inlineCopy(pillar.desc)} /></div>)}
+      <div class="copy about-practice">
+        <section class="about-pillar-list" aria-labelledby="about-practice-title">
+          <h3 id="about-practice-title">{aboutCopy.pillarsHeading}</h3>
+          {about.pillars.map(p=><div class="about-pillar"><h4>{p.title}</h4><p set:html={inlineCopy(p.desc)}/></div>)}
+        </section>
+        <section class="about-principles" aria-labelledby="about-principles-title">
+          <h3 id="about-principles-title">{aboutCopy.principlesHeading}</h3>
+          <ul>{about.principles.map(line=><li>{line}</li>)}</ul>
+        </section>
+      </div>
+      <section id="recognition" class="about-recognition" aria-labelledby="recognition-title">
+        <div class="recognition-head">
+          <h3 id="recognition-title">{aboutCopy.achievementsHeading}</h3>
+          <button type="button" data-awards-motion aria-controls="awards-scroll" aria-label="Pause awards" hidden>Pause</button>
+        </div>
+        <div class="awards-scroll" id="awards-scroll" tabindex="0" role="region" aria-labelledby="recognition-title">
+          {[false,true].map(duplicate=><div class="achievements-list" role={duplicate?undefined:'list'} data-awards-repeat={duplicate||undefined} aria-hidden={duplicate?'true':undefined} inert={duplicate||undefined} hidden={duplicate||undefined}>
+            {achievements.map(a=><div class="achievement" role={duplicate?undefined:'listitem'} data-achievement={duplicate?undefined:a.id}>
+              <span class="achievement-logos" aria-hidden="true">{[a.icon,...a.additionalIcons].map(src=><PortfolioLogo class="rv-logo" src={src} width={49} height={49} alt=""/>)}</span>
+              <strong data-kaggle-highlight={a.id==='human-faces'||undefined}>{a.title}</strong>
+              <small>{a.time}{a.id==='human-faces' && <> / <span data-kaggle-freshness data-status="recorded" title={kaggleFreshness.detail}>{kaggleFreshness.label}</span></>}</small><p>{a.sub}</p>
+            </div>)}
+          </div>)}
+        </div>
+      </section>
+    </div>
+  </section>
+  <section id="experience" class="chapter">
+    <div class="shell">
+      <div class="section-head">
+        <h2>{experienceCopy.experience_education}</h2>
+        <small>{experienceCopy.the_trajectory}</small>
+        <Viewer id="experience-view" model={-2} count={entries.length} title={experienceCopy.the_trajectory} initialExpanded={false} />
+      </div>
+      <div class="copy" id="experience-view-list">
+        {entries.map(entry=>
+          <details name="experience" data-experience-id={entry.id}>
+            <summary><span>{entry.company}</span><small>{experiencePeriod(entry)}</small><span class="plus" aria-hidden="true"></span></summary>
+            <div class="inside"><h3 class="experience-role">{entry.role}</h3><ul>{entry.bullets.map(bullet=><li>{bullet}</li>)}</ul></div>
+          </details>
+        )}
       </div>
     </div>
-    <div class="rv-card about-principles"><p class="rv-label">{aboutCopy.principlesHeading}</p>{about.principles.map(principle => <p>- {principle}</p>)}</div>
-    <div class="native-awards-title">{aboutCopy.achievementsHeading}</div>
-    <div class="rv-highlights">{getAchievements().map(achievement=><div data-achievement={achievement.id}>
-      <PortfolioLogo class="rv-logo" src={achievement.icon} alt="" width="28" height="28" loading="lazy" />
-      <p class="rv-serif" data-kaggle-highlight={achievement.id==='human-faces' || undefined}>{achievement.title}</p>
-      <span class="rv-label">{achievement.time}</span><div class="rv-preline">{achievement.sub}</div>
-    </div>)}</div>
   </section>
-  <section id="experience">
-    <span class="rv-label">{experienceCopy.experience_education}</span><h2>{experienceCopy.the_trajectory}</h2>
-    <div class="rv-experience-list">{entries.map(entry=><article class="rv-card" data-experience-id={entry.id}>
-      <div class="rv-card-meta"><span>{entry.role}</span><span class="rv-label">{experiencePeriod(entry)}</span></div>
-      <p class="native-employer">{entry.company}</p><ul>{entry.bullets.map(bullet=><li>{bullet}</li>)}</ul>
-    </article>)}</div>
-  </section>
+  <Work />
   <ImpactReadingPane />
-  <section id="featured">
-    <span class="rv-label">{featuredCopy.featured}</span><h2>{featuredCopy.what_the_arc_produced}</h2>
-    <div class="rv-project-list">{featuredItems.map(item=><NarrativeCard href={item.link} name={item.name} title={item.title} subtitle={item.subtitle} badge={featuredCopy.typeLabels[item.type]} secondaryBadge={item.secondaryBadge} bullets={item.bullets} labels={featuredCopy.stageLabels} />)}</div>
-  </section>
-  <section id="projects">
-    <span class="rv-label">{projectCopy.research_systems}</span><h2>{projectCopy.systems_that_had_to_hold}</h2>
-    <div class="rv-project-list">
-      {researchItems.map(item=><NarrativeCard href={item.link} name={item.name} title={item.title} subtitle={item.subtitle} badge={researchCopy.typeLabels[item.type]} bullets={item.bullets} labels={researchCopy.stageLabels} />)}
-      {secondaryProjectCards.map(project => (
-        <NarrativeCard
-          href={project.href}
-          name={project.title}
-          badge={project.company}
-          secondaryBadge={project.status}
-          tags={project.tags}
-          projectId={project.slug}
-          bullets={project.summary}
-          labels={projectCopy.summaryLabels}
-        />
-      ))}
+  <section id="stack" class="chapter inked">
+    <div class="shell">
+      <div class="section-head"><h2>Skills</h2><Viewer id="stack-view" model={-4} count={skills.length} title="Technology groups" initialExpanded={false}/></div>
+      <div class="copy" id="stack-view-list">
+        {skills.map(category=>
+          <details name="stack" class="native-skill-category">
+            <summary>{category.label}<span class="plus" aria-hidden="true"></span></summary>
+            <ul class="inside skill-grid">
+              {category.technologies.map(t=><li class="technology">
+                <span class:list={['marks',{'grouped-marks':t.icons.length>1}]} aria-hidden="true">{t.icons.map(icon=><PortfolioLogo class="rv-logo" surface="dark" src={'/logos/'+icon} alt="" width={t.icons.length>1?30:38} height={t.icons.length>1?30:38} loading="lazy"/>)}</span>
+                <div class="technology-copy"><strong>{t.name}</strong>{t.detail && <span>{t.detail}</span>}</div>
+              </li>)}
+            </ul>
+          </details>
+        )}
+      </div>
     </div>
   </section>
-  <section id="recommendations">
-    <span class="rv-label">{recommendationCopy.recommendations}</span><h2>{recommendationCopy.in_their_words}</h2>
-    <div class="rv-grid">{recommendations.map(rec=><article class="rv-card recommendation-card" data-recommendation-id={rec.id}>
-      <div class="recommendation-body"><p class="recommendation-quote">"{rec.text}"</p></div>
-      <div class="recommendation-attribution"><p class="recommendation-name">{rec.name}</p><p class="recommendation-designation">{rec.title} • {rec.company}</p><p class="recommendation-context">{rec.relationship} • {rec.date}</p></div>
-    </article>)}</div>
-  </section>
-  <section id="stack">
-    <span class="rv-label">{skillCopy.sectionLabel}</span><h2>{skillCopy.heading}</h2><p>{skillCopy.description}</p>
-    {skills.map(category => (
-      <div class="native-skill-category">
-        <h3>{category.label}</h3>
-        <ul class="rv-tech-list" role="list">
-          {category.technologies.map(technology => (
-            <li>
-              <div class="rv-tech-marks" aria-hidden="true">
-                {technology.icons.map(icon => (
-                  <PortfolioLogo class="rv-logo" src={'/logos/' + icon} width="30" height="30" alt="" loading="lazy" />
-                ))}
-              </div>
-              <div class="rv-tech-copy">
-                <span>{technology.name}</span>
-                {technology.detail && <span class="rv-tech-detail">{technology.detail}</span>}
-              </div>
-            </li>
-          ))}
-        </ul>
+  <section id="writing" class="chapter reverse">
+    <div class="shell">
+      <div class="section-head"><h2>Writing</h2><Viewer id="writing-view" model={-3} count={articleIndex.length} title="Published essays" initialExpanded={writingStartsExpanded}/></div>
+      <div class="essays" id="writing-view-list">
+        {articleIndex.map(post=><a class="essay" href={post.href}><small>{post.date}</small><h3>{post.title}</h3><p hidden={!writingStartsExpanded}>{post.subtitle}</p></a>)}
+        <a class="all-writing" href="/articles">Browse articles</a>
       </div>
-    ))}
+    </div>
   </section>
-  <section id="contact">
-    <span class="rv-label">{contactCopy.contact}</span><h2>{contactCopy.hard_problems_welcome}</h2><p>{contactCopy.heads_down_building_right_now_not_looking}</p>
-    <div class="native-contact-list">{contactLinks.filter(link=>link.id!=='resume').map(link=>{const Icon=icons[link.id];return <a class="rv-contact-link" href={link.href} target={/^https:/.test(link.href)?'_blank':undefined} rel={/^https:/.test(link.href)?'noopener noreferrer':undefined}>
-      <span>{Icon?<Icon size={14} />:<span aria-hidden="true">k</span>}</span><div><div><span class="rv-label">{link.label}</span><p>{link.value}</p></div></div><span aria-hidden="true">↗</span>
-    </a>;})}</div>
+  <section id="recommendations" class="chapter">
+    <div class="shell">
+      <div class="section-head"><h2>Recommendations</h2></div>
+      <div class="copy">
+        {recommendations.map((rec,i)=><details name="recommendations" open={i===0} data-recommendation-id={rec.id}>
+          <summary><span>{rec.title}, {rec.company}</span><span class="plus" aria-hidden="true"></span></summary>
+          <div class="inside recommendation-attribution">
+            <blockquote>{rec.text}</blockquote><strong>{rec.name}</strong><small>{rec.relationship} / {rec.date}</small>
+          </div>
+        </details>)}
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="chapter inked">
+    <div class="shell">
+      <div class="section-head"><h2>{contactCopy.hard_problems_welcome}</h2></div>
+      <div class="copy">
+        <p>{contactCopy.heads_down_building_right_now_not_looking}</p>
+        <div class="contact-links">
+          {contactLinks.filter(link=>link.id!=='resume').map(link=>{
+            const Icon = link.id in contactIcons ? contactIcons[link.id as keyof typeof contactIcons] : undefined;
+            return <a class:list={['contact-link',{'contact-email':link.id==='email'}]} href={link.href}>
+              <span class="contact-mark" aria-hidden="true">{Icon ? <Icon size={24}/> : <PortfolioLogo surface="dark" src={portfolioAsset('kaggle')} width={44} height={24} alt=""/>}</span>
+              <span><strong>{link.id==='email'?contactCopy.email_action:link.label}</strong><small>{link.value}</small></span>
+            </a>;
+          })}
+        </div>
+      </div>
+    </div>
   </section>
 </div>
-
-<style is:global>
-  @media screen and (width > 800px) {
-    .review-edition[data-review-home] .rv-frame {
-      margin-left: max(0px, calc((100% - 1344px) / 2));
-      padding-left: 64px;
-    }
-
-    .review-edition[data-review-home] .rv-layout { column-gap: 28px; }
-  }
-
-  @media screen and (width > 1100px) {
-    .review-edition[data-review-home] .rv-layout { grid-template-columns: 213px minmax(0, 1fr); }
-    .review-edition[data-review-home] .rv-rail { padding-right: 16px; }
-  }
-</style>

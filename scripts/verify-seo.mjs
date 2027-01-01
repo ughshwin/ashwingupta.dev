@@ -3,6 +3,7 @@ import { formatContentDate } from '../src/content/portfolio/selectors.mjs';
 const previousEmployment=experienceData.find(e=>e.id===contentProfile.previousEmploymentId);
 import { publication, projectRoutes as routes, projects, experience } from './portfolio-data.mjs';
 import assert from 'node:assert/strict';
+import { validateSitemap, validateGuide, validateSitemapIndex, validateRss } from './discovery-contract.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 const root=process.cwd();
@@ -64,9 +65,8 @@ for(const alias of aliases){
   assert.equal(schemas(html).find(s=>s['@type']==='ProfilePage').mainEntity['@id'],personId);
 }
 const sitemap=read('dist/sitemap-0.xml');
-const urls=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
-assert.deepEqual([...urls].sort(),pages.map(p=>origin+p).sort(),'sitemap includes exactly canonical documents');
-assert.ok(!sitemap.includes('<lastmod>'),'no invented modification dates');
+const urls=validateSitemap(sitemap,pages.map(p=>origin+p));
+validateSitemapIndex(read('dist/sitemap-index.xml'));
 for(const p of ['public/sitemap-0.xml','public/sitemap-index.xml'])assert.ok(!fs.existsSync(path.join(root,p)));
 const hosting=JSON.parse(read('vercel.json'));
 assert.equal(hosting.trailingSlash,false,'canonical URLs must normalize trailing slashes');
@@ -87,13 +87,10 @@ assert.ok(!/href="\/projects\/[^"#]+/.test(home),'no duplicate project links');
 assert.ok(home.includes('AI Systems Engineer'));
 assert.ok(home.includes(previousEmployment.role),'Previous employment title preserved');
 const readingGuide=read('dist/llms.txt');
-for(const p of pages)assert.ok(readingGuide.includes(']('+origin+p+')'),'Missing canonical reading link '+p);
-for(const match of readingGuide.matchAll(/\]\((https:\/\/www\.ashwingupta\.dev[^)]*)\)/g)){
-  assert.ok(pages.includes(new URL(match[1]).pathname),'llms.txt canonical destination '+match[1]);
-}
+validateGuide(readingGuide,urls);
 assert.ok(read('dist/robots.txt').includes('Allow: /'));
 const feed=read('dist/rss.xml');
-for(const slug of seenArticles)assert.ok(feed.includes('<link>'+origin+'/articles/'+slug+'</link>'),'Missing RSS article '+slug);
+validateRss(feed,seenArticles.map(slug=>origin+'/articles/'+slug));
 assert.ok(home.includes('type="application/rss+xml"'),'RSS autodiscovery missing');
 assert.equal(read('dist/indexnow-key.txt'),read('public/indexnow-key.txt'),'IndexNow ownership file missing or stale');
 console.log('SEO checks passed: '+pages.length+' canonical pages, '+aliases.length+' section aliases, '+Object.keys(routes).length+' project redirects, shared entities, sitemap, and crawlable links.');

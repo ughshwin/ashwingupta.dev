@@ -2,12 +2,12 @@
   "metadata": {
     "canonical": "{{origin}}{{projects.hsbc-voice.href}}",
     "baselayout_title": "{{projects.hsbc-voice.title}} | {{profile.name}}",
-    "baselayout_description": "HSBC conversational analytics case study covering {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent voice sessions and {{projects.hsbc-voice.metrics.projectedAnnualComputeSavings}} in projected annual compute savings.",
+    "baselayout_description": "HSBC {{projects.hsbc-voice.displayName}} case study covering {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent voice sessions and {{projects.hsbc-voice.metrics.projectedAnnualComputeSavings}} in projected annual compute savings.",
     "schema_name": "{{projects.hsbc-voice.title}}"
   },
   "blocks": {
-    "intro_back_link": "← Back to featured",
-    "intro_cs_context_badge": "Client Delivery • {{experience.coforge.company}}",
+    "intro_back_link": "← Back to projects",
+    "intro_cs_context_badge": "Client Delivery / {{experience.coforge.company}}",
     "conversational_analytics_hsbc_cs_title": "{{projects.hsbc-voice.title}}",
     "conversational_analytics_hsbc_cs_subtitle": "Real-time voice infrastructure for live banking calls, supporting {{projects.hsbc-voice.metrics.concurrentSessions}} concurrent sessions. Higher session density reduced the number and size of production VMs, with {{projects.hsbc-voice.metrics.projectedAnnualComputeSavings}} in projected annual compute savings.",
     "conversational_analytics_hsbc_cs_delta_heading": "Δ Infrastructure",
@@ -62,7 +62,7 @@
     "what_a_senior_engineer_should_take_away_span": "© 2026 {{profile.name}} • {{profile.headline}} • {{profile.location.city}}, {{profile.location.country}}"
   },
   "links": {
-    "back_to_section": "/#featured"
+    "back_to_section": "/#project-hsbc-voice"
   },
   "diagrams": {
     "what_was_actually_broken_mermaid": "\nflowchart TD\n    PSTN[PSTN / Banking Caller]\n    SBC[Session Border Controller\\nSIP termination + routing]\n\n    subgraph GCP [\"GCP - Production Boundary\"]\n\n        subgraph SIP_VM [\"GCE SIP VM - RHEL 32 vCPU\"]\n            direction TB\n\n            subgraph APP [\"Single Python Application Process\"]\n                PJSUA2[PJSUA2 SIP Driver\\nPJSIP binding]\n                GIL[\"Python GIL\\nGlobal Interpreter Lock\\nserialises all threads\"]\n\n                subgraph THREADS [\"Audio Processing Threads\"]\n                    T1[Thread - Session 1\\naudio decode + transform]\n                    T2[Thread - Session 2\\naudio decode + transform]\n                    TN[\"Thread - Session N max 20\\naudio decode + transform\"]\n                end\n\n                PJSUA2 --> GIL\n                GIL --\"one at a time\"--> T1\n                GIL --\"one at a time\"--> T2\n                GIL --\"one at a time\"--> TN\n            end\n\n            subgraph CORES [\"CPU Cores\"]\n                C0[\"Core 0 - 100% utilised\"]\n                CX[\"Cores 1 to 31 - IDLE\\n31 cores wasted\"]\n            end\n\n            APP --> C0\n        end\n\n        subgraph GKE_CLUSTER [\"GKE Cluster\"]\n            STT[STT Service\\nspeech-to-text]\n            SUMM[Summarisation Service\\nLLM post-processing]\n            STT --> SUMM\n        end\n\n        UI[Agent UI\\ndashboard + transcript view]\n    end\n\n    PSTN -->|SIP| SBC\n    SBC -->|SIP - GCP boundary| PJSUA2\n    T1 -->|audio stream| STT\n    T2 -->|audio stream| STT\n    TN -->|audio stream| STT\n    SUMM --> UI\n              ",

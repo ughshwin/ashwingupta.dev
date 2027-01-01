@@ -1,0 +1,34 @@
+{
+  "checks": [
+    {
+      "theme": "dark",
+      "contrast": {
+        "#hero h1": 12.22,
+        "#hero .role": 13.79,
+        "#hero .dek": 8.53
+      },
+      "scroll": true,
+      "pause": true,
+      "reducedMotion": true,
+      "mobile": true,
+      "unchangedLayout": true
+    },
+    {
+      "theme": "light",
+      "contrast": {
+        "#hero h1": 13.44,
+        "#hero .role": 14.16,
+        "#hero .dek": 6.43
+      },
+      "scroll": true,
+      "pause": true,
+      "reducedMotion": true,
+      "mobile": true,
+      "unchangedLayout": true
+    }
+  ],
+  "wide": true,
+  "case": true,
+  "offline": true,
+  "errors": []
+}

@@ -27,5 +27,6 @@
       "href": "{{profile.socials.linkedin}}",
       "label": "LinkedIn"
     }
-  }
+  },
+  "intro": "I architect and scale AI infrastructure for voice, inference and agentic systems, with research in physics-informed ML."
 }

@@ -3,12 +3,13 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { parse } from 'parse5';
+import { sitemapUrls, validateGuide } from './discovery-contract.mjs';
 
 const origin = new URL(profile.siteUrl).origin;
 const sitemap = fs.readFileSync('dist/sitemap-0.xml', 'utf8');
-const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
+const urls = sitemapUrls(sitemap);
 const guide = fs.readFileSync('dist/llms.txt', 'utf8');
-for (const url of urls) assert.ok(guide.includes(`](${url})`), `Missing canonical reading link: ${url}`);
+validateGuide(guide,urls);
 
 const walk = node => [node, ...(node.childNodes ?? []).flatMap(walk)];
 const attr = (node, name) => node.attrs?.find(item => item.name === name)?.value;

@@ -1,9 +1,9 @@
 {
   "metadata": {
     "canonical": "{{origin}}{{projects.process-dashboard.href}}",
-    "title": "{{projects.process-dashboard.displayName}} - SkanAI | {{profile.name}}",
-    "description": "SkanAI's standard process dashboard: all eight artefact phases live, single-command onboarding, and clickstream review in one workspace. Study and artefact kickoff: 3–4 hours to 10–15 minutes.",
-    "schemaName": "{{projects.process-dashboard.displayName}} - SkanAI"
+    "title": "{{projects.process-dashboard.displayName}} - {{experience.skan.company}} | {{profile.name}}",
+    "description": "{{experience.skan.company}}'s process dashboard unifies eight artefact phases and clickstream review. Single-command onboarding cut study kickoff from 3–4 hours to {{projects.process-dashboard.metrics.kickoffTime}}.",
+    "schemaName": "{{projects.process-dashboard.displayName}} - {{experience.skan.company}}"
   },
   "data": {
     "metrics": [
@@ -95,7 +95,7 @@
   },
   "blocks": {
     "block_1": "← Back to projects",
-    "block_2": "Internal Tooling • SkanAI • Team Standard",
+    "block_2": "Internal Tooling • {{experience.skan.company}} • Team Standard",
     "block_3": "{{projects.process-dashboard.displayName}}",
     "block_4": "One process. One workspace.",
     "block_5": "A reusable home for clickstream study, case documents, frame metadata, and process artefacts. One command replaces the initial dashboard build; the evidence and the work stay together.",
@@ -136,13 +136,13 @@
     "block_43": "© 2026 {{profile.name}} • {{profile.headline}} • {{profile.location.city}}, {{profile.location.country}}"
   },
   "links": {
-    "back": "/#projects",
+    "back": "/#project-process-dashboard",
     "logo": "/logos/skan.svg"
   },
   "labels": {
     "live": "Live",
     "planned": "Planned",
-    "logo": "SkanAI",
+    "logo": "{{experience.skan.company}}",
     "comparison": "Workflow before and after the dashboard"
   }
 }

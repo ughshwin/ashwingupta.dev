@@ -6,8 +6,8 @@
     "schema_name": "{{articles.the-layer-nobody-talks-about.title}}"
   },
   "blocks": {
-    "intro_back_link": "← Back to articles",
-    "intro_th_badge": "Article • {{articles.the-layer-nobody-talks-about.date}}",
+    "intro_back_link": "← Back to writing",
+    "intro_th_badge": "Article / {{articles.the-layer-nobody-talks-about.date}}",
     "the_layer_nobody_talks_about_th_title": "{{articles.the-layer-nobody-talks-about.title}}",
     "the_layer_nobody_talks_about_th_subtitle": "{{articles.the-layer-nobody-talks-about.subtitle}}",
     "the_layer_nobody_talks_about_th_byline": "by {{profile.name}}",

@@ -92,7 +92,7 @@
   },
   "azure-infra-docs": {
     "index": "05",
-    "company": "Coforge",
+    "company": "{{experience.coforge.company}}",
     "logo": "coforge",
     "logoHeight": 18,
     "tags": [
@@ -237,7 +237,7 @@
   },
   "process-dashboard": {
     "index": "03",
-    "company": "SkanAI",
+    "company": "{{experience.skan.company}}",
     "logo": "/logos/skan.svg",
     "logoHeight": 16,
     "logoMaxWidth": 16,
@@ -267,5 +267,35 @@
       "Reduced **study and artefact kickoff from 3–4 hours to 10–15 minutes**. The team adopted it as its standard dashboard for new processes."
     ],
     "statusTone": "team"
+  },
+  "process-execution": {
+    "index": "10",
+    "company": "{{experience.skan.company}}",
+    "logo": "/logos/skan.svg",
+    "logoHeight": 16,
+    "tags": [
+      "Execution reliability",
+      "Python / Playwright",
+      "Concurrency and resource admission",
+      "Performance profiling",
+      "Bounded retries",
+      "Receipt-based validation"
+    ],
+    "impact": "{{projects.process-execution.metrics.firstAttempt}} cases passed on first attempt; {{projects.process-execution.metrics.caseTimeReduction}} less summed case time; {{projects.process-execution.metrics.wallBefore}} to {{projects.process-execution.metrics.wallAfter}} elapsed time (5 to 7 workers)",
+    "summary": [
+      "The replay suite appeared healthy while silently accumulating **{{projects.process-execution.metrics.gapCountBefore}} inter-step delays over 15 seconds**. First-page-load timeouts and machine contention caused additional failures.",
+      "Reproduced the delays at their source: external font requests, duplicate identity hashing, focus calls on removed controls, and output indexing; removed them without changing the intended actions.",
+      "Bounded previously indefinite waits, introduced watchdog verdicts and durable failure receipts, isolated proven browser failures, and raised admitted worker capacity from **{{projects.process-execution.metrics.workersBefore}} to {{projects.process-execution.metrics.workersAfter}}**.",
+      "The final validation passed **{{projects.process-execution.metrics.firstAttempt}} on the first attempt**, with **zero gaps over 15 s**. Summed case time fell **{{projects.process-execution.metrics.caseTimeBefore}} to {{projects.process-execution.metrics.caseTimeAfter}} ({{projects.process-execution.metrics.caseTimeReduction}})**; elapsed walk time halved with seven workers."
+    ],
+    "bullets": [
+      "Receipt-based analysis across successive executions exposed both clustered startup failures and latency that did not fail a case.",
+      "Eliminated an external font dependency, removed duplicate tree hashing, and prevented file indexing from competing with replay workers.",
+      "A focus helper waited for controls that the preceding action had already removed. Replacing the timeout with an existence check and bounded evaluation removed **{{projects.process-execution.metrics.gapCountBefore}} long gaps** from the walk.",
+      "A per-step {{projects.process-execution.metrics.watchdog}} watchdog classifies browser infrastructure failures separately from harness bugs, preserves diagnostic stacks and receipts, and permits only bounded retries.",
+      "Repeated the same 547-case workload: **{{projects.process-execution.metrics.firstAttempt}} first-attempt passes**, zero retries, timeouts, infrastructure exits or crash dumps in the final walk. Neither of the last two walks had an inter-step gap above 5.2 seconds.",
+      "Summed case time fell **{{projects.process-execution.metrics.caseTimeReduction}}**; wall clock halved through the combination of execution fixes and admission of seven workers rather than five. This is a measured internal workload, not a claim of universal production performance."
+    ],
+    "statusTone": "validated"
   }
 }

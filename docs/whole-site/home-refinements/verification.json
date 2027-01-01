@@ -1,0 +1,2629 @@
+{
+  "records": [
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "light",
+      "hero": {
+        "order": [
+          "hero",
+          "about",
+          "experience",
+          "work",
+          "impact",
+          "stack",
+          "writing",
+          "recommendations",
+          "contact"
+        ],
+        "nextTop": 1246,
+        "viewport": 1246,
+        "heroTop": 80,
+        "headingTop": 444.3125,
+        "overflow": 0,
+        "navOverflow": 0
+      },
+      "techCount": 48,
+      "skillGroups": [
+        {
+          "label": "Languages",
+          "width": 1009.34375,
+          "columns": 5,
+          "technologies": 5
+        },
+        {
+          "label": "Backend & Systems",
+          "width": 1009.34375,
+          "columns": 7,
+          "technologies": 12
+        },
+        {
+          "label": "Profiling & Perf",
+          "width": 1009.34375,
+          "columns": 3,
+          "technologies": 3
+        },
+        {
+          "label": "Real-Time & Voice",
+          "width": 1009.34375,
+          "columns": 5,
+          "technologies": 5
+        },
+        {
+          "label": "Data & Infra",
+          "width": 1009.34375,
+          "columns": 6,
+          "technologies": 6
+        },
+        {
+          "label": "AI / ML Systems",
+          "width": 1009.34375,
+          "columns": 7,
+          "technologies": 8
+        },
+        {
+          "label": "Cloud & DevOps",
+          "width": 1009.34375,
+          "columns": 7,
+          "technologies": 9
+        }
+      ],
+      "awards": 9,
+      "recognition": {
+        "centerOffset": 0,
+        "headingSize": 12,
+        "headingSingleLine": true,
+        "titleSize": 16,
+        "bodySize": 12,
+        "dateSize": 11,
+        "gap": 80,
+        "items": [
+          {
+            "id": "guinness",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 219,
+                "right": 268,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 426.09375,
+            "copyWidth": 363.09375,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 216.359375,
+            "copyLeft": 282
+          },
+          {
+            "id": "savings",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 725.09375,
+                "right": 774.09375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 409.46875,
+            "copyWidth": 346.46875,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 788.09375
+          },
+          {
+            "id": "best-team",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 1214.5625,
+                "right": 1263.5625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 202.765625,
+            "copyWidth": 139.765625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 1277.5625
+          },
+          {
+            "id": "think-customer",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 150.40625,
+                "left": 1497.328125,
+                "right": 1546.328125,
+                "width": 49,
+                "height": 22.359375,
+                "fit": "contain"
+              },
+              {
+                "top": 154.40625,
+                "bottom": 176.78125,
+                "left": 1497.328125,
+                "right": 1546.328125,
+                "width": 49,
+                "height": 22.375,
+                "fit": "contain"
+              }
+            ],
+            "width": 404.390625,
+            "copyWidth": 341.390625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 1560.328125
+          },
+          {
+            "id": "keep-it-up",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 1981.71875,
+                "right": 2030.71875,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 399.625,
+            "copyWidth": 336.625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 2044.71875
+          },
+          {
+            "id": "spring-trainer",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 2461.34375,
+                "right": 2510.34375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 380.75,
+            "copyWidth": 317.75,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 2524.34375
+          },
+          {
+            "id": "best-project",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 2922.09375,
+                "right": 2971.09375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 283.53125,
+            "copyWidth": 220.53125,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 2985.09375
+          },
+          {
+            "id": "augment-ai",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 3285.625,
+                "right": 3334.625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 328.625,
+            "copyWidth": 265.625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 3348.625
+          },
+          {
+            "id": "human-faces",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 3694.25,
+                "right": 3743.25,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 348.59375,
+            "copyWidth": 285.59375,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 3757.25
+          }
+        ],
+        "controlClear": true,
+        "headingFits": true
+      },
+      "recommendations": 5,
+      "contacts": 5
+    },
+    {
+      "width": 2048,
+      "height": 1246,
+      "theme": "dark",
+      "hero": {
+        "order": [
+          "hero",
+          "about",
+          "experience",
+          "work",
+          "impact",
+          "stack",
+          "writing",
+          "recommendations",
+          "contact"
+        ],
+        "nextTop": 1246,
+        "viewport": 1246,
+        "heroTop": 80,
+        "headingTop": 444.3125,
+        "overflow": 0,
+        "navOverflow": 0
+      },
+      "techCount": 48,
+      "skillGroups": [
+        {
+          "label": "Languages",
+          "width": 1009.34375,
+          "columns": 5,
+          "technologies": 5
+        },
+        {
+          "label": "Backend & Systems",
+          "width": 1009.34375,
+          "columns": 7,
+          "technologies": 12
+        },
+        {
+          "label": "Profiling & Perf",
+          "width": 1009.34375,
+          "columns": 3,
+          "technologies": 3
+        },
+        {
+          "label": "Real-Time & Voice",
+          "width": 1009.34375,
+          "columns": 5,
+          "technologies": 5
+        },
+        {
+          "label": "Data & Infra",
+          "width": 1009.34375,
+          "columns": 6,
+          "technologies": 6
+        },
+        {
+          "label": "AI / ML Systems",
+          "width": 1009.34375,
+          "columns": 7,
+          "technologies": 8
+        },
+        {
+          "label": "Cloud & DevOps",
+          "width": 1009.34375,
+          "columns": 7,
+          "technologies": 9
+        }
+      ],
+      "awards": 9,
+      "recognition": {
+        "centerOffset": 0,
+        "headingSize": 12,
+        "headingSingleLine": true,
+        "titleSize": 16,
+        "bodySize": 12,
+        "dateSize": 11,
+        "gap": 80,
+        "items": [
+          {
+            "id": "guinness",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 219,
+                "right": 268,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 426.09375,
+            "copyWidth": 363.09375,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 216.359375,
+            "copyLeft": 282
+          },
+          {
+            "id": "savings",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 725.09375,
+                "right": 774.09375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 409.46875,
+            "copyWidth": 346.46875,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 788.09375
+          },
+          {
+            "id": "best-team",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 1214.5625,
+                "right": 1263.5625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 202.765625,
+            "copyWidth": 139.765625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 1277.5625
+          },
+          {
+            "id": "think-customer",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 150.40625,
+                "left": 1497.328125,
+                "right": 1546.328125,
+                "width": 49,
+                "height": 22.359375,
+                "fit": "contain"
+              },
+              {
+                "top": 154.40625,
+                "bottom": 176.78125,
+                "left": 1497.328125,
+                "right": 1546.328125,
+                "width": 49,
+                "height": 22.375,
+                "fit": "contain"
+              }
+            ],
+            "width": 404.390625,
+            "copyWidth": 341.390625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 1560.328125
+          },
+          {
+            "id": "keep-it-up",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 1981.71875,
+                "right": 2030.71875,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 399.625,
+            "copyWidth": 336.625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 2044.71875
+          },
+          {
+            "id": "spring-trainer",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 2461.34375,
+                "right": 2510.34375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 380.75,
+            "copyWidth": 317.75,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 2524.34375
+          },
+          {
+            "id": "best-project",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 2922.09375,
+                "right": 2971.09375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 283.53125,
+            "copyWidth": 220.53125,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 2985.09375
+          },
+          {
+            "id": "augment-ai",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 3285.625,
+                "right": 3334.625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 328.625,
+            "copyWidth": 265.625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 3348.625
+          },
+          {
+            "id": "human-faces",
+            "logos": [
+              {
+                "top": 128.046875,
+                "bottom": 176.78125,
+                "left": 3694.25,
+                "right": 3743.25,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 348.59375,
+            "copyWidth": 285.59375,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.046875,
+            "dateTop": 160.84375,
+            "dateBottom": 176.78125,
+            "descriptionTop": 181.578125,
+            "textBottom": 198.96875,
+            "copyLeft": 3757.25
+          }
+        ],
+        "controlClear": true,
+        "headingFits": true
+      },
+      "recommendations": 5,
+      "contacts": 5
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "light",
+      "hero": {
+        "order": [
+          "hero",
+          "about",
+          "experience",
+          "work",
+          "impact",
+          "stack",
+          "writing",
+          "recommendations",
+          "contact"
+        ],
+        "nextTop": 820,
+        "viewport": 820,
+        "heroTop": 80,
+        "headingTop": 241.609375,
+        "overflow": 0,
+        "navOverflow": 0
+      },
+      "techCount": 48,
+      "skillGroups": [
+        {
+          "label": "Languages",
+          "width": 697.171875,
+          "columns": 5,
+          "technologies": 5
+        },
+        {
+          "label": "Backend & Systems",
+          "width": 697.171875,
+          "columns": 5,
+          "technologies": 12
+        },
+        {
+          "label": "Profiling & Perf",
+          "width": 697.171875,
+          "columns": 3,
+          "technologies": 3
+        },
+        {
+          "label": "Real-Time & Voice",
+          "width": 697.171875,
+          "columns": 5,
+          "technologies": 5
+        },
+        {
+          "label": "Data & Infra",
+          "width": 697.171875,
+          "columns": 5,
+          "technologies": 6
+        },
+        {
+          "label": "AI / ML Systems",
+          "width": 697.171875,
+          "columns": 5,
+          "technologies": 8
+        },
+        {
+          "label": "Cloud & DevOps",
+          "width": 697.171875,
+          "columns": 5,
+          "technologies": 9
+        }
+      ],
+      "awards": 9,
+      "recognition": {
+        "centerOffset": 0,
+        "headingSize": 12,
+        "headingSingleLine": true,
+        "titleSize": 16,
+        "bodySize": 12,
+        "dateSize": 11,
+        "gap": 80,
+        "items": [
+          {
+            "id": "guinness",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 85.125,
+                "right": 134.125,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 426.09375,
+            "copyWidth": 363.09375,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 216.515625,
+            "copyLeft": 148.125
+          },
+          {
+            "id": "savings",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 591.21875,
+                "right": 640.21875,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 409.46875,
+            "copyWidth": 346.46875,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 654.21875
+          },
+          {
+            "id": "best-team",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 1080.6875,
+                "right": 1129.6875,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 202.765625,
+            "copyWidth": 139.765625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 1143.6875
+          },
+          {
+            "id": "think-customer",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 150.5625,
+                "left": 1363.453125,
+                "right": 1412.453125,
+                "width": 49,
+                "height": 22.359375,
+                "fit": "contain"
+              },
+              {
+                "top": 154.5625,
+                "bottom": 176.9375,
+                "left": 1363.453125,
+                "right": 1412.453125,
+                "width": 49,
+                "height": 22.375,
+                "fit": "contain"
+              }
+            ],
+            "width": 404.390625,
+            "copyWidth": 341.390625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 1426.453125
+          },
+          {
+            "id": "keep-it-up",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 1847.84375,
+                "right": 1896.84375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 399.625,
+            "copyWidth": 336.625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 1910.84375
+          },
+          {
+            "id": "spring-trainer",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 2327.46875,
+                "right": 2376.46875,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 380.75,
+            "copyWidth": 317.75,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 2390.46875
+          },
+          {
+            "id": "best-project",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 2788.21875,
+                "right": 2837.21875,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 283.53125,
+            "copyWidth": 220.53125,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 2851.21875
+          },
+          {
+            "id": "augment-ai",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 3151.75,
+                "right": 3200.75,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 328.625,
+            "copyWidth": 265.625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 3214.75
+          },
+          {
+            "id": "human-faces",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 3560.375,
+                "right": 3609.375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 348.59375,
+            "copyWidth": 285.59375,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 3623.375
+          }
+        ],
+        "controlClear": true,
+        "headingFits": true
+      },
+      "recommendations": 5,
+      "contacts": 5
+    },
+    {
+      "width": 1280,
+      "height": 820,
+      "theme": "dark",
+      "hero": {
+        "order": [
+          "hero",
+          "about",
+          "experience",
+          "work",
+          "impact",
+          "stack",
+          "writing",
+          "recommendations",
+          "contact"
+        ],
+        "nextTop": 820,
+        "viewport": 820,
+        "heroTop": 80,
+        "headingTop": 241.609375,
+        "overflow": 0,
+        "navOverflow": 0
+      },
+      "techCount": 48,
+      "skillGroups": [
+        {
+          "label": "Languages",
+          "width": 697.171875,
+          "columns": 5,
+          "technologies": 5
+        },
+        {
+          "label": "Backend & Systems",
+          "width": 697.171875,
+          "columns": 5,
+          "technologies": 12
+        },
+        {
+          "label": "Profiling & Perf",
+          "width": 697.171875,
+          "columns": 3,
+          "technologies": 3
+        },
+        {
+          "label": "Real-Time & Voice",
+          "width": 697.171875,
+          "columns": 5,
+          "technologies": 5
+        },
+        {
+          "label": "Data & Infra",
+          "width": 697.171875,
+          "columns": 5,
+          "technologies": 6
+        },
+        {
+          "label": "AI / ML Systems",
+          "width": 697.171875,
+          "columns": 5,
+          "technologies": 8
+        },
+        {
+          "label": "Cloud & DevOps",
+          "width": 697.171875,
+          "columns": 5,
+          "technologies": 9
+        }
+      ],
+      "awards": 9,
+      "recognition": {
+        "centerOffset": 0,
+        "headingSize": 12,
+        "headingSingleLine": true,
+        "titleSize": 16,
+        "bodySize": 12,
+        "dateSize": 11,
+        "gap": 80,
+        "items": [
+          {
+            "id": "guinness",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 85.125,
+                "right": 134.125,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 426.09375,
+            "copyWidth": 363.09375,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 216.515625,
+            "copyLeft": 148.125
+          },
+          {
+            "id": "savings",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 591.21875,
+                "right": 640.21875,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 409.46875,
+            "copyWidth": 346.46875,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 654.21875
+          },
+          {
+            "id": "best-team",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 1080.6875,
+                "right": 1129.6875,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 202.765625,
+            "copyWidth": 139.765625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 1143.6875
+          },
+          {
+            "id": "think-customer",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 150.5625,
+                "left": 1363.453125,
+                "right": 1412.453125,
+                "width": 49,
+                "height": 22.359375,
+                "fit": "contain"
+              },
+              {
+                "top": 154.5625,
+                "bottom": 176.9375,
+                "left": 1363.453125,
+                "right": 1412.453125,
+                "width": 49,
+                "height": 22.375,
+                "fit": "contain"
+              }
+            ],
+            "width": 404.390625,
+            "copyWidth": 341.390625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 1426.453125
+          },
+          {
+            "id": "keep-it-up",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 1847.84375,
+                "right": 1896.84375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 399.625,
+            "copyWidth": 336.625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 1910.84375
+          },
+          {
+            "id": "spring-trainer",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 2327.46875,
+                "right": 2376.46875,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 380.75,
+            "copyWidth": 317.75,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 2390.46875
+          },
+          {
+            "id": "best-project",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 2788.21875,
+                "right": 2837.21875,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 283.53125,
+            "copyWidth": 220.53125,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 2851.21875
+          },
+          {
+            "id": "augment-ai",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 3151.75,
+                "right": 3200.75,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 328.625,
+            "copyWidth": 265.625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 3214.75
+          },
+          {
+            "id": "human-faces",
+            "logos": [
+              {
+                "top": 128.203125,
+                "bottom": 176.9375,
+                "left": 3560.375,
+                "right": 3609.375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 348.59375,
+            "copyWidth": 285.59375,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 128.203125,
+            "dateTop": 161,
+            "dateBottom": 176.9375,
+            "descriptionTop": 181.734375,
+            "textBottom": 199.125,
+            "copyLeft": 3623.375
+          }
+        ],
+        "controlClear": true,
+        "headingFits": true
+      },
+      "recommendations": 5,
+      "contacts": 5
+    },
+    {
+      "width": 1100,
+      "height": 780,
+      "theme": "light",
+      "hero": {
+        "order": [
+          "hero",
+          "about",
+          "experience",
+          "work",
+          "impact",
+          "stack",
+          "writing",
+          "recommendations",
+          "contact"
+        ],
+        "nextTop": 780,
+        "viewport": 780,
+        "heroTop": 71,
+        "headingTop": 221.90625,
+        "overflow": 0,
+        "navOverflow": 0
+      },
+      "techCount": 48,
+      "skillGroups": [
+        {
+          "label": "Languages",
+          "width": 638,
+          "columns": 4,
+          "technologies": 5
+        },
+        {
+          "label": "Backend & Systems",
+          "width": 638,
+          "columns": 4,
+          "technologies": 12
+        },
+        {
+          "label": "Profiling & Perf",
+          "width": 638,
+          "columns": 3,
+          "technologies": 3
+        },
+        {
+          "label": "Real-Time & Voice",
+          "width": 638,
+          "columns": 4,
+          "technologies": 5
+        },
+        {
+          "label": "Data & Infra",
+          "width": 638,
+          "columns": 4,
+          "technologies": 6
+        },
+        {
+          "label": "AI / ML Systems",
+          "width": 638,
+          "columns": 4,
+          "technologies": 8
+        },
+        {
+          "label": "Cloud & DevOps",
+          "width": 638,
+          "columns": 4,
+          "technologies": 9
+        }
+      ],
+      "awards": 9,
+      "recognition": {
+        "centerOffset": 0,
+        "headingSize": 12,
+        "headingSingleLine": true,
+        "titleSize": 16,
+        "bodySize": 12,
+        "dateSize": 11,
+        "gap": 80,
+        "items": [
+          {
+            "id": "guinness",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 44,
+                "right": 93,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 426.09375,
+            "copyWidth": 363.09375,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 207.59375,
+            "copyLeft": 107
+          },
+          {
+            "id": "savings",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 550.09375,
+                "right": 599.09375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 409.46875,
+            "copyWidth": 346.46875,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 613.09375
+          },
+          {
+            "id": "best-team",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 1039.5625,
+                "right": 1088.5625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 202.765625,
+            "copyWidth": 139.765625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 1102.5625
+          },
+          {
+            "id": "think-customer",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 141.640625,
+                "left": 1322.328125,
+                "right": 1371.328125,
+                "width": 49,
+                "height": 22.359375,
+                "fit": "contain"
+              },
+              {
+                "top": 145.640625,
+                "bottom": 168.015625,
+                "left": 1322.328125,
+                "right": 1371.328125,
+                "width": 49,
+                "height": 22.375,
+                "fit": "contain"
+              }
+            ],
+            "width": 404.390625,
+            "copyWidth": 341.390625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 1385.328125
+          },
+          {
+            "id": "keep-it-up",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 1806.71875,
+                "right": 1855.71875,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 399.625,
+            "copyWidth": 336.625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 1869.71875
+          },
+          {
+            "id": "spring-trainer",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 2286.34375,
+                "right": 2335.34375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 380.75,
+            "copyWidth": 317.75,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 2349.34375
+          },
+          {
+            "id": "best-project",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 2747.09375,
+                "right": 2796.09375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 283.53125,
+            "copyWidth": 220.53125,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 2810.09375
+          },
+          {
+            "id": "augment-ai",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 3110.625,
+                "right": 3159.625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 328.625,
+            "copyWidth": 265.625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 3173.625
+          },
+          {
+            "id": "human-faces",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 3519.25,
+                "right": 3568.25,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 348.59375,
+            "copyWidth": 285.59375,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 3582.25
+          }
+        ],
+        "controlClear": true,
+        "headingFits": true
+      },
+      "recommendations": 5,
+      "contacts": 5
+    },
+    {
+      "width": 1100,
+      "height": 780,
+      "theme": "dark",
+      "hero": {
+        "order": [
+          "hero",
+          "about",
+          "experience",
+          "work",
+          "impact",
+          "stack",
+          "writing",
+          "recommendations",
+          "contact"
+        ],
+        "nextTop": 780,
+        "viewport": 780,
+        "heroTop": 71,
+        "headingTop": 221.90625,
+        "overflow": 0,
+        "navOverflow": 0
+      },
+      "techCount": 48,
+      "skillGroups": [
+        {
+          "label": "Languages",
+          "width": 638,
+          "columns": 4,
+          "technologies": 5
+        },
+        {
+          "label": "Backend & Systems",
+          "width": 638,
+          "columns": 4,
+          "technologies": 12
+        },
+        {
+          "label": "Profiling & Perf",
+          "width": 638,
+          "columns": 3,
+          "technologies": 3
+        },
+        {
+          "label": "Real-Time & Voice",
+          "width": 638,
+          "columns": 4,
+          "technologies": 5
+        },
+        {
+          "label": "Data & Infra",
+          "width": 638,
+          "columns": 4,
+          "technologies": 6
+        },
+        {
+          "label": "AI / ML Systems",
+          "width": 638,
+          "columns": 4,
+          "technologies": 8
+        },
+        {
+          "label": "Cloud & DevOps",
+          "width": 638,
+          "columns": 4,
+          "technologies": 9
+        }
+      ],
+      "awards": 9,
+      "recognition": {
+        "centerOffset": 0,
+        "headingSize": 12,
+        "headingSingleLine": true,
+        "titleSize": 16,
+        "bodySize": 12,
+        "dateSize": 11,
+        "gap": 80,
+        "items": [
+          {
+            "id": "guinness",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 44,
+                "right": 93,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 426.09375,
+            "copyWidth": 363.09375,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 207.59375,
+            "copyLeft": 107
+          },
+          {
+            "id": "savings",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 550.09375,
+                "right": 599.09375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 409.46875,
+            "copyWidth": 346.46875,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 613.09375
+          },
+          {
+            "id": "best-team",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 1039.5625,
+                "right": 1088.5625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 202.765625,
+            "copyWidth": 139.765625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 1102.5625
+          },
+          {
+            "id": "think-customer",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 141.640625,
+                "left": 1322.328125,
+                "right": 1371.328125,
+                "width": 49,
+                "height": 22.359375,
+                "fit": "contain"
+              },
+              {
+                "top": 145.640625,
+                "bottom": 168.015625,
+                "left": 1322.328125,
+                "right": 1371.328125,
+                "width": 49,
+                "height": 22.375,
+                "fit": "contain"
+              }
+            ],
+            "width": 404.390625,
+            "copyWidth": 341.390625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 1385.328125
+          },
+          {
+            "id": "keep-it-up",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 1806.71875,
+                "right": 1855.71875,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 399.625,
+            "copyWidth": 336.625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 1869.71875
+          },
+          {
+            "id": "spring-trainer",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 2286.34375,
+                "right": 2335.34375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 380.75,
+            "copyWidth": 317.75,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 2349.34375
+          },
+          {
+            "id": "best-project",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 2747.09375,
+                "right": 2796.09375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 283.53125,
+            "copyWidth": 220.53125,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 2810.09375
+          },
+          {
+            "id": "augment-ai",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 3110.625,
+                "right": 3159.625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 328.625,
+            "copyWidth": 265.625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 3173.625
+          },
+          {
+            "id": "human-faces",
+            "logos": [
+              {
+                "top": 119.28125,
+                "bottom": 168.015625,
+                "left": 3519.25,
+                "right": 3568.25,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 348.59375,
+            "copyWidth": 285.59375,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 119.28125,
+            "dateTop": 152.078125,
+            "dateBottom": 168.015625,
+            "descriptionTop": 172.8125,
+            "textBottom": 190.203125,
+            "copyLeft": 3582.25
+          }
+        ],
+        "controlClear": true,
+        "headingFits": true
+      },
+      "recommendations": 5,
+      "contacts": 5
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "hero": {
+        "order": [
+          "hero",
+          "about",
+          "experience",
+          "work",
+          "impact",
+          "stack",
+          "writing",
+          "recommendations",
+          "contact"
+        ],
+        "nextTop": 844,
+        "viewport": 844,
+        "heroTop": 64,
+        "headingTop": 130.15625,
+        "overflow": 0,
+        "navOverflow": 0
+      },
+      "techCount": 48,
+      "skillGroups": [
+        {
+          "label": "Languages",
+          "width": 346.3125,
+          "columns": 3,
+          "technologies": 5
+        },
+        {
+          "label": "Backend & Systems",
+          "width": 346.3125,
+          "columns": 3,
+          "technologies": 12
+        },
+        {
+          "label": "Profiling & Perf",
+          "width": 346.3125,
+          "columns": 3,
+          "technologies": 3
+        },
+        {
+          "label": "Real-Time & Voice",
+          "width": 346.3125,
+          "columns": 3,
+          "technologies": 5
+        },
+        {
+          "label": "Data & Infra",
+          "width": 346.3125,
+          "columns": 3,
+          "technologies": 6
+        },
+        {
+          "label": "AI / ML Systems",
+          "width": 346.3125,
+          "columns": 3,
+          "technologies": 8
+        },
+        {
+          "label": "Cloud & DevOps",
+          "width": 346.3125,
+          "columns": 3,
+          "technologies": 9
+        }
+      ],
+      "awards": 9,
+      "recognition": {
+        "centerOffset": 0,
+        "headingSize": 12,
+        "headingSingleLine": true,
+        "titleSize": 16,
+        "bodySize": 12,
+        "dateSize": 11,
+        "gap": 80,
+        "items": [
+          {
+            "id": "guinness",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 21.84375,
+                "right": 70.84375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 343.796875,
+            "copyWidth": 280.796875,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 217.515625,
+            "copyLeft": 84.84375
+          },
+          {
+            "id": "savings",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 445.640625,
+                "right": 494.640625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 409.46875,
+            "copyWidth": 346.46875,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 182.734375,
+            "copyLeft": 508.640625
+          },
+          {
+            "id": "best-team",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 935.109375,
+                "right": 984.109375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 202.765625,
+            "copyWidth": 139.765625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 182.734375,
+            "copyLeft": 998.109375
+          },
+          {
+            "id": "think-customer",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 134.171875,
+                "left": 1217.875,
+                "right": 1266.875,
+                "width": 49,
+                "height": 22.359375,
+                "fit": "contain"
+              },
+              {
+                "top": 138.171875,
+                "bottom": 160.546875,
+                "left": 1217.875,
+                "right": 1266.875,
+                "width": 49,
+                "height": 22.375,
+                "fit": "contain"
+              }
+            ],
+            "width": 358.765625,
+            "copyWidth": 295.765625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 200.125,
+            "copyLeft": 1280.875
+          },
+          {
+            "id": "keep-it-up",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 1656.640625,
+                "right": 1705.640625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 343.796875,
+            "copyWidth": 280.796875,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 200.125,
+            "copyLeft": 1719.640625
+          },
+          {
+            "id": "spring-trainer",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 2080.4375,
+                "right": 2129.4375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 343.796875,
+            "copyWidth": 280.796875,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 200.125,
+            "copyLeft": 2143.4375
+          },
+          {
+            "id": "best-project",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 2504.234375,
+                "right": 2553.234375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 283.53125,
+            "copyWidth": 220.53125,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 182.734375,
+            "copyLeft": 2567.234375
+          },
+          {
+            "id": "augment-ai",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 2867.765625,
+                "right": 2916.765625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 328.625,
+            "copyWidth": 265.625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 182.734375,
+            "copyLeft": 2930.765625
+          },
+          {
+            "id": "human-faces",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 3276.390625,
+                "right": 3325.390625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 348.59375,
+            "copyWidth": 285.59375,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 182.734375,
+            "copyLeft": 3339.390625
+          }
+        ],
+        "controlClear": true,
+        "headingFits": true
+      },
+      "recommendations": 5,
+      "contacts": 5
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "hero": {
+        "order": [
+          "hero",
+          "about",
+          "experience",
+          "work",
+          "impact",
+          "stack",
+          "writing",
+          "recommendations",
+          "contact"
+        ],
+        "nextTop": 844,
+        "viewport": 844,
+        "heroTop": 64,
+        "headingTop": 130.15625,
+        "overflow": 0,
+        "navOverflow": 0
+      },
+      "techCount": 48,
+      "skillGroups": [
+        {
+          "label": "Languages",
+          "width": 346.3125,
+          "columns": 3,
+          "technologies": 5
+        },
+        {
+          "label": "Backend & Systems",
+          "width": 346.3125,
+          "columns": 3,
+          "technologies": 12
+        },
+        {
+          "label": "Profiling & Perf",
+          "width": 346.3125,
+          "columns": 3,
+          "technologies": 3
+        },
+        {
+          "label": "Real-Time & Voice",
+          "width": 346.3125,
+          "columns": 3,
+          "technologies": 5
+        },
+        {
+          "label": "Data & Infra",
+          "width": 346.3125,
+          "columns": 3,
+          "technologies": 6
+        },
+        {
+          "label": "AI / ML Systems",
+          "width": 346.3125,
+          "columns": 3,
+          "technologies": 8
+        },
+        {
+          "label": "Cloud & DevOps",
+          "width": 346.3125,
+          "columns": 3,
+          "technologies": 9
+        }
+      ],
+      "awards": 9,
+      "recognition": {
+        "centerOffset": 0,
+        "headingSize": 12,
+        "headingSingleLine": true,
+        "titleSize": 16,
+        "bodySize": 12,
+        "dateSize": 11,
+        "gap": 80,
+        "items": [
+          {
+            "id": "guinness",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 21.84375,
+                "right": 70.84375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 343.796875,
+            "copyWidth": 280.796875,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 217.515625,
+            "copyLeft": 84.84375
+          },
+          {
+            "id": "savings",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 445.640625,
+                "right": 494.640625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 409.46875,
+            "copyWidth": 346.46875,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 182.734375,
+            "copyLeft": 508.640625
+          },
+          {
+            "id": "best-team",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 935.109375,
+                "right": 984.109375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 202.765625,
+            "copyWidth": 139.765625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 182.734375,
+            "copyLeft": 998.109375
+          },
+          {
+            "id": "think-customer",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 134.171875,
+                "left": 1217.875,
+                "right": 1266.875,
+                "width": 49,
+                "height": 22.359375,
+                "fit": "contain"
+              },
+              {
+                "top": 138.171875,
+                "bottom": 160.546875,
+                "left": 1217.875,
+                "right": 1266.875,
+                "width": 49,
+                "height": 22.375,
+                "fit": "contain"
+              }
+            ],
+            "width": 358.765625,
+            "copyWidth": 295.765625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 200.125,
+            "copyLeft": 1280.875
+          },
+          {
+            "id": "keep-it-up",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 1656.640625,
+                "right": 1705.640625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 343.796875,
+            "copyWidth": 280.796875,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 200.125,
+            "copyLeft": 1719.640625
+          },
+          {
+            "id": "spring-trainer",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 2080.4375,
+                "right": 2129.4375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 343.796875,
+            "copyWidth": 280.796875,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 200.125,
+            "copyLeft": 2143.4375
+          },
+          {
+            "id": "best-project",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 2504.234375,
+                "right": 2553.234375,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 283.53125,
+            "copyWidth": 220.53125,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 182.734375,
+            "copyLeft": 2567.234375
+          },
+          {
+            "id": "augment-ai",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 2867.765625,
+                "right": 2916.765625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 328.625,
+            "copyWidth": 265.625,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 182.734375,
+            "copyLeft": 2930.765625
+          },
+          {
+            "id": "human-faces",
+            "logos": [
+              {
+                "top": 111.8125,
+                "bottom": 160.546875,
+                "left": 3276.390625,
+                "right": 3325.390625,
+                "width": 49,
+                "height": 48.734375,
+                "fit": "contain"
+              }
+            ],
+            "width": 348.59375,
+            "copyWidth": 285.59375,
+            "titleOffset": 63,
+            "dateOffset": 63,
+            "descriptionOffset": 63,
+            "singleLine": true,
+            "titleTop": 111.8125,
+            "dateTop": 144.609375,
+            "dateBottom": 160.546875,
+            "descriptionTop": 165.34375,
+            "textBottom": 182.734375,
+            "copyLeft": 3339.390625
+          }
+        ],
+        "controlClear": true,
+        "headingFits": true
+      },
+      "recommendations": 5,
+      "contacts": 5
+    }
+  ],
+  "errors": []
+}

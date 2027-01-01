@@ -34,7 +34,12 @@ export function verifyContent(root = 'dist') {
       assert.ok(!/\b(noindex|none|nosnippet)\b/i.test(attr(n,'content')??''),`${p}: restrictive indexing or snippet directive`);
     }
     const main = one(n=>n.tagName==='main'||attr(n,'role')==='main','main landmark');
-    one(n=>n.tagName==='astro-island'&&attr(n,'component-url')?.includes('/SiteAnalytics.'),'analytics island');
+    for(const [name,endpoint] of [['vercel-analytics','/insights/script.js'],['vercel-speed-insights','/speed-insights/script.js']]){
+      const integration=one(n=>n.tagName===name,name);
+      assert.equal((attr(integration,'data-pathname')||'').replace(/\/$/,'')||'/',p,p+': telemetry route');
+      one(n=>n.tagName==='script'&&n.childNodes?.some(c=>c.value?.includes(name)&&c.value?.includes(endpoint)),name+' native integration script');
+    }
+    assert.ok(!nodes.some(n=>n.tagName==='astro-island'),p+': static routes must not hydrate a framework island');
     const title = normalized(one(n=>n.tagName==='title','title'));
     const description = attr(one(n=>n.tagName==='meta'&&attr(n,'name')==='description','description'),'content');
     assert.ok(title && !titles.has(title),`${p}: unique nonempty title`); titles.add(title);

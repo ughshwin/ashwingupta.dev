@@ -1,0 +1,103 @@
+{
+  "src/layouts/ReviewLayout.astro": {
+    "previous": "1306a24502462acdb47e3a032bcb91e1b7d1aeefe09569c2839c68b546b8950b",
+    "approved": "eabda1b9d0949d1602101602b8a8c14367bfe2c2be4523835949e8fc4f2cb19b",
+    "reason": "Native Vercel telemetry without React hydration (legacy layout)."
+  },
+  "src/styles/instruments.css": {
+    "previous": "b403f6ed7648aed827824daaac74e6f03eb92d76962b4fc45118d5943a1f0a3a",
+    "approved": "b646a42b4cfc54057507dec88ac2408c4af79d5f83049c00d87f8e5d645ef09a",
+    "reason": "Reserve enhanced workbench geometry and theme toggle space before JS. Share responsive project measure with individual article pages; preserve article directory.",
+    "priorApproved": "21f79f4d1466666c9d22e168b27209e52ec6e0fc0679a4202bd919fd605fbe0a"
+  },
+  "src/layouts/InstrumentsLayout.astro": {
+    "previous": "01f88c6074de1cd9647ffc10ccccbef40aa95141cc511eeeb2d05edc135ae8b7",
+    "approved": "ef21ffec70feb61f9904a40c290498c6cfe3f7aa92f9cb4687321b16bd06f609",
+    "reason": "Native Vercel telemetry without React hydration."
+  },
+  "src/lib/instruments/corridor/site.js": {
+    "previous": "38681bf815408c62b104e9555e4e8b90b5b63cfdb5497d4bb9a83061cc856b2a",
+    "approved": "73e72b4b86101f6159c0e36874d781ceb0a1da53a0f6e630ec07e0e733e98f30",
+    "reason": "Worker-backed adaptive compositor, bounded frame scheduling, sustained reduced-motion scroll detection, preference reconciliation and lifecycle. Restore display-driven uncapped background cadence and bounded native/one-frame software pipeline; ignore isolated startup stalls. Independent low-resolution defocus display plane, no full-resolution readback. Isolated, on-demand blur worker with independent backpressure and latest-scene scheduling.",
+    "priorApproved": "6ed8db06a5057dd42b9098bfda6c5e77f8f665a07ba915b256bfa69589c42bef"
+  },
+  "src/lib/instruments/corridor/reading-blur.js": {
+    "previous": "71ffb69f38daf7e324996eaa3fbff7305f6ffa240d46cd9d3e3da7e9342b47c9",
+    "approved": "e153741ab00e7358b72618b60f27be2e0977b9f8ef58b13d37f57e358a4d1ed8",
+    "reason": "Share same blur zone parameters between native and raster compositors."
+  },
+  "src/components/instruments/Workbench.astro": {
+    "previous": "117ef99531834dfeeff4b382dff0dd9cc411a28eb3005ae9ac198c3950d8ba2d",
+    "approved": "9cdf77a16f476d8109d07b941eb5bf39609c386f9129465df3a8ba0d47094d3f",
+    "reason": "Defer backing-store allocation; preserve CSS display dimensions."
+  },
+  "src/lib/instruments/site.js": {
+    "previous": "7a0279d71ea16a76f3c175f502331ac5750e9a855e62e8276f732e2d40404e61",
+    "approved": "2fd06364f8e48ad0770dfceaf3b6982406d3499c37dc4311b5da0e719f06906f",
+    "reason": "Parked metrics gating, route-scoped listeners and changed-only catalog updates."
+  },
+  "src/lib/instruments/workbench.js": {
+    "previous": "2e6fb7d95c9b22174898198f0513c8c62f7edd1c6fa748bd73ae66f81424576c",
+    "approved": "c2f6db5689155e4c7a6ed7e29de433f889ef377009c02f1a351c7d450bce5e0d",
+    "reason": "Visibility-aware rendering, state deduplication and cleanup. Pass the canonical entry to the existing renderer so the new measured comparison does not duplicate metrics.",
+    "priorApprovals": [
+      "cc11b98d04694047cd8eeb71e7d0ed98b06037299ddca0d1dfa51321f8edd2bb"
+    ],
+    "priorApproved": "cc11b98d04694047cd8eeb71e7d0ed98b06037299ddca0d1dfa51321f8edd2bb"
+  },
+  "src/lib/instruments/workbench-render.js": {
+    "previous": "7746bff32e41f573814d365b478770e0d938ac251e986778607ecd110b603546",
+    "approved": "3711cdc0c73c8d88bc9329cf46beb04fe2922dfe377fcab5763d579519eca502",
+    "reason": "Reuse canvas backing store instead of resetting every draw. Render the measured process execution comparisons using the existing demand-driven canvas, no new assets or animation.",
+    "priorApprovals": [
+      "f1520756764c3a762cc989f8a2345bd685c9ff9075f346a543a3f9c48edcd720",
+      "138f18c546d6477676daf49000f8e93d6a3268bd79bcad2126de3ebc47454422"
+    ],
+    "priorApproved": "138f18c546d6477676daf49000f8e93d6a3268bd79bcad2126de3ebc47454422"
+  },
+  "src/components/static/ThemeHead.astro": {
+    "previous": "78991f517547eb484e64f84958e0835e6835463876ec10b91456efe68163d131",
+    "approved": "e43647e3dcea589734729c9e6bb65b341df739b417d7cf0e856b6d63ee7a7148",
+    "reason": "Reserve layout geometry in pre-paint enhancement flag."
+  },
+  "src/lib/instruments/viewer.js": {
+    "previous": "c9a4a6e4622f5525170aaf3687780f23a8b75fe03066c3695bd7e5f37bf5d6be",
+    "approved": "37955137837bdb036ed9bbe7c9f67b712d4c2fd760e1c57d1897227b2f5ad40a",
+    "reason": "Deferred backing-store rendering and batched pin layout. Render the server-declared initial mode directly instead of animating a collapsed group from the exploded state. Preserve the outgoing rendered selection during handoff, return to neutral before extending the latest selected layer, and reverse from current displacement.",
+    "priorApproved": "193fa9c07f83a3158ccb69bb489e9b7a48b54883f7031079d7d0b6374c57eaeb",
+    "priorApprovals": [
+      "ad71576719a301f114cae9bc0ff8a87febe718b3c138a439f91fc3e77614ec9f",
+      "193fa9c07f83a3158ccb69bb489e9b7a48b54883f7031079d7d0b6374c57eaeb"
+    ]
+  },
+  "src/lib/instruments/awards.js": {
+    "previous": "c55fa6e1d130b1f962d31ed14615ba686b910688a6e0fb08c6287a5663d2bdd0",
+    "approved": "6ffe6560fa709e2d3eb32a5a64c228ae199feeae9ce7fd7cda3dc60a546f3608",
+    "reason": "Cache marquee viewport measurement; preserve animation and focus behavior."
+  },
+  "src/components/static/PortfolioHome.astro": {
+    "previous": "cc6bbe68103ca6ecaa1801fc30505b1c04c3f08890b91852ddf28582d3a08523",
+    "approved": "1d1c360ea99bab0bf7b3ad24550d43fa0cc7e266c24436a672939d58f01658e3",
+    "reason": "Maintain original award logos and decoding; no layout changes."
+  },
+  "src/lib/instruments/section-pins.js": {
+    "previous": "1b112feeff5d0838e073460a2df336ce9836de2c92908021cdd25189f88609ed",
+    "approved": "ef6dc9cc4c650c23a90c0aeb3d2f239b34e309d859d8ed68ee50fe37059fd306",
+    "reason": "Only mutate changed section pin."
+  },
+  "src/styles/corridor.css": {
+    "previous": "31c255361cd31f9adce41f1c9ad8ffb566788f463ab6514fbf5d03e3486b0f2e",
+    "approved": "3afbe95b62a5909931c27d954c4771142eede5ff1db11faecafb464570e707f1",
+    "reason": "Media preference directly hides decorative motion control and prevents unused footer wrapping. Independent low-resolution defocus display plane, no full-resolution readback.",
+    "priorApproved": "271ef4eaa46060bf79a3cd937aaf095ba9a49384e59b928a9b6f8c82c1ea2512"
+  },
+  "src/lib/instruments/workbench-data.js": {
+    "previous": "09c34c40835cfffb0c5335fd8a2d3065584baf9c684baf44503f08439e707240",
+    "reason": "Add the validated process execution study with three documented evidence states.",
+    "approved": "4f13e9e7aa74e0deb72dbbe515dfbe6ccd58985e3f3153eb64f5089a24b9a180",
+    "priorApprovals": [
+      "8bbf47a03160e3382a9f0c76fd60c7f1084d89b77fd1a62e6e592dcd581d2abb"
+    ],
+    "priorApproved": "8bbf47a03160e3382a9f0c76fd60c7f1084d89b77fd1a62e6e592dcd581d2abb"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "desktop": 22,
+  "mobile": 11,
+  "baseline": 2,
+  "caseStudy": true,
+  "pause": true,
+  "reducedMotion": true,
+  "pointer": true,
+  "keyboard": true,
+  "unchangedLayout": true,
+  "unchangedContent": true,
+  "errors": [],
+  "portable": {
+    "allStudies": 11,
+    "models": true,
+    "search": true,
+    "caseLinks": "local server",
+    "networkRequests": 0,
+    "pageErrors": 0
+  }
+}

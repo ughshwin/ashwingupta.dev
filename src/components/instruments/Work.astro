@@ -1,0 +1,54 @@
+---
+import { work, studyIndex } from '../../content/portfolio/instruments';
+import { inlineCopy } from '../../lib/static-assets';
+import Workbench from './Workbench.astro';
+import Publication from './Publication.astro';
+const first = work[0];
+---
+<section class="collection shell" id="work" aria-labelledby="work-title">
+  <span class="anchor" id="featured"></span><span class="anchor" id="projects"></span><span class="anchor" id="research"></span>
+  <div class="collection-top">
+    <h2 id="work-title">Projects</h2>
+    <label>
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <input type="search" placeholder="Find a project" aria-label="Find a project" />
+    </label>
+  </div>
+  <div class="categories">
+    <div>{['All','Production','Tools','Research'].map(label => <button data-category={label} aria-pressed={String(label === 'All')}>{label}</button>)}</div>
+    <small id="count" role="status">{work.length} projects</small>
+  </div>
+  <div class="collection-grid">
+    <div class="catalog" data-index={JSON.stringify(studyIndex)}>
+      {work.map(p => (
+        <div class="entry" data-project-id={p.id} data-kind={p.category} data-description={p.description} data-parts={JSON.stringify(p.parts)}>
+          <a class="project" id={'project-'+p.id} href={p.href}>
+            <span class="stamp" aria-hidden="true"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d={p.symbol}/></svg></span>
+            <span><strong>{p.title}</strong><small>{p.by}</small></span>
+            <span class="outcome">{p.outcome}</span>
+          </a>
+          <button class="inspect-project" type="button" data-inspect-project={p.id} aria-expanded="false" aria-controls="inspect">Inspect project</button>
+          <details name="work-overviews">
+            <summary aria-label={'Overview of '+p.title} title="Project overview"><span class="plus" aria-hidden="true"></span></summary>
+            <div class="inside">
+              <small>{p.name !== p.title && p.name !== p.overview.title && p.name+" / "}{p.overview.status}</small><h3>{p.overview.title}</h3>
+              {p.overview.subtitle && <p>{p.overview.subtitle}</p>}
+              {p.overview.bullets.map((line,i) => <div><h4>{p.overview.labels[i]}</h4><p set:html={inlineCopy(line)} /></div>)}
+              <a href={p.href}>{p.href.startsWith('/')?'Read study':'Read paper'}</a>
+              {p.href.startsWith('/') && <div class="topic-links">
+                {p.parts.map(part => <a href={p.href+'#'+part.section} data-section={part.section}>{part.topic}</a>)}
+              </div>}
+            </div>
+          </details>
+        </div>
+      ))}
+      <div id="empty" hidden><p>No projects matched this search.</p><button>Show all projects</button></div>
+    </div>
+    <aside class="preview">
+      <Workbench id="inspect" item={first} items={work} />
+      <div class="pick" id="project-preview"><div><h3>{first.title}</h3><p role="status">{first.description}</p></div><a class="primary" id="open-case" href={first.href}>Read study</a></div>
+    </aside>
+  </div>
+</section>
+
+<Publication/>

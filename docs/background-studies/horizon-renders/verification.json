@@ -1,0 +1,43 @@
+{
+  "results": [
+    {
+      "theme": "dark",
+      "contrast": {
+        "#hero h1": 15.99,
+        "#hero .role": 12.73,
+        "#hero .dek": 6.59
+      },
+      "timing": {
+        "paintCount": 70,
+        "medianIntervalMs": 15.2,
+        "scrollY": 240
+      },
+      "layout": true,
+      "reducedMotion": true,
+      "pause": true,
+      "mobile": true
+    },
+    {
+      "theme": "light",
+      "contrast": {
+        "#hero h1": 15.56,
+        "#hero .role": 14.58,
+        "#hero .dek": 6.14
+      },
+      "timing": {
+        "paintCount": 74,
+        "medianIntervalMs": 15.5,
+        "scrollY": 240
+      },
+      "layout": true,
+      "reducedMotion": true,
+      "pause": true,
+      "mobile": true
+    }
+  ],
+  "wide": true,
+  "case": true,
+  "offline": true,
+  "network": [],
+  "errors": []
+}

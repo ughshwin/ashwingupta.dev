@@ -1,5 +1,7 @@
 # Technical Review edition
 
+Historical implementation and verification record for the parallel Review edition. Recorded styling and route choices describe that version, not ongoing visual requirements. See the [current design reference](design-reference.md).
+
 The complete parallel edition is built at `/review`. All 15 authored documents,
 eight homepage section destinations, and nine redirect destinations are mirrored.
 The original website stays at its existing paths. The frozen visual reference

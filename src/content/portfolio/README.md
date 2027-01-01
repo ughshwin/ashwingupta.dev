@@ -37,7 +37,7 @@ The `.ts` and `.mjs` files derive views and resolve references. They contain no 
 
 ## Shared facts and references
 
-Featured, research, and published impact entries use `projectId`, matching a key in `projects.json`. Set `displayName` there to change the common project label in those sections. `title` is the fuller card title. Separate descriptive headlines in case studies are deliberately independent editorial copy.
+Featured, research, and published impact entries use `projectId`, matching a key in `projects.json`. The complete Projects catalogue and Impact ledger share `projectLabel`: the canonical `shortName` if supplied, otherwise `displayName`. The instruments catalogue owns evidence and visuals, not names. `title` is the fuller card title. Separate descriptive headlines in case studies retain the project identity.
 
 Document and interface text can reference shared facts:
 
@@ -68,7 +68,7 @@ Each `documents` file corresponds to a page or shared layout. `metadata` holds S
 
 Text around inline emphasis or code is split into fragments so that existing semantic markup and scoped styles remain intact. Change the fragment value to edit wording; preserve meaningful spaces between fragments. Adding a new paragraph, link, section or document still requires its rendering markup. The migration separates content from design; it does not introduce a visual page builder or CMS.
 
-Live Kaggle values are fetched by the existing runtime. Only identity and recorded fallback counts are authored here. Network failure continues to show recorded/stale data rather than inventing new counts.
+The Kaggle runtime only fetches live values when `kaggle.json` explicitly enables `liveEnabled`. It is parked for this release; recorded counts remain visible and accurately labeled. To re-enable it, verify the upstream API and update the hosting CSP allowlist, then run the home browser regression. The profile link is independent.
 
 ## Validation and generated files
 

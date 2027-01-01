@@ -1,0 +1,19 @@
+---
+import Brand from './Brand.astro';
+import ThemeToggle from '../static/ThemeToggle.astro';
+import { homeContents, primaryHomeContents } from '../../content/portfolio/home';
+const root = Astro.url.pathname === '/' ? '' : '/';
+---
+<header class="masthead">
+  <div class="shell">
+    <Brand/>
+    <div class="nav-actions">
+      <nav class="primary-nav" aria-label="Main">{primaryHomeContents.map(({id,title})=><a href={root+'#'+id}>{title}</a>)}</nav>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav class="menu-links" aria-label="All sections">{homeContents.map(({id,title})=><a href={root+'#'+id}>{title}</a>)}</nav>
+      </details>
+    </div>
+    <ThemeToggle/>
+  </div>
+</header>

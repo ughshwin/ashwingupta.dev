@@ -1,14 +1,16 @@
 {
   "impact": "Impact",
-  "results_by_area": "Results by area",
+  "results_by_area": "Impact by area",
   "result_areas": "Result areas",
   "result_area": "Result area",
   "freshness": {
     "live": "Live",
     "recorded": "Recorded",
+    "stale": "Last fetched",
     "checked_at": "Checked on Kaggle at {checkedAt}.",
     "live_detail": "Refreshes every minute while this page is visible.",
     "stale_detail": "Showing the last successful count; refresh is temporarily unavailable.",
-    "recorded_detail": "Recorded dataset count. The latest count will appear when Kaggle responds."
+    "recorded_detail": "Recorded dataset count. The latest count will appear when Kaggle responds.",
+    "parked_detail": "Recorded dataset count. Live refresh is currently paused."
   }
 }

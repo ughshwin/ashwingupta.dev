@@ -2,186 +2,71 @@
 import { resolveCopy } from '../../content/portfolio/copy';
 import source from '../../content/portfolio/copy/Impact.json';
 import { CATEGORY_ORDER, getKaggleFreshness, impactCategories, impacts } from '../../content/portfolio/impact';
+import ImpactInstrument from './ImpactInstrument.astro';
 
 const copy = resolveCopy(source);
-const groups = CATEGORY_ORDER.map(category => {
-  const items = impacts.filter(metric => metric.category === category);
-  return {
-    category,
-    label: impactCategories[category].label,
-    items,
-  };
-}).filter(group => group.items.length);
-const initial = groups[0]?.category;
+const groups = CATEGORY_ORDER.map(category => ({
+  category, label: impactCategories[category].label,
+  items: impacts.filter(metric => metric.category === category),
+})).filter(group => group.items.length);
 const freshness = getKaggleFreshness({ stats: null, status: 'recorded' });
 ---
-
-<section id="impact" aria-labelledby="impact-heading">
-  <span class="rv-label">{copy.impact}</span>
-  <h2 id="impact-heading">{copy.results_by_area}</h2>
-
-  <div class="ledger-reader">
-    <div class="ledger-reader-buttons" role="group" aria-label={copy.result_areas}>
-      {groups.map(({ category, label }) => (
-        <button class="ledger-area-button" type="button" data-impact-area={category}
-          aria-controls={`impact-results-${category}`} aria-pressed={category === initial ? 'true' : 'false'}>
-          {label}
-        </button>
-      ))}
+<section id="impact" class="chapter" aria-labelledby="impact-heading">
+  <div class="shell">
+    <div class="section-head">
+      <h2 id="impact-heading">{copy.results_by_area}</h2>
+      <div class="impact-instrument impact-instrument-desktop">
+        <ImpactInstrument area="overview" />
+        {groups.map(({category}) => <ImpactInstrument area={category} />)}
+      </div>
     </div>
-    <label class="ledger-reader-select">
-      <span class="rv-label">{copy.result_area}</span>
-      <select>
-        {groups.map(({ category, label }) => (
-          <option value={category} selected={category === initial}>{label}</option>
-        ))}
-      </select>
-    </label>
-    <div class="ledger-reader-results">
-      {groups.map(({ category, label, items }) => (
-        <section id={`impact-results-${category}`} data-impact-results={category}
-          aria-labelledby={`impact-title-${category}`} hidden={category !== initial}>
-          <h3 class="ledger-results-heading" id={`impact-title-${category}`}>{label}</h3>
-          <ul class="ledger-records">
-            {items.map(metric => (
-              <li class="rv-card ledger-record" data-kaggle-stat={metric.liveStat}>
-                <p>
-                  <strong data-kaggle-value={metric.liveStat ? '' : undefined}>{metric.result ?? metric.value}</strong>{' '}{metric.label}
-                </p>
-                <span class="rv-label ledger-source">
-                  {metric.item}
-                  {metric.liveStat && <> · <span data-kaggle-freshness title={freshness.detail}>{freshness.label}</span></>}
-                </span>
-              </li>
+    <div class="copy">
+      {groups.map(({category,label,items},i) => (
+        <details name="impact" open={i===0} id={'impact-results-'+category} data-impact-results={category}>
+          <summary>{label}<span class="plus" aria-hidden="true"></span></summary>
+          <div class="inside">
+            <div class="impact-instrument impact-instrument-inline">
+              <ImpactInstrument area={category} />
+            </div>
+            {items.map(metric=>(
+              <div class="stat ledger-record" data-kaggle-stat={metric.liveStat}>
+                <strong data-kaggle-value={metric.liveStat ? '' : undefined}>{metric.result ?? metric.value}</strong>
+                <div>{metric.label}
+                  <small><span class="ledger-source">{metric.item}</span>
+                    {metric.liveStat && <> / <span data-kaggle-freshness data-status="recorded" title={freshness.detail}>{freshness.label}</span></>}
+                  </small>
+                </div>
+              </div>
             ))}
-          </ul>
-        </section>
+          </div>
+        </details>
       ))}
     </div>
-    <span class="ledger-status" role="status"></span>
   </div>
 </section>
 
-<script>
-  const impact = document.getElementById('impact');
-  if (impact) {
-    const buttons = impact.querySelectorAll<HTMLButtonElement>('[data-impact-area]');
-    const panels = impact.querySelectorAll<HTMLElement>('[data-impact-results]');
-    const picker = impact.querySelector('select')!;
-    const status = impact.querySelector('[role="status"]')!;
-
-    function showArea(area: string) {
-      picker.value = area;
-      for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.impactArea === area));
-      for (const panel of panels) panel.hidden = panel.dataset.impactResults !== area;
-      status.textContent = picker.selectedOptions[0].textContent;
-    }
-
-    for (const button of buttons) button.addEventListener('click', () => showArea(button.dataset.impactArea!));
-    picker.addEventListener('change', () => showArea(picker.value));
-  }
-</script>
-
-<style>
-  #impact { container-type: inline-size; }
-  #impact > .rv-label {
-    text-align: start !important;
-  }
-  #impact .ledger-reader-select > .rv-label {
-    display: block;
-    margin-inline: 0;
-  }
-  #impact .ledger-reader-select > .rv-label,
-  #impact .ledger-record :is(p, .ledger-source) {
-    text-align: center !important;
-  }
-  .ledger-reader-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px 20px;
-    margin-bottom: 28px;
-  }
-  .ledger-area-button {
-    min-block-size: 44px;
-    padding: 8px 0;
-    border: 0;
-    border-block-end: 1px solid transparent;
-    background: none;
-    color: var(--rv-muted);
-    font: inherit;
-    font-size: 14px;
-    line-height: 1.2;
-    text-align: start;
-    cursor: pointer;
-  }
-  .ledger-area-button:hover,
-  .ledger-area-button[aria-pressed='true'] {
-    border-block-end-color: var(--rv-accent);
-    color: var(--rv-accent);
-  }
-  .ledger-area-button[aria-pressed='true'],
-  .ledger-reader-select select {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 1.25rem;
-    font-weight: 400;
-  }
-  .ledger-results-heading { display: none; }
-  #impact .ledger-records {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-  #impact .ledger-record {
-    position: relative;
-    margin: 0;
-    padding-block: 14px;
-    border-block-start: 0;
-    overflow-wrap: anywhere;
-  }
-  #impact .ledger-record + .ledger-record::before {
-    content: '';
-    position: absolute;
-    inset-block-start: 0;
-    inset-inline: 0;
-    inline-size: min(44%, 18rem);
-    margin-inline: auto;
-    border-block-start: 1px solid var(--rv-rule);
-  }
-  #impact .ledger-record p {
-    margin: 0 auto;
-    line-height: 1.55;
-  }
-  #impact .ledger-source {
-    display: block;
-    margin: 3px 0 0;
-  }
-  .ledger-reader-select { display: none; }
-  .ledger-reader-select select {
-    width: 100%;
-    min-block-size: 44px;
-    padding: 6px 8px;
-    border: 1px solid var(--rv-rule);
-    border-radius: 0;
-    background: var(--rv-paper);
-    color: var(--rv-ink);
-  }
-  .ledger-status {
-    position: absolute;
-    inline-size: 1px;
-    block-size: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
-  @container (max-width: 520px) {
-    .ledger-reader-buttons { display: none; }
-    .ledger-reader-select { display: block; margin-bottom: 28px; }
-  }
-  @media print, (scripting: none) {
-    .ledger-reader-buttons, .ledger-reader-select { display: none; }
-    .ledger-results-heading,
-    .ledger-reader-results > section[hidden] { display: block; }
-    .ledger-reader-results > section + section { margin-top: 20px; }
-  }
+<style is:global>
+/* One qualitative measurement bench follows the native ledger disclosure.
+   Inline on small screens so opening a lower area never hides its instrument. */
+#impact .impact-instrument{min-width:0}
+#impact .impact-instrument-desktop{margin-top:14px}
+#impact .impact-instrument-desktop .impact-instrument-view{display:none}
+#impact .impact-instrument-desktop [data-impact-visual="overview"]{display:block}
+#impact:has(details[data-impact-results][open]) .impact-instrument-desktop [data-impact-visual="overview"]{display:none}
+#impact:has(details[data-impact-results="scale"][open]) .impact-instrument-desktop [data-impact-visual="scale"],
+#impact:has(details[data-impact-results="cost"][open]) .impact-instrument-desktop [data-impact-visual="cost"],
+#impact:has(details[data-impact-results="accuracy"][open]) .impact-instrument-desktop [data-impact-visual="accuracy"],
+#impact:has(details[data-impact-results="reliability"][open]) .impact-instrument-desktop [data-impact-visual="reliability"],
+#impact:has(details[data-impact-results="reach"][open]) .impact-instrument-desktop [data-impact-visual="reach"],
+#impact:has(details[data-impact-results="systems"][open]) .impact-instrument-desktop [data-impact-visual="systems"],
+#impact:has(details[data-impact-results="research"][open]) .impact-instrument-desktop [data-impact-visual="research"]{display:block}
+#impact .impact-instrument-view img{display:block;width:100%;height:auto;aspect-ratio:960/740;object-fit:contain}
+#impact .impact-instrument-view figcaption{margin:4px 0 0;text-align:center;line-height:var(--type-label-leading);font-size:var(--type-label)}
+#impact .impact-instrument-view figcaption strong{display:block;font-weight:var(--weight-label);color:var(--ink)}
+#impact .impact-instrument-view figcaption span{display:block;margin:4px auto 0;color:var(--muted);max-width:38ch;text-wrap:pretty}
+#impact .impact-instrument-inline{display:none}
+@media(max-width:680px){
+ #impact .impact-instrument-desktop{display:none}
+ #impact .impact-instrument-inline{display:block;max-width:400px;margin:0 auto 20px}
+}
 </style>

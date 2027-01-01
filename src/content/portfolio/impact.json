@@ -79,8 +79,7 @@
       "category": "scale",
       "magnitude": 4,
       "projectId": "skill-recommendation-engine",
-      "value": "{{projects.skill-recommendation-engine.metrics.inferenceLatency}}",
-      "result": "<50 ms"
+      "value": "{{projects.skill-recommendation-engine.metrics.inferenceLatency}}"
     },
     {
       "label": "handled the full test load",
@@ -110,6 +109,20 @@
       "category": "cost",
       "magnitude": 4,
       "projectId": "process-dashboard"
+    },
+    {
+      "label": "reduction in summed case execution time on the same 547 cases",
+      "category": "scale",
+      "magnitude": 4,
+      "projectId": "process-execution",
+      "value": "{{projects.process-execution.metrics.caseTimeReduction}}"
+    },
+    {
+      "label": "first-attempt passes in final process execution validation",
+      "category": "reliability",
+      "magnitude": 4,
+      "projectId": "process-execution",
+      "value": "{{projects.process-execution.metrics.firstAttempt}}"
     },
     {
       "value": "{{projects.process-dashboard.metrics.onboardingCommand}}",

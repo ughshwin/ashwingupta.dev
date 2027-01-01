@@ -1,0 +1,11 @@
+---
+import { createHash } from 'node:crypto';
+import diagrams from '../../content/portfolio/generated/hsbc-diagrams.json';
+interface Props { diagram: keyof typeof diagrams; source: string }
+const { diagram, source } = Astro.props;
+const entry = diagrams[diagram];
+if (!entry || createHash('sha256').update(source).digest('hex') !== entry.sourceSha256) {
+  throw new Error('Stale HSBC diagram: '+diagram+'. Run npm run generate:diagrams before building.');
+}
+---
+<pre class="mermaid" data-diagram-source={source}><Fragment set:html={entry.svg}/></pre>

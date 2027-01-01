@@ -1,0 +1,11 @@
+---
+interface Props { items: {id:string;title:string}[]; overviewId?:string }
+const {items,overviewId='study-overview'}=Astro.props;
+---
+<nav class="study-index" id="contents" aria-label="In this study" data-study-index>
+  <h2>In this study</h2>
+  <ul>
+    <li><a href={'#'+overviewId} data-study-target={overviewId} aria-current="location">Overview</a></li>
+    {items.map(item=><li><a href={'#'+item.id} data-study-target={item.id}>{item.title}</a></li>)}
+  </ul>
+</nav>

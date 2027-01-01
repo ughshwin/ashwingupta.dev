@@ -1,20 +1,13 @@
-import { resolveCopy } from './copy';
-import about from './copy/About.json';
-import experience from './copy/ExperienceTimeline.json';
-import impact from './copy/Impact.json';
-import featured from './copy/Featured.json';
-import projects from './copy/Projects.json';
-import recommendations from './copy/Recommendations.json';
-import skills from './copy/Skills.json';
-import contact from './copy/Contact.json';
-
-export const homeContents = resolveCopy([
-  {id:'about',title:about.headline},
-  {id:'experience',title:experience.the_trajectory},
-  {id:'impact',title:impact.results_by_area},
-  {id:'featured',title:featured.what_the_arc_produced},
-  {id:'projects',title:projects.systems_that_had_to_hold},
-  {id:'recommendations',title:recommendations.in_their_words},
-  {id:'stack',title:skills.heading},
-  {id:'contact',title:contact.hard_problems_welcome},
-]);
+/** One canonical reading order for the full menu and the hero index. */
+export const homeContents = [
+  {id:'about',title:'About',path:'/about'},
+  {id:'experience',title:'Experience',path:'/experience'},
+  {id:'work',title:'Projects',path:'/projects'},
+  {id:'impact',title:'Impact',path:'/impact'},
+  {id:'stack',title:'Skills',path:'/stack'},
+  {id:'writing',title:'Writing',path:'/#writing'},
+  {id:'recommendations',title:'Recommendations',path:'/recommendations'},
+  {id:'contact',title:'Contact',path:'/contact'},
+];
+export const primaryHomeContents = homeContents.filter(({id})=>['about','work','contact'].includes(id));
+export const heroHomeContents = homeContents.filter(({id})=>['about','experience','work','writing'].includes(id));

@@ -7,9 +7,10 @@ This portfolio describes production AI systems, inference routing, concurrency a
 ## Profile
 - [Ashwin Gupta](https://www.ashwingupta.dev/): Authoritative profile, experience, impact, and contact information. Section URLs such as /about and /projects are entry points into this same document.
 
-## Work
+## Projects
 - [Process Dashboard](https://www.ashwingupta.dev/work/process-dashboard): Team-standard process workspace with single-command onboarding and all eight artefact phases.
-- [Conversational Analytics - HSBC](https://www.ashwingupta.dev/work/hsbc): Voice infrastructure, concurrency, observability, and cost engineering.
+- [Process Execution](https://www.ashwingupta.dev/work/process-execution): Internal replay reliability and performance engineering, validated on 547 cases. Distinguishes summed case time from elapsed time and worker capacity.
+- [Conversational AI - HSBC](https://www.ashwingupta.dev/work/hsbc): Voice infrastructure, concurrency, observability, and cost engineering.
 - [PageIndexOllama](https://www.ashwingupta.dev/work/pageindexollama): Local-first tree-based retrieval and provider abstraction.
 - [ashwingupta.dev](https://www.ashwingupta.dev/work/ashwingupta-dev): Interface architecture and performance engineering for the original animated portfolio.
 - [Azure Infrastructure Documentation Engine](https://www.ashwingupta.dev/work/azure-infra-docs): Documentation grounded in live infrastructure inventory.
@@ -24,10 +25,11 @@ This portfolio describes production AI systems, inference routing, concurrency a
 - [PHYSCLIP](https://www.ashwingupta.dev/research/physclip): Contrastive physics regime classification.
 
 ## Writing
-- [Articles](https://www.ashwingupta.dev/articles): Authored essays.
-- [What It Takes to Leave a System Alone](https://www.ashwingupta.dev/articles/what-it-takes-to-leave-a-system-alone): Shared state, audit convergence, and the recurring engineering cost of autonomous systems; why development of SyDaG stopped before an end-to-end proof of concept.
-- [The Space Between Stars](https://www.ashwingupta.dev/articles/the-space-between-stars): Design and the portfolio's visual language.
-- [The Layer Nobody Talks About](https://www.ashwingupta.dev/articles/the-layer-nobody-talks-about): Business strategy and infrastructure layers.
+- [Writing](https://www.ashwingupta.dev/articles): Authored essays.
+- [Only the Layers Changed](https://www.ashwingupta.dev/articles/only-the-layers-changed): From the cosmos to a static technical review and back to a design with character. On the instinct that connects human–system interaction to systems engineering, and the cost of keeping the experience intact.
+- [What It Takes to Leave a System Alone](https://www.ashwingupta.dev/articles/what-it-takes-to-leave-a-system-alone): Three weeks of scripting per process prompted an attempt at autonomous execution. State coordination, audit convergence, and infrastructure upkeep changed the economics—and led me to stop.
+- [The Layer Nobody Talks About](https://www.ashwingupta.dev/articles/the-layer-nobody-talks-about): On NVIDIA, ASML, Apple, and Mold-Tek - and the pattern they all share. Why the real money is almost always one layer further back than where everyone is looking. A personal framework, not investment advice.
+- [The Space Between Stars](https://www.ashwingupta.dev/articles/the-space-between-stars): On visual captivity, the cosmos as a metaphor for complex systems, and the design of the original animated portfolio.
 
 ## External profiles
 - [GitHub](https://github.com/ughshwin)

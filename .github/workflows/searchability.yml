@@ -1,4 +1,4 @@
-name: Searchability
+name: Searchability and release verification
 on:
   push:
   pull_request:
@@ -8,7 +8,7 @@ permissions:
 jobs:
   build-and-validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     env:
       ASTRO_TELEMETRY_DISABLED: '1'
     steps:
@@ -18,8 +18,16 @@ jobs:
           node-version: '26'
           cache: npm
       - run: npm ci
+      - run: npm audit --audit-level=high
       - run: npm run build:verified
       - run: node scripts/test-seo-verifier.mjs
       - run: node scripts/test-content-verifier.mjs
       - run: node scripts/test-indexnow.mjs
+      - run: npm run test:release
+      - run: node scripts/test-prune-build-assets.mjs
       - run: git diff --exit-code -- astro.config.mjs vercel.json public/llms.txt src/content/portfolio
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - run: npm run test:performance:browser
+      - run: node scripts/test-corridor-cadence.mjs --gate
+      - run: npm run test:content:render

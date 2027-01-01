@@ -1,4 +1,5 @@
 ---
+import StaticDiagram from '../../components/static/StaticDiagram.astro';
 import { resolveCopy } from '../../content/portfolio/copy';
 
 import documentContentSource from "../../content/portfolio/documents/work--hsbc.json";
@@ -113,12 +114,12 @@ const metrics = documentContent.data.metrics;
 
             <div class="cs-diagram-container">
               <span class="cs-diagram-label">{documentContent.blocks.what_was_actually_broken_cs_diagram_label}</span>
-              <pre class="mermaid">{documentContent.diagrams.what_was_actually_broken_mermaid}</pre>
+              <StaticDiagram diagram="what_was_actually_broken_mermaid" source={documentContent.diagrams.what_was_actually_broken_mermaid} />
             </div>
 
             <div class="cs-diagram-container">
               <span class="cs-diagram-label">{documentContent.blocks.what_was_actually_broken_cs_diagram_label_2}</span>
-              <pre class="mermaid">{documentContent.diagrams.what_was_actually_broken_mermaid_2}</pre>
+              <StaticDiagram diagram="what_was_actually_broken_mermaid_2" source={documentContent.diagrams.what_was_actually_broken_mermaid_2} />
             </div>
           </section>
 
@@ -130,7 +131,7 @@ const metrics = documentContent.data.metrics;
 
             <div class="cs-diagram-container">
               <span class="cs-diagram-label">{documentContent.blocks.observability_before_cs_diagram_label}</span>
-              <pre class="mermaid">{documentContent.diagrams.observability_before_mermaid}</pre>
+              <StaticDiagram diagram="observability_before_mermaid" source={documentContent.diagrams.observability_before_mermaid} />
             </div>
           </section>
 
@@ -156,17 +157,17 @@ const metrics = documentContent.data.metrics;
 
             <div class="cs-diagram-container">
               <span class="cs-diagram-label">{documentContent.blocks.the_architecture_decision_cs_diagram_label}</span>
-              <pre class="mermaid">{documentContent.diagrams.the_architecture_decision_mermaid}</pre>
+              <StaticDiagram diagram="the_architecture_decision_mermaid" source={documentContent.diagrams.the_architecture_decision_mermaid} />
             </div>
 
             <div class="cs-diagram-container">
               <span class="cs-diagram-label">{documentContent.blocks.the_architecture_decision_cs_diagram_label_2}</span>
-              <pre class="mermaid">{documentContent.diagrams.the_architecture_decision_mermaid_2}</pre>
+              <StaticDiagram diagram="the_architecture_decision_mermaid_2" source={documentContent.diagrams.the_architecture_decision_mermaid_2} />
             </div>
 
             <div class="cs-diagram-container">
               <span class="cs-diagram-label">{documentContent.blocks.the_architecture_decision_cs_diagram_label_3}</span>
-              <pre class="mermaid">{documentContent.diagrams.the_architecture_decision_mermaid_3}</pre>
+              <StaticDiagram diagram="the_architecture_decision_mermaid_3" source={documentContent.diagrams.the_architecture_decision_mermaid_3} />
             </div>
           </section>
 
@@ -181,12 +182,12 @@ const metrics = documentContent.data.metrics;
 
             <div class="cs-diagram-container">
               <span class="cs-diagram-label">{documentContent.blocks.observability_after_cs_diagram_label}</span>
-              <pre class="mermaid">{documentContent.diagrams.observability_after_mermaid}</pre>
+              <StaticDiagram diagram="observability_after_mermaid" source={documentContent.diagrams.observability_after_mermaid} />
             </div>
 
             <div class="cs-diagram-container">
               <span class="cs-diagram-label">{documentContent.blocks.observability_after_cs_diagram_label_2}</span>
-              <pre class="mermaid">{documentContent.diagrams.observability_after_mermaid_2}</pre>
+              <StaticDiagram diagram="observability_after_mermaid_2" source={documentContent.diagrams.observability_after_mermaid_2} />
             </div>
 
           </section>
@@ -215,96 +216,7 @@ const metrics = documentContent.data.metrics;
   </div>
 </BaseLayout>
 
-<script is:inline src="/vendor/mermaid.min.js"></script>
-<script is:inline>
-  var MERMAID_CONFIG = {
-    startOnLoad: false,
-    theme: 'base',
-    themeVariables: {
-      background: 'transparent',
-      primaryColor: 'transparent',
-      primaryTextColor: '#ffffff',
-      primaryBorderColor: 'rgba(255,255,255,0.28)',
-      secondaryColor: 'transparent',
-      secondaryTextColor: '#ffffff',
-      tertiaryColor: 'transparent',
-      tertiaryTextColor: '#ffffff',
-      lineColor: 'rgba(255,255,255,0.55)',
-      textColor: '#ffffff',
-      mainBkg: 'transparent',
-      nodeBorder: 'rgba(255,255,255,0.28)',
-      clusterBkg: 'rgba(255,255,255,0.03)',
-      clusterBorder: 'rgba(255,255,255,0.15)',
-      titleColor: '#ffffff',
-      edgeLabelBackground: 'rgba(6,6,8,0.7)',
-      fontSize: '12px',
-      actorBkg: 'transparent',
-      actorTextColor: '#ffffff',
-      actorLineColor: 'rgba(255,255,255,0.3)',
-      signalColor: 'rgba(255,255,255,0.55)',
-      signalTextColor: '#ffffff',
-      labelBoxBkgColor: 'transparent',
-      labelBoxBorderColor: 'rgba(255,255,255,0.2)',
-      labelTextColor: '#ffffff',
-      loopTextColor: '#ffffff',
-      noteBkgColor: 'rgba(255,255,255,0.04)',
-      noteTextColor: '#ffffff',
-      noteBorderColor: 'rgba(255,255,255,0.2)',
-      activationBkgColor: 'rgba(255,255,255,0.06)',
-      activationBorderColor: 'rgba(255,255,255,0.3)',
-    },
-  };
 
-  // review-paint:start
-  // The Review edition changes colour only. The original theme, diagram source,
-  // renderer, measurement context and both tab lifecycles remain shared.
-  if (document.body.classList.contains('review-edition')) {
-    Object.keys(MERMAID_CONFIG.themeVariables).forEach(function(key) {
-      var value = MERMAID_CONFIG.themeVariables[key];
-      if (typeof value === 'string') {
-        MERMAID_CONFIG.themeVariables[key] = value
-          .replace(/#ffffff/gi, '#1d293b')
-          .replace(/rgba\(255,255,255,([^)]+)\)/g, 'rgba(29,41,59,$1)');
-      }
-    });
-    MERMAID_CONFIG.themeVariables.edgeLabelBackground = 'transparent';
-  }
-  // review-paint:end
-
-  function runMermaidIn(panel) {
-    if (!panel) return;
-    var nodes = Array.from(panel.querySelectorAll('.mermaid:not([data-processed])'));
-    if (nodes.length) mermaid.run({ nodes: nodes });
-  }
-
-  function switchTab(tabName) {
-    document.querySelectorAll('.cs-tab-btn').forEach(function(b) { b.classList.remove('active'); });
-    document.querySelectorAll('.cs-tab-panel').forEach(function(p) { p.classList.remove('active'); });
-    var btn = document.querySelector('.cs-tab-btn[data-tab="' + tabName + '"]');
-    var panel = document.querySelector('.cs-tab-panel[data-panel="' + tabName + '"]');
-    if (btn) btn.classList.add('active');
-    if (panel) { panel.classList.add('active'); runMermaidIn(panel); }
-  }
-
-  function init() {
-    mermaid.initialize(MERMAID_CONFIG);
-    runMermaidIn(document.querySelector('.cs-tab-panel[data-panel="before"]'));
-    document.querySelectorAll('.cs-tab-btn').forEach(function(btn) {
-      btn.addEventListener('click', function() { switchTab(btn.dataset.tab); });
-    });
-    document.querySelector('.case-study-body')?.classList.add('cs-tabs-ready');
-  }
-
-  function tryInit() {
-    if (typeof mermaid === 'undefined') { setTimeout(tryInit, 30); return; }
-    if (tryInit._done) return;
-    tryInit._done = true;
-    init();
-  }
-
-  document.addEventListener('astro:page-load', function() { tryInit._done = false; tryInit(); });
-  tryInit();
-</script>
 
 <style is:global>
   body {

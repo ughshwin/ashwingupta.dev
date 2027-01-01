@@ -1,3 +1,5 @@
+Historical asset-generation record. The exact prompt is retained for provenance and applies only to the named asset; it does not establish a portfolio theme.
+
 Created with built-in ImageGen, using `src/assets/KaggleLogo.webp` as the edit target and requesting a transparent background.
 
 Final asset: `public/review-assets/logos/kaggle-black.png`

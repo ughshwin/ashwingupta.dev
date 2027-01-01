@@ -4,14 +4,14 @@
     "pdfurl": "{{projects.pinns.whitepaperUrl}}",
     "publicationurl": "{{projects.pinns.publicationUrl}}",
     "baselayout_title": "Physics-Informed Neural Networks - Dual-Loss Framework | {{profile.name}}",
-    "baselayout_description": "Dual-loss PINN framework for multi-domain physics simulation. Best Outgoing Project - BMSCE 2022–23. 6 validated benchmarks across fluid, structural, and thermal domains. Enterprise deployment framework published with {{experience.cellstrat.company}}.",
+    "baselayout_description": "Dual-loss PINN framework for fluid, structural and thermal simulation: six validated benchmarks, BMSCE Best Outgoing Project and {{experience.cellstrat.company}} deployment framework.",
     "schema_name": "Physics-Informed Neural Networks - Dual-Loss Framework",
     "schema_name_2": "PINNs whitepaper"
   },
   "blocks": {
-    "intro_back_link": "← Back to featured",
-    "intro_th_badge_th_badge_award": "Best Outgoing Project '23 • {{experience.bmsce.company}}",
-    "intro_th_badge_th_badge_pub": "Enterprise framework published • {{experience.cellstrat.company}} 2025",
+    "intro_back_link": "← Back to projects",
+    "intro_th_badge_th_badge_award": "Best Outgoing Project '23 / {{experience.bmsce.company}}",
+    "intro_th_badge_th_badge_pub": "Enterprise framework published / {{experience.cellstrat.company}} 2025",
     "header_title": "Physics-Informed Neural Networks - Dual-Loss Framework for Multi-Domain Simulation",
     "header_subtitle": "Physics constraints as regularizers. Sparse data made sufficient through governing equations.",
     "research_arc_bridge": "The 2023 final-year thesis validated the method on six benchmarks. The enterprise deployment framework, published in 2025, applied the same idea to operational monitoring.",
@@ -66,7 +66,7 @@
     "the_honest_trade_offs_span": "© 2026 {{profile.name}} • {{profile.headline}} • {{profile.location.city}}, {{profile.location.country}}"
   },
   "links": {
-    "back_to_section": "/#featured"
+    "back_to_section": "/#project-pinns"
   },
   "diagrams": {},
   "data": {}
